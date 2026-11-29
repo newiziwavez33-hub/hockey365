@@ -6,31 +6,97 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-11-29T00:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "LIVE",
+  "period": 1,
+  "clock": "14:16",
   "finishedIn": null,
   "home": {
     "id": "nhl:car",
-    "score": null,
+    "score": 1,
     "periods": [],
-    "shots": null
+    "shots": 1
   },
   "away": {
     "id": "nhl:ott",
-    "score": null,
+    "score": 0,
     "periods": [],
-    "shots": null
+    "shots": 4
   },
   "arena": "Lenovo Center",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "00:20",
+      "team": "home",
+      "playerId": "nhl:p_8478427",
+      "playerName": "Sebastian Aho",
+      "assists": [
+        "nhl:p_8480830",
+        "nhl:p_8477478"
+      ],
+      "score": "1-0",
+      "order": 13
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "02:07",
+      "team": "away",
+      "playerId": "nhl:p_8482095",
+      "playerName": "Tyler Kleven",
+      "minutes": 5,
+      "reason": "fighting",
+      "order": 43
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "02:07",
+      "team": "home",
+      "playerId": "nhl:p_8482100",
+      "playerName": "Alexander Nikishin",
+      "minutes": 5,
+      "reason": "fighting",
+      "order": 45
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "02:22",
+      "team": "home",
+      "playerId": "nhl:p_8480336",
+      "playerName": "Sean Walker",
+      "minutes": 2,
+      "reason": "high-sticking",
+      "order": 52
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      1,
+      4
+    ],
+    "shotsOnGoal": [
+      1,
+      4
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020421/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020421/play-by-play"
+    ],
+    "fetchedAt": "2026-11-29T00:25:40.522219+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +104,6 @@
     "url": "https://www.nhl.com/gamecenter/ott-vs-car/2026/11/28/2026020421",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/ott-vs-car/2026/11/28/2026020421",
-    "verifiedAt": "2026-11-28T19:02:02.610088Z"
+    "verifiedAt": "2026-11-29T00:25:40.522268Z"
   }
 }
