@@ -7,7 +7,13 @@
         "playerId": "nhl:p_8478402",
         "playerName": "Connor McDavid",
         "teamId": "nhl:edm",
-        "value": 60
+        "value": 62
+      },
+      {
+        "playerId": "nhl:p_8477934",
+        "playerName": "Leon Draisaitl",
+        "teamId": "nhl:edm",
+        "value": 50
       },
       {
         "playerId": "nhl:p_8478864",
@@ -16,16 +22,10 @@
         "value": 49
       },
       {
-        "playerId": "nhl:p_8477934",
-        "playerName": "Leon Draisaitl",
-        "teamId": "nhl:edm",
-        "value": 48
-      },
-      {
         "playerId": "nhl:p_8480803",
         "playerName": "Evan Bouchard",
         "teamId": "nhl:edm",
-        "value": 42
+        "value": 45
       },
       {
         "playerId": "nhl:p_8478398",
@@ -39,13 +39,13 @@
         "playerId": "nhl:p_8477934",
         "playerName": "Leon Draisaitl",
         "teamId": "nhl:edm",
-        "value": 24
+        "value": 25
       },
       {
         "playerId": "nhl:p_8483445",
         "playerName": "Cutter Gauthier",
         "teamId": "nhl:ana",
-        "value": 23
+        "value": 24
       },
       {
         "playerId": "nhl:p_8478398",
@@ -60,10 +60,10 @@
         "value": 19
       },
       {
-        "playerId": "nhl:p_8479420",
-        "playerName": "Tage Thompson",
-        "teamId": "nhl:buf",
-        "value": 17
+        "playerId": "nhl:p_8477476",
+        "playerName": "Artturi Lehkonen",
+        "teamId": "nhl:col",
+        "value": 18
       }
     ],
     "assists": [
@@ -71,18 +71,18 @@
         "playerId": "nhl:p_8478402",
         "playerName": "Connor McDavid",
         "teamId": "nhl:edm",
-        "value": 45
-      },
-      {
-        "playerId": "nhl:p_8478864",
-        "playerName": "Kirill Kaprizov",
-        "teamId": "nhl:min",
-        "value": 30
+        "value": 46
       },
       {
         "playerId": "nhl:p_8480803",
         "playerName": "Evan Bouchard",
         "teamId": "nhl:edm",
+        "value": 32
+      },
+      {
+        "playerId": "nhl:p_8478864",
+        "playerName": "Kirill Kaprizov",
+        "teamId": "nhl:min",
         "value": 30
       },
       {
@@ -109,7 +109,7 @@
         "playerId": "nhl:p_8481611",
         "playerName": "Pyotr Kochetkov",
         "teamId": "nhl:car",
-        "value": 1.8
+        "value": 1.81
       },
       {
         "playerId": "nhl:p_8480193",
@@ -118,16 +118,16 @@
         "value": 1.88
       },
       {
-        "playerId": "nhl:p_8479979",
-        "playerName": "Jake Oettinger",
-        "teamId": "nhl:dal",
-        "value": 2.07
-      },
-      {
         "playerId": "nhl:p_8482661",
         "playerName": "Jesper Wallstedt",
         "teamId": "nhl:min",
         "value": 2.11
+      },
+      {
+        "playerId": "nhl:p_8479979",
+        "playerName": "Jake Oettinger",
+        "teamId": "nhl:dal",
+        "value": 2.17
       }
     ],
     "svPct": [
@@ -159,7 +159,7 @@
         "playerId": "nhl:p_8478009",
         "playerName": "Ilya Sorokin",
         "teamId": "nhl:nyi",
-        "value": 0.917
+        "value": 0.919
       }
     ]
   }
