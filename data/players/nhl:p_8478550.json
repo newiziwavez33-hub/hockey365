@@ -17,8 +17,8 @@
       "compId": "NHL",
       "gp": 20,
       "g": 10,
-      "a": 14,
-      "pts": 24,
+      "a": 15,
+      "pts": 25,
       "plusMinus": -5,
       "pim": 14,
       "shots": 63
@@ -29,6 +29,6 @@
     "provider": "NHL Web API",
     "official": true,
     "endpoint": "https://api-web.nhle.com/v1/player/8478550/landing",
-    "fetchedAt": "2026-11-29T16:32:06.586812+00:00"
+    "fetchedAt": "2026-11-29T22:49:44.956801+00:00"
   }
 }
