@@ -1,11 +1,64 @@
 {
   "news": [
     {
+      "id": "news-6719892",
+      "slug": "boston-bryuinz-vankuver-kenaks-rezultat-matcha-30-noyabrya-2026-schet-4-3-ot-regulyarnyj-chempionat-nhl-2026-2027",
+      "title": "Ассист Задорова помог «Бостону» нанести «Ванкуверу» четвёртое поражение подряд в НХЛ",
+      "summary": "Завершился очередной матч регулярного чемпионата Национальной хоккейной лиги, в котором «Бостон Брюинз» принимал «Ванкувер Кэнакс».",
+      "content": "Завершился очередной матч регулярного чемпионата Национальной хоккейной лиги, в котором «Бостон Брюинз» принимал «Ванкувер Кэнакс».",
+      "image": "https://img.championat.com/news/big/h/o/assist-zadorova-pomog-bostonu-nanesti-vankuveru-chetvyortoe-porazhenie-podryad-v-nhl_1796000376892519823.jpg",
+      "publishedAt": "2026-11-30T00:59:38Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6719892-boston-bryuinz-vankuver-kenaks-rezultat-matcha-30-noyabrya-2026-schet-4-3-ot-regulyarnyj-chempionat-nhl-2026-2027.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Видео",
+        "Бостон Брюинз",
+        "Ванкувер Кэнакс",
+        "Никита Задоров",
+        "Марат Хуснутдинов",
+        "Павел Заха",
+        "Марко Росси — хоккей",
+        "Джон Петерка",
+        "Зив Буйум",
+        "Джеймс Хэгенс"
+      ],
+      "relatedTeamIds": [
+        "nhl:bos",
+        "nhl:van"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6719894",
+      "slug": "trener-vashingtona-karberi-vyskazalsya-o-pobede-komandy-v-matche-s-sent-luisom",
+      "title": "Тренер «Вашингтона» Карбери высказался о победе команды в матче с «Сент-Луисом»",
+      "summary": "Главный тренер «Вашингтон Кэпиталз» Спенсер Карбери прокомментировал победу команды в матче регулярного чемпионата НХЛ с «Сент-Луис Блюз» (4:1).",
+      "content": "Главный тренер «Вашингтон Кэпиталз» Спенсер Карбери прокомментировал победу команды в матче регулярного чемпионата НХЛ с «Сент-Луис Блюз» (4:1).",
+      "image": "https://img.championat.com/news/big/e/x/trener-vashingtona-karberi-vyskazalsya-o-pobede-komandy-v-matche-s-sent-luisom_17960003741320732590.jpg",
+      "publishedAt": "2026-11-30T00:59:36Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6719894-trener-vashingtona-karberi-vyskazalsya-o-pobede-komandy-v-matche-s-sent-luisom.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Вашингтон Кэпиталз",
+        "Сент-Луис Блюз",
+        "Спенсер Карбери"
+      ],
+      "relatedTeamIds": [
+        "nhl:stl",
+        "nhl:wsh"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
       "id": "news-6719834",
       "slug": "kaprizov-prodlil-samuyu-prodolzhitelnuyu-bezrezultativnuyu-seriyu-v-nyneshnem-sezone-nhl",
       "title": "Капризов продлил свою самую продолжительную безрезультативную серию в нынешнем сезоне НХЛ",
-      "summary": "Российский нападающий «Миннесоты Уайлд» Кирилл Капризов продлил безрезультативную серию в НХЛ до трёх матчей.",
-      "content": "Российский нападающий «Миннесоты Уайлд» Кирилл Капризов продлил безрезультативную серию в НХЛ до трёх матчей.",
+      "summary": "Российский нападающий «Миннесоты Уайлд» Кирилл Капризов продлил безрезультативную серию в НХЛ до трёх игр.",
+      "content": "Российский нападающий «Миннесоты Уайлд» Кирилл Капризов продлил безрезультативную серию в НХЛ до трёх игр.",
       "image": "https://img.championat.com/news/big/t/c/kaprizov-prodlil-svoyu-samuyu-prodolzhitelnuyu-bezrezultativnuyu-seriyu-v-nyneshnem-sezone_1795992476702539639.jpg",
       "publishedAt": "2026-11-29T22:45:58Z",
       "source": "Чемпионат • Хоккей",
@@ -685,52 +738,6 @@
       "relatedTeamIds": [
         "nhl:phi",
         "nhl:pit"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6718994",
-      "slug": "plyuschev-michkov-pereocenivaet-sebya-eto-meshaet-emu-najti-obschij-yazyk-s-partnyorami",
-      "title": "Плющев: Мичков переоценивает себя, это мешает ему найти общий язык с партнёрами",
-      "summary": "Бывший главный тренер сборной России Владимир Плющев прокомментировал отстранение российского нападающего «Филадельфии Флайерз» Матвея Мичкова на одну игру после конфликта с одноклубниками.",
-      "content": "Бывший главный тренер сборной России Владимир Плющев прокомментировал отстранение российского нападающего «Филадельфии Флайерз» Матвея Мичкова на одну игру после конфликта с одноклубниками.",
-      "image": "https://img.championat.com/news/big/r/x/plyuschev-michkov-pereocenivaet-sebya-eto-meshaet-emu-najti-obschij-yazyk-s-partnyorami_17959535921845020603.jpg",
-      "publishedAt": "2026-11-29T12:03:07Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6718994-plyuschev-michkov-pereocenivaet-sebya-eto-meshaet-emu-najti-obschij-yazyk-s-partnyorami.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Филадельфия Флайерз",
-        "Советский спорт",
-        "Матвей Мичков",
-        "Владимир Плющев"
-      ],
-      "relatedTeamIds": [
-        "nhl:phi"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6718970",
-      "slug": "igral-za-nego-na-pristavke-v-nhl-forvard-barysa-asetov-o-perehode-kejna-v-sibir",
-      "title": "«Играл за него на приставке в НХЛ». Форвард «Барыса» Асетов — о переходе Кейна в «Сибирь»",
-      "summary": "Нападающий «Барыса» Алихан Асетов прокомментировал переход канадского форварда Эвандера Кейна в «Сибирь».",
-      "content": "Нападающий «Барыса» Алихан Асетов прокомментировал переход канадского форварда Эвандера Кейна в «Сибирь».",
-      "image": "https://img.championat.com/news/big/u/x/igral-za-nego-na-pristavke-v-nhl-forvard-barysa-asetov-o-perehode-kejna-v-sibir_17959531954877734.jpg",
-      "publishedAt": "2026-11-29T11:48:43Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6718970-igral-za-nego-na-pristavke-v-nhl-forvard-barysa-asetov-o-perehode-kejna-v-sibir.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Сибирь",
-        "Барыс",
-        "Эвандер Кейн"
-      ],
-      "relatedTeamIds": [
-        "khl:barys",
-        "khl:sibir"
       ],
       "relatedPlayerIds": []
     }
