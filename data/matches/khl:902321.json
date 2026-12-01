@@ -6,19 +6,19 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-11-30T12:30:00Z",
-  "status": "LIVE",
-  "period": 3,
+  "status": "FINISHED",
+  "period": null,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "REG",
   "home": {
     "id": "khl:sibir",
     "name": "Сибирь",
-    "logo": "https://thumbs.webcaster.pro/rec-2-16.webcaster.pro/fc/sdd/team_pics/24/original/sibir_rus__200x200.png",
-    "score": 4,
+    "logo": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sda/team_pics/24/original/sibir_rus__200x200.png",
+    "score": 5,
     "periods": [
       2,
       2,
-      0
+      1
     ],
     "shots": null
   },
@@ -58,6 +58,6 @@
     "stageId": 407,
     "eventId": 3001443,
     "matchId": "902321",
-    "fetchedAt": "2026-11-30T14:33:06.869597Z"
+    "fetchedAt": "2026-12-01T04:56:38.672924Z"
   }
 }

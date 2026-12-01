@@ -7,19 +7,19 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-11-30T12:30:00Z",
-    "status": "LIVE",
-    "period": 3,
+    "status": "FINISHED",
+    "period": null,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "khl:sibir",
       "name": "Сибирь",
-      "logo": "https://thumbs.webcaster.pro/rec-2-16.webcaster.pro/fc/sdd/team_pics/24/original/sibir_rus__200x200.png",
-      "score": 4,
+      "logo": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sda/team_pics/24/original/sibir_rus__200x200.png",
+      "score": 5,
       "periods": [
         2,
         2,
-        0
+        1
       ],
       "shots": null
     },
@@ -59,7 +59,7 @@
       "stageId": 407,
       "eventId": 3001443,
       "matchId": "902321",
-      "fetchedAt": "2026-11-30T14:33:06.869597Z"
+      "fetchedAt": "2026-12-01T04:56:38.672924Z"
     }
   },
   {
@@ -70,24 +70,32 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-11-30T16:30:00Z",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "period": null,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "khl:dynamo-msk",
       "name": "Динамо М",
       "logo": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sda/team_pics/8/original/dynamo_msk_2019__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 2,
+      "periods": [
+        1,
+        1,
+        0
+      ],
       "shots": null
     },
     "away": {
       "id": "khl:torpedo",
       "name": "Торпедо",
-      "logo": "https://thumbs.webcaster.pro/rec-2-10.webcaster.pro/fc/sdc/team_pics/22/original/Torpedo_2025_200x200_NEW.png",
-      "score": null,
-      "periods": [],
+      "logo": "https://thumbs.webcaster.pro/rec-1-1.webcaster.pro/fc/sda/team_pics/22/original/Torpedo_2025_200x200_NEW.png",
+      "score": 1,
+      "periods": [
+        1,
+        0,
+        0
+      ],
       "shots": null
     },
     "arena": null,
@@ -114,7 +122,7 @@
       "stageId": 407,
       "eventId": 3001435,
       "matchId": "902319",
-      "fetchedAt": "2026-11-30T14:33:06.869597Z"
+      "fetchedAt": "2026-12-01T04:56:38.672924Z"
     }
   },
   {
@@ -125,24 +133,32 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-11-30T16:30:00Z",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "period": null,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "khl:sochi",
       "name": "ХК Сочи",
       "logo": "https://thumbs.webcaster.pro/rec-2-13.webcaster.pro/fc/sda/team_pics/113/original/hc_sochi_2024__200x200_new.png",
-      "score": null,
-      "periods": [],
+      "score": 1,
+      "periods": [
+        0,
+        0,
+        1
+      ],
       "shots": null
     },
     "away": {
       "id": "khl:admiral",
       "name": "Адмирал",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdg/team_pics/61/original/admiral_2024_200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 4,
+      "periods": [
+        2,
+        1,
+        1
+      ],
       "shots": null
     },
     "arena": null,
@@ -169,7 +185,7 @@
       "stageId": 407,
       "eventId": 3001439,
       "matchId": "902320",
-      "fetchedAt": "2026-11-30T14:33:06.869597Z"
+      "fetchedAt": "2026-12-01T04:56:38.672924Z"
     }
   },
   {
@@ -180,24 +196,34 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-11-30T16:30:00Z",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "period": null,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "OT",
     "home": {
       "id": "khl:cska",
       "name": "ЦСКА",
-      "logo": "https://thumbs.webcaster.pro/rec-1-4.webcaster.pro/fc/sdi/team_pics/16/original/cska_2016_rus__200x200.png",
-      "score": null,
-      "periods": [],
+      "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/16/original/cska_2016_rus__200x200.png",
+      "score": 4,
+      "periods": [
+        0,
+        1,
+        3,
+        0
+      ],
       "shots": null
     },
     "away": {
       "id": "khl:dragons",
       "name": "Драконы",
-      "logo": "https://thumbs.webcaster.pro/rec-1-4.webcaster.pro/fc/sdm/team_pics/315/original/Shanghai_Dragons_2026_500x500_NEW_(1).png",
-      "score": null,
-      "periods": [],
+      "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdh/team_pics/315/original/Shanghai_Dragons_2026_500x500_NEW_(1).png",
+      "score": 5,
+      "periods": [
+        2,
+        2,
+        0,
+        1
+      ],
       "shots": null
     },
     "arena": null,
@@ -224,7 +250,7 @@
       "stageId": 407,
       "eventId": 3001447,
       "matchId": "902322",
-      "fetchedAt": "2026-11-30T14:33:06.869597Z"
+      "fetchedAt": "2026-12-01T04:56:38.672924Z"
     }
   },
   {
@@ -235,19 +261,19 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-11-30T18:00:00Z",
-    "status": "SCHEDULED",
-    "period": null,
+    "status": "FINISHED",
+    "period": 3,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:nsh",
-      "score": null,
+      "score": 2,
       "periods": [],
       "shots": null
     },
     "away": {
       "id": "nhl:ott",
-      "score": null,
+      "score": 3,
       "periods": [],
       "shots": null
     },
@@ -267,7 +293,7 @@
       "url": "https://www.nhl.com/gamecenter/ott-vs-nsh/2026/11/30/2026020430",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/ott-vs-nsh/2026/11/30/2026020430",
-      "verifiedAt": "2026-11-30T14:33:05.007777Z"
+      "verifiedAt": "2026-12-01T04:56:37.037982Z"
     }
   },
   {
@@ -278,19 +304,19 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-01T00:00:00Z",
-    "status": "SCHEDULED",
-    "period": null,
+    "status": "FINISHED",
+    "period": 3,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:nyr",
-      "score": null,
+      "score": 0,
       "periods": [],
       "shots": null
     },
     "away": {
       "id": "nhl:car",
-      "score": null,
+      "score": 5,
       "periods": [],
       "shots": null
     },
@@ -310,7 +336,7 @@
       "url": "https://www.nhl.com/gamecenter/car-vs-nyr/2026/11/30/2026020431",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/car-vs-nyr/2026/11/30/2026020431",
-      "verifiedAt": "2026-11-30T14:33:05.007892Z"
+      "verifiedAt": "2026-12-01T04:56:37.038235Z"
     }
   },
   {
@@ -321,19 +347,19 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-01T00:00:00Z",
-    "status": "SCHEDULED",
-    "period": null,
+    "status": "FINISHED",
+    "period": 3,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:pit",
-      "score": null,
+      "score": 3,
       "periods": [],
       "shots": null
     },
     "away": {
       "id": "nhl:cbj",
-      "score": null,
+      "score": 5,
       "periods": [],
       "shots": null
     },
@@ -353,7 +379,7 @@
       "url": "https://www.nhl.com/gamecenter/cbj-vs-pit/2026/11/30/2026020432",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/cbj-vs-pit/2026/11/30/2026020432",
-      "verifiedAt": "2026-11-30T14:33:05.007991Z"
+      "verifiedAt": "2026-12-01T04:56:37.038326Z"
     }
   },
   {
@@ -364,19 +390,19 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-01T00:30:00Z",
-    "status": "SCHEDULED",
-    "period": null,
+    "status": "FINISHED",
+    "period": 3,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:tor",
-      "score": null,
+      "score": 3,
       "periods": [],
       "shots": null
     },
     "away": {
       "id": "nhl:phi",
-      "score": null,
+      "score": 2,
       "periods": [],
       "shots": null
     },
@@ -396,7 +422,7 @@
       "url": "https://www.nhl.com/gamecenter/phi-vs-tor/2026/11/30/2026020433",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/phi-vs-tor/2026/11/30/2026020433",
-      "verifiedAt": "2026-11-30T14:33:05.008088Z"
+      "verifiedAt": "2026-12-01T04:56:37.038439Z"
     }
   },
   {
@@ -407,19 +433,19 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-01T00:30:00Z",
-    "status": "SCHEDULED",
-    "period": null,
+    "status": "FINISHED",
+    "period": 3,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:wpg",
-      "score": null,
+      "score": 2,
       "periods": [],
       "shots": null
     },
     "away": {
       "id": "nhl:chi",
-      "score": null,
+      "score": 3,
       "periods": [],
       "shots": null
     },
@@ -439,7 +465,7 @@
       "url": "https://www.nhl.com/gamecenter/chi-vs-wpg/2026/11/30/2026020434",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/chi-vs-wpg/2026/11/30/2026020434",
-      "verifiedAt": "2026-11-30T14:33:05.008179Z"
+      "verifiedAt": "2026-12-01T04:56:37.038517Z"
     }
   },
   {
@@ -450,31 +476,72 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-01T02:30:00Z",
-    "status": "SCHEDULED",
-    "period": null,
-    "clock": null,
+    "status": "LIVE",
+    "period": 3,
+    "clock": "04:51",
     "finishedIn": null,
     "home": {
       "id": "nhl:uta",
-      "score": null,
+      "score": 0,
       "periods": [],
-      "shots": null
+      "shots": 16
     },
     "away": {
       "id": "nhl:mtl",
-      "score": null,
+      "score": 0,
       "periods": [],
-      "shots": null
+      "shots": 28
     },
     "arena": "Delta Center",
     "officials": {
       "referees": [],
       "linesmen": []
     },
-    "events": [],
+    "events": [
+      {
+        "type": "PENALTY",
+        "period": 2,
+        "time": "12:54",
+        "team": "away",
+        "playerId": "nhl:p_8481618",
+        "playerName": "Alex Newhook",
+        "minutes": 2,
+        "reason": "high-sticking",
+        "order": 451
+      },
+      {
+        "type": "PENALTY",
+        "period": 3,
+        "time": "04:40",
+        "team": "home",
+        "playerId": "nhl:p_8479369",
+        "playerName": "Andrew Peeke",
+        "minutes": 2,
+        "reason": "tripping",
+        "order": 603
+      }
+    ],
     "lineups": null,
-    "stats": null,
+    "stats": {
+      "shots": [
+        16,
+        28
+      ],
+      "shotsOnGoal": [
+        16,
+        28
+      ]
+    },
     "h2h": [],
+    "source": {
+      "provider": "NHL Web API",
+      "official": true,
+      "endpoints": [
+        "https://api-web.nhle.com/v1/gamecenter/2026020435/boxscore",
+        "https://api-web.nhle.com/v1/gamecenter/2026020435/play-by-play"
+      ],
+      "fetchedAt": "2026-12-01T04:56:37.154006+00:00"
+    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -482,7 +549,7 @@
       "url": "https://www.nhl.com/gamecenter/mtl-vs-uta/2026/11/30/2026020435",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/mtl-vs-uta/2026/11/30/2026020435",
-      "verifiedAt": "2026-11-30T14:33:05.008272Z"
+      "verifiedAt": "2026-12-01T04:56:37.154093Z"
     }
   }
 ]

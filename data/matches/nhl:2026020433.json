@@ -6,19 +6,19 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-01T00:30:00Z",
-  "status": "SCHEDULED",
-  "period": null,
+  "status": "FINISHED",
+  "period": 3,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "REG",
   "home": {
     "id": "nhl:tor",
-    "score": null,
+    "score": 3,
     "periods": [],
     "shots": null
   },
   "away": {
     "id": "nhl:phi",
-    "score": null,
+    "score": 2,
     "periods": [],
     "shots": null
   },
@@ -38,6 +38,6 @@
     "url": "https://www.nhl.com/gamecenter/phi-vs-tor/2026/11/30/2026020433",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/phi-vs-tor/2026/11/30/2026020433",
-    "verifiedAt": "2026-11-30T14:33:05.008088Z"
+    "verifiedAt": "2026-12-01T04:56:37.038439Z"
   }
 }
