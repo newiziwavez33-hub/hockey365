@@ -6,24 +6,32 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-01T15:00:00Z",
-  "status": "SCHEDULED",
+  "status": "FINISHED",
   "period": null,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "REG",
   "home": {
     "id": "khl:lada",
     "name": "Лада",
     "logo": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sdb/team_pics/105/original/Lada_logo_2026_200x200_NEW.png",
-    "score": null,
-    "periods": [],
+    "score": 0,
+    "periods": [
+      0,
+      0,
+      0
+    ],
     "shots": null
   },
   "away": {
     "id": "khl:traktor",
     "name": "Трактор",
     "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdb/team_pics/28/original/traktor_2020__200x200.png",
-    "score": null,
-    "periods": [],
+    "score": 4,
+    "periods": [
+      1,
+      2,
+      1
+    ],
     "shots": null
   },
   "arena": null,
@@ -50,6 +58,6 @@
     "stageId": 407,
     "eventId": 3001459,
     "matchId": "902325",
-    "fetchedAt": "2026-12-01T04:56:38.672924Z"
+    "fetchedAt": "2026-12-01T23:24:42.812996Z"
   }
 }
