@@ -6,32 +6,24 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-02T16:00:00Z",
-  "status": "LIVE",
-  "period": 3,
+  "status": "FINISHED",
+  "period": null,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "SO",
   "home": {
     "id": "khl:lokomotiv",
     "name": "Локомотив",
-    "logo": "https://thumbs.webcaster.pro/rec-1-4.webcaster.pro/fc/sdl/team_pics/26/original/lokomotiv_2022__200x200.png",
-    "score": 1,
-    "periods": [
-      1,
-      0,
-      0
-    ],
+    "logo": "https://thumbs.webcaster.pro/rec-2-4.webcaster.pro/fc/sdc/team_pics/26/original/lokomotiv_2022__200x200.png",
+    "score": 2,
+    "periods": [],
     "shots": null
   },
   "away": {
     "id": "khl:dynamo-msk",
     "name": "Динамо М",
     "logo": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sda/team_pics/8/original/dynamo_msk_2019__200x200.png",
-    "score": 2,
-    "periods": [
-      1,
-      0,
-      1
-    ],
+    "score": 3,
+    "periods": [],
     "shots": null
   },
   "arena": null,
@@ -58,6 +50,6 @@
     "stageId": 407,
     "eventId": 3001463,
     "matchId": "902326",
-    "fetchedAt": "2026-12-02T18:22:06.258411Z"
+    "fetchedAt": "2026-12-03T19:42:17.990577Z"
   }
 }
