@@ -6,19 +6,19 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-04T03:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
+  "status": "FINISHED",
+  "period": 3,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "REG",
   "home": {
     "id": "nhl:sea",
-    "score": null,
+    "score": 4,
     "periods": [],
     "shots": null
   },
   "away": {
     "id": "nhl:dal",
-    "score": null,
+    "score": 3,
     "periods": [],
     "shots": null
   },
@@ -38,6 +38,6 @@
     "url": "https://www.nhl.com/gamecenter/dal-vs-sea/2026/12/03/2026020457",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/dal-vs-sea/2026/12/03/2026020457",
-    "verifiedAt": "2026-12-03T19:42:16.574776Z"
+    "verifiedAt": "2026-12-04T09:59:45.368284Z"
   }
 }
