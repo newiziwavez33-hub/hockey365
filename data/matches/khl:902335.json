@@ -6,24 +6,32 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-04T16:30:00Z",
-  "status": "SCHEDULED",
-  "period": null,
+  "status": "LIVE",
+  "period": 3,
   "clock": null,
   "finishedIn": null,
   "home": {
     "id": "khl:dynamo-mns",
     "name": "Динамо Мн",
     "logo": "https://thumbs.webcaster.pro/rec-2-16.webcaster.pro/fc/sdd/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
-    "score": null,
-    "periods": [],
+    "score": 0,
+    "periods": [
+      0,
+      0,
+      0
+    ],
     "shots": null
   },
   "away": {
     "id": "khl:dynamo-msk",
     "name": "Динамо М",
-    "logo": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sda/team_pics/8/original/dynamo_msk_2019__200x200.png",
-    "score": null,
-    "periods": [],
+    "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdi/team_pics/8/original/dynamo_msk_2019__200x200.png",
+    "score": 3,
+    "periods": [
+      0,
+      2,
+      1
+    ],
     "shots": null
   },
   "arena": null,
@@ -50,6 +58,6 @@
     "stageId": 407,
     "eventId": 3001499,
     "matchId": "902335",
-    "fetchedAt": "2026-12-03T19:42:17.990577Z"
+    "fetchedAt": "2026-12-04T18:49:40.531403Z"
   }
 }

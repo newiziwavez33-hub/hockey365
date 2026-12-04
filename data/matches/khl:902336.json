@@ -6,15 +6,15 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-04T16:00:00Z",
-  "status": "SCHEDULED",
+  "status": "FINISHED",
   "period": null,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "SO",
   "home": {
     "id": "khl:neftekhimik",
     "name": "Нефтехимик",
-    "logo": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/36/original/neftekhimik_2022__200x200.png",
-    "score": null,
+    "logo": "https://thumbs.webcaster.pro/rec-1-7.webcaster.pro/fc/sdj/team_pics/36/original/neftekhimik_2022__200x200.png",
+    "score": 1,
     "periods": [],
     "shots": null
   },
@@ -22,7 +22,7 @@
     "id": "khl:cska",
     "name": "ЦСКА",
     "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/16/original/cska_2016_rus__200x200.png",
-    "score": null,
+    "score": 2,
     "periods": [],
     "shots": null
   },
@@ -50,6 +50,6 @@
     "stageId": 407,
     "eventId": 3001503,
     "matchId": "902336",
-    "fetchedAt": "2026-12-03T19:42:17.990577Z"
+    "fetchedAt": "2026-12-04T18:49:40.531403Z"
   }
 }
