@@ -6,31 +6,55 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-05T18:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "LIVE",
+  "period": 1,
+  "clock": "15:17",
   "finishedIn": null,
   "home": {
     "id": "nhl:mtl",
-    "score": null,
+    "score": 0,
     "periods": [],
     "shots": null
   },
   "away": {
     "id": "nhl:fla",
-    "score": null,
+    "score": 1,
     "periods": [],
-    "shots": null
+    "shots": 3
   },
   "arena": "Centre Bell",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "01:17",
+      "team": "away",
+      "playerId": "nhl:p_8477933",
+      "playerName": "Sam Reinhart",
+      "assists": [
+        "nhl:p_8477932",
+        "nhl:p_8477493"
+      ],
+      "score": "0-1",
+      "order": 30
+    }
+  ],
   "lineups": null,
   "stats": null,
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020465/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020465/play-by-play"
+    ],
+    "fetchedAt": "2026-12-05T18:15:09.864811+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +62,6 @@
     "url": "https://www.nhl.com/gamecenter/fla-vs-mtl/2026/12/05/2026020465",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/fla-vs-mtl/2026/12/05/2026020465",
-    "verifiedAt": "2026-12-05T09:24:18.449330Z"
+    "verifiedAt": "2026-12-05T18:15:09.864870Z"
   }
 }
