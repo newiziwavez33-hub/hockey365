@@ -6,10 +6,10 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-04T16:30:00Z",
-  "status": "LIVE",
-  "period": 3,
+  "status": "FINISHED",
+  "period": null,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "REG",
   "home": {
     "id": "khl:dynamo-mns",
     "name": "Динамо Мн",
@@ -58,6 +58,6 @@
     "stageId": 407,
     "eventId": 3001499,
     "matchId": "902335",
-    "fetchedAt": "2026-12-04T18:49:40.531403Z"
+    "fetchedAt": "2026-12-05T01:25:21.105042Z"
   }
 }
