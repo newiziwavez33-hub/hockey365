@@ -6,24 +6,32 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-06T14:10:00Z",
-  "status": "SCHEDULED",
-  "period": null,
+  "status": "LIVE",
+  "period": 10,
   "clock": null,
   "finishedIn": null,
   "home": {
     "id": "khl:dynamo-mns",
     "name": "Динамо Мн",
-    "logo": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sdb/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
-    "score": null,
-    "periods": [],
+    "logo": "https://thumbs.webcaster.pro/rec-2-16.webcaster.pro/fc/sdd/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
+    "score": 2,
+    "periods": [
+      0,
+      1,
+      1
+    ],
     "shots": null
   },
   "away": {
     "id": "khl:sochi",
     "name": "ХК Сочи",
-    "logo": "https://thumbs.webcaster.pro/rec-1-4.webcaster.pro/fc/sdn/team_pics/113/original/hc_sochi_2024__200x200_new.png",
-    "score": null,
-    "periods": [],
+    "logo": "https://thumbs.webcaster.pro/rec-2-13.webcaster.pro/fc/sda/team_pics/113/original/hc_sochi_2024__200x200_new.png",
+    "score": 0,
+    "periods": [
+      0,
+      0,
+      0
+    ],
     "shots": null
   },
   "arena": null,
@@ -50,6 +58,6 @@
     "stageId": 407,
     "eventId": 3001543,
     "matchId": "902346",
-    "fetchedAt": "2026-12-06T07:21:37.513634Z"
+    "fetchedAt": "2026-12-06T16:28:43.736649Z"
   }
 }
