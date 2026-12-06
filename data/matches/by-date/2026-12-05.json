@@ -26,7 +26,7 @@
     "away": {
       "id": "khl:traktor",
       "name": "Трактор",
-      "logo": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sda/team_pics/28/original/traktor_2020__200x200.png",
+      "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdb/team_pics/28/original/traktor_2020__200x200.png",
       "score": 3,
       "periods": [
         3,
@@ -59,7 +59,7 @@
       "stageId": 407,
       "eventId": 3001523,
       "matchId": "902341",
-      "fetchedAt": "2026-12-05T18:15:10.540573Z"
+      "fetchedAt": "2026-12-06T00:08:14.323402Z"
     }
   },
   {
@@ -122,7 +122,7 @@
       "stageId": 407,
       "eventId": 3001519,
       "matchId": "902340",
-      "fetchedAt": "2026-12-05T18:15:10.540573Z"
+      "fetchedAt": "2026-12-06T00:08:14.323402Z"
     }
   },
   {
@@ -133,21 +133,21 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-05T18:00:00Z",
-    "status": "LIVE",
-    "period": 1,
-    "clock": "15:46",
-    "finishedIn": null,
+    "status": "FINISHED",
+    "period": 3,
+    "clock": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:bos",
-      "score": 0,
+      "score": 6,
       "periods": [],
-      "shots": 1
+      "shots": null
     },
     "away": {
       "id": "nhl:det",
-      "score": 0,
+      "score": 3,
       "periods": [],
-      "shots": 2
+      "shots": null
     },
     "arena": "TD Garden",
     "officials": {
@@ -156,26 +156,8 @@
     },
     "events": [],
     "lineups": null,
-    "stats": {
-      "shots": [
-        1,
-        2
-      ],
-      "shotsOnGoal": [
-        1,
-        2
-      ]
-    },
+    "stats": null,
     "h2h": [],
-    "source": {
-      "provider": "NHL Web API",
-      "official": true,
-      "endpoints": [
-        "https://api-web.nhle.com/v1/gamecenter/2026020464/boxscore",
-        "https://api-web.nhle.com/v1/gamecenter/2026020464/play-by-play"
-      ],
-      "fetchedAt": "2026-12-05T18:15:09.818669+00:00"
-    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -183,7 +165,7 @@
       "url": "https://www.nhl.com/gamecenter/det-vs-bos/2026/12/05/2026020464",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/det-vs-bos/2026/12/05/2026020464",
-      "verifiedAt": "2026-12-05T18:15:09.818726Z"
+      "verifiedAt": "2026-12-06T00:08:12.480596Z"
     }
   },
   {
@@ -194,55 +176,31 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-05T18:00:00Z",
-    "status": "LIVE",
-    "period": 1,
-    "clock": "15:17",
-    "finishedIn": null,
+    "status": "FINISHED",
+    "period": 3,
+    "clock": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:mtl",
-      "score": 0,
+      "score": 4,
       "periods": [],
       "shots": null
     },
     "away": {
       "id": "nhl:fla",
-      "score": 1,
+      "score": 2,
       "periods": [],
-      "shots": 3
+      "shots": null
     },
     "arena": "Centre Bell",
     "officials": {
       "referees": [],
       "linesmen": []
     },
-    "events": [
-      {
-        "type": "GOAL",
-        "period": 1,
-        "time": "01:17",
-        "team": "away",
-        "playerId": "nhl:p_8477933",
-        "playerName": "Sam Reinhart",
-        "assists": [
-          "nhl:p_8477932",
-          "nhl:p_8477493"
-        ],
-        "score": "0-1",
-        "order": 30
-      }
-    ],
+    "events": [],
     "lineups": null,
     "stats": null,
     "h2h": [],
-    "source": {
-      "provider": "NHL Web API",
-      "official": true,
-      "endpoints": [
-        "https://api-web.nhle.com/v1/gamecenter/2026020465/boxscore",
-        "https://api-web.nhle.com/v1/gamecenter/2026020465/play-by-play"
-      ],
-      "fetchedAt": "2026-12-05T18:15:09.864811+00:00"
-    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -250,7 +208,7 @@
       "url": "https://www.nhl.com/gamecenter/fla-vs-mtl/2026/12/05/2026020465",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/fla-vs-mtl/2026/12/05/2026020465",
-      "verifiedAt": "2026-12-05T18:15:09.864870Z"
+      "verifiedAt": "2026-12-06T00:08:12.480812Z"
     }
   },
   {
@@ -261,19 +219,19 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-05T19:00:00Z",
-    "status": "SCHEDULED",
-    "period": null,
+    "status": "FINISHED",
+    "period": 3,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:nsh",
-      "score": null,
+      "score": 1,
       "periods": [],
       "shots": null
     },
     "away": {
       "id": "nhl:cbj",
-      "score": null,
+      "score": 2,
       "periods": [],
       "shots": null
     },
@@ -293,7 +251,7 @@
       "url": "https://www.nhl.com/gamecenter/cbj-vs-nsh/2026/12/05/2026020466",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/cbj-vs-nsh/2026/12/05/2026020466",
-      "verifiedAt": "2026-12-05T18:15:09.865140Z"
+      "verifiedAt": "2026-12-06T00:08:12.480925Z"
     }
   },
   {
@@ -304,19 +262,19 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-05T20:00:00Z",
-    "status": "SCHEDULED",
-    "period": null,
+    "status": "FINISHED",
+    "period": 3,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:pit",
-      "score": null,
+      "score": 4,
       "periods": [],
       "shots": null
     },
     "away": {
       "id": "nhl:njd",
-      "score": null,
+      "score": 7,
       "periods": [],
       "shots": null
     },
@@ -336,7 +294,7 @@
       "url": "https://www.nhl.com/gamecenter/njd-vs-pit/2026/12/05/2026020467",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/njd-vs-pit/2026/12/05/2026020467",
-      "verifiedAt": "2026-12-05T18:15:09.865234Z"
+      "verifiedAt": "2026-12-06T00:08:12.481019Z"
     }
   },
   {
@@ -347,19 +305,19 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-05T20:30:00Z",
-    "status": "SCHEDULED",
-    "period": null,
+    "status": "FINISHED",
+    "period": 3,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:cgy",
-      "score": null,
+      "score": 3,
       "periods": [],
       "shots": null
     },
     "away": {
       "id": "nhl:wsh",
-      "score": null,
+      "score": 10,
       "periods": [],
       "shots": null
     },
@@ -379,7 +337,7 @@
       "url": "https://www.nhl.com/gamecenter/wsh-vs-cgy/2026/12/05/2026020468",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/wsh-vs-cgy/2026/12/05/2026020468",
-      "verifiedAt": "2026-12-05T18:15:09.865299Z"
+      "verifiedAt": "2026-12-06T00:08:12.481146Z"
     }
   },
   {
@@ -422,7 +380,7 @@
       "url": "https://www.nhl.com/gamecenter/tbl-vs-ott/2026/12/05/2026020469",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/tbl-vs-ott/2026/12/05/2026020469",
-      "verifiedAt": "2026-12-05T18:15:09.865362Z"
+      "verifiedAt": "2026-12-06T00:08:12.481243Z"
     }
   },
   {
@@ -433,19 +391,19 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-06T00:00:00Z",
-    "status": "SCHEDULED",
-    "period": null,
-    "clock": null,
+    "status": "LIVE",
+    "period": 1,
+    "clock": "20:00",
     "finishedIn": null,
     "home": {
       "id": "nhl:nyr",
-      "score": null,
+      "score": 0,
       "periods": [],
       "shots": null
     },
     "away": {
       "id": "nhl:col",
-      "score": null,
+      "score": 0,
       "periods": [],
       "shots": null
     },
@@ -458,6 +416,15 @@
     "lineups": null,
     "stats": null,
     "h2h": [],
+    "source": {
+      "provider": "NHL Web API",
+      "official": true,
+      "endpoints": [
+        "https://api-web.nhle.com/v1/gamecenter/2026020470/boxscore",
+        "https://api-web.nhle.com/v1/gamecenter/2026020470/play-by-play"
+      ],
+      "fetchedAt": "2026-12-06T00:08:12.540475+00:00"
+    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -465,7 +432,7 @@
       "url": "https://www.nhl.com/gamecenter/col-vs-nyr/2026/12/05/2026020470",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/col-vs-nyr/2026/12/05/2026020470",
-      "verifiedAt": "2026-12-05T18:15:09.865419Z"
+      "verifiedAt": "2026-12-06T00:08:12.540526Z"
     }
   },
   {
@@ -508,7 +475,7 @@
       "url": "https://www.nhl.com/gamecenter/tor-vs-car/2026/12/05/2026020471",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/tor-vs-car/2026/12/05/2026020471",
-      "verifiedAt": "2026-12-05T18:15:09.865473Z"
+      "verifiedAt": "2026-12-06T00:08:12.540753Z"
     }
   },
   {
@@ -551,7 +518,7 @@
       "url": "https://www.nhl.com/gamecenter/wpg-vs-vgk/2026/12/05/2026020472",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/wpg-vs-vgk/2026/12/05/2026020472",
-      "verifiedAt": "2026-12-05T18:15:09.865526Z"
+      "verifiedAt": "2026-12-06T00:08:12.540850Z"
     }
   },
   {
@@ -594,7 +561,7 @@
       "url": "https://www.nhl.com/gamecenter/phi-vs-min/2026/12/05/2026020473",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/phi-vs-min/2026/12/05/2026020473",
-      "verifiedAt": "2026-12-05T18:15:09.865581Z"
+      "verifiedAt": "2026-12-06T00:08:12.540962Z"
     }
   },
   {
@@ -637,7 +604,7 @@
       "url": "https://www.nhl.com/gamecenter/uta-vs-lak/2026/12/05/2026020474",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/uta-vs-lak/2026/12/05/2026020474",
-      "verifiedAt": "2026-12-05T18:15:09.865634Z"
+      "verifiedAt": "2026-12-06T00:08:12.541052Z"
     }
   },
   {
@@ -680,7 +647,7 @@
       "url": "https://www.nhl.com/gamecenter/dal-vs-van/2026/12/05/2026020475",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/dal-vs-van/2026/12/05/2026020475",
-      "verifiedAt": "2026-12-05T18:15:09.865689Z"
+      "verifiedAt": "2026-12-06T00:08:12.541146Z"
     }
   }
 ]
