@@ -1,7 +1,7 @@
 {
   "compId": "NHL",
   "season": "2026/27",
-  "updatedAt": "2026-12-06T16:28:41.375099+00:00",
+  "updatedAt": "2026-12-06T22:52:17.205179+00:00",
   "groups": [
     {
       "name": "Конференция Восточная",
@@ -247,6 +247,23 @@
         },
         {
           "pos": 15,
+          "teamId": "nhl:pit",
+          "gp": 30,
+          "w": 11,
+          "wOT": 0,
+          "wSO": 0,
+          "lOT": 2,
+          "lSO": 0,
+          "l": 17,
+          "gf": 92,
+          "ga": 108,
+          "gd": -16,
+          "pts": 24,
+          "form": "W",
+          "zone": "OUT"
+        },
+        {
+          "pos": 16,
           "teamId": "nhl:det",
           "gp": 29,
           "w": 10,
@@ -259,23 +276,6 @@
           "ga": 88,
           "gd": -15,
           "pts": 23,
-          "form": "L",
-          "zone": "OUT"
-        },
-        {
-          "pos": 16,
-          "teamId": "nhl:pit",
-          "gp": 29,
-          "w": 10,
-          "wOT": 0,
-          "wSO": 0,
-          "lOT": 2,
-          "lSO": 0,
-          "l": 17,
-          "gf": 89,
-          "ga": 106,
-          "gd": -17,
-          "pts": 22,
           "form": "L",
           "zone": "OUT"
         }
@@ -440,6 +440,23 @@
         },
         {
           "pos": 10,
+          "teamId": "nhl:sjs",
+          "gp": 33,
+          "w": 13,
+          "wOT": 0,
+          "wSO": 0,
+          "lOT": 3,
+          "lSO": 0,
+          "l": 17,
+          "gf": 88,
+          "ga": 128,
+          "gd": -40,
+          "pts": 29,
+          "form": "OT",
+          "zone": "PO"
+        },
+        {
+          "pos": 11,
           "teamId": "nhl:ana",
           "gp": 30,
           "w": 13,
@@ -456,7 +473,7 @@
           "zone": "OUT"
         },
         {
-          "pos": 11,
+          "pos": 12,
           "teamId": "nhl:sea",
           "gp": 27,
           "w": 13,
@@ -470,23 +487,6 @@
           "gd": -8,
           "pts": 28,
           "form": "L",
-          "zone": "PO"
-        },
-        {
-          "pos": 12,
-          "teamId": "nhl:sjs",
-          "gp": 32,
-          "w": 13,
-          "wOT": 0,
-          "wSO": 0,
-          "lOT": 2,
-          "lSO": 0,
-          "l": 17,
-          "gf": 86,
-          "ga": 125,
-          "gd": -39,
-          "pts": 28,
-          "form": "W",
           "zone": "OUT"
         },
         {
@@ -827,18 +827,18 @@
         {
           "pos": 8,
           "teamId": "nhl:pit",
-          "gp": 29,
-          "w": 10,
+          "gp": 30,
+          "w": 11,
           "wOT": 0,
           "wSO": 0,
           "lOT": 2,
           "lSO": 0,
           "l": 17,
-          "gf": 89,
-          "ga": 106,
-          "gd": -17,
-          "pts": 22,
-          "form": "L",
+          "gf": 92,
+          "ga": 108,
+          "gd": -16,
+          "pts": 24,
+          "form": "W",
           "zone": "OUT"
         }
       ]
@@ -1025,6 +1025,23 @@
         },
         {
           "pos": 3,
+          "teamId": "nhl:sjs",
+          "gp": 33,
+          "w": 13,
+          "wOT": 0,
+          "wSO": 0,
+          "lOT": 3,
+          "lSO": 0,
+          "l": 17,
+          "gf": 88,
+          "ga": 128,
+          "gd": -40,
+          "pts": 29,
+          "form": "OT",
+          "zone": "PO"
+        },
+        {
+          "pos": 4,
           "teamId": "nhl:ana",
           "gp": 30,
           "w": 13,
@@ -1041,7 +1058,7 @@
           "zone": "OUT"
         },
         {
-          "pos": 4,
+          "pos": 5,
           "teamId": "nhl:sea",
           "gp": 27,
           "w": 13,
@@ -1055,23 +1072,6 @@
           "gd": -8,
           "pts": 28,
           "form": "L",
-          "zone": "PO"
-        },
-        {
-          "pos": 5,
-          "teamId": "nhl:sjs",
-          "gp": 32,
-          "w": 13,
-          "wOT": 0,
-          "wSO": 0,
-          "lOT": 2,
-          "lSO": 0,
-          "l": 17,
-          "gf": 86,
-          "ga": 125,
-          "gd": -39,
-          "pts": 28,
-          "form": "W",
           "zone": "OUT"
         },
         {
@@ -1456,6 +1456,23 @@
         },
         {
           "pos": 20,
+          "teamId": "nhl:sjs",
+          "gp": 33,
+          "w": 13,
+          "wOT": 0,
+          "wSO": 0,
+          "lOT": 3,
+          "lSO": 0,
+          "l": 17,
+          "gf": 88,
+          "ga": 128,
+          "gd": -40,
+          "pts": 29,
+          "form": "OT",
+          "zone": "PO"
+        },
+        {
+          "pos": 21,
           "teamId": "nhl:wsh",
           "gp": 27,
           "w": 14,
@@ -1472,7 +1489,7 @@
           "zone": "OUT"
         },
         {
-          "pos": 21,
+          "pos": 22,
           "teamId": "nhl:ana",
           "gp": 30,
           "w": 13,
@@ -1489,7 +1506,7 @@
           "zone": "OUT"
         },
         {
-          "pos": 22,
+          "pos": 23,
           "teamId": "nhl:sea",
           "gp": 27,
           "w": 13,
@@ -1503,23 +1520,6 @@
           "gd": -8,
           "pts": 28,
           "form": "L",
-          "zone": "PO"
-        },
-        {
-          "pos": 23,
-          "teamId": "nhl:sjs",
-          "gp": 32,
-          "w": 13,
-          "wOT": 0,
-          "wSO": 0,
-          "lOT": 2,
-          "lSO": 0,
-          "l": 17,
-          "gf": 86,
-          "ga": 125,
-          "gd": -39,
-          "pts": 28,
-          "form": "W",
           "zone": "OUT"
         },
         {
@@ -1626,6 +1626,23 @@
         },
         {
           "pos": 30,
+          "teamId": "nhl:pit",
+          "gp": 30,
+          "w": 11,
+          "wOT": 0,
+          "wSO": 0,
+          "lOT": 2,
+          "lSO": 0,
+          "l": 17,
+          "gf": 92,
+          "ga": 108,
+          "gd": -16,
+          "pts": 24,
+          "form": "W",
+          "zone": "OUT"
+        },
+        {
+          "pos": 31,
           "teamId": "nhl:det",
           "gp": 29,
           "w": 10,
@@ -1638,23 +1655,6 @@
           "ga": 88,
           "gd": -15,
           "pts": 23,
-          "form": "L",
-          "zone": "OUT"
-        },
-        {
-          "pos": 31,
-          "teamId": "nhl:pit",
-          "gp": 29,
-          "w": 10,
-          "wOT": 0,
-          "wSO": 0,
-          "lOT": 2,
-          "lSO": 0,
-          "l": 17,
-          "gf": 89,
-          "ga": 106,
-          "gd": -17,
-          "pts": 22,
           "form": "L",
           "zone": "OUT"
         },
