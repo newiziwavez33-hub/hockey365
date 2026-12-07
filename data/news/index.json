@@ -1,52 +1,436 @@
 {
   "news": [
     {
-      "id": "news-6729652",
-      "slug": "lish-odin-igrok-operezhaet-kancerova-v-gonke-bombardirov-sredi-novichkov-nhl",
-      "title": "Лишь один игрок опережает Канцерова в гонке бомбардиров среди новичков НХЛ",
-      "summary": "Нападающий «Чикаго Блэкхоукс» Роман Канцеров отметился результативной передачей в домашнем матче регулярного чемпионата Национальной хоккейной лиги с «Эдмонтон Ойлерз» (2:4).",
-      "content": "Нападающий «Чикаго Блэкхоукс» Роман Канцеров отметился результативной передачей в домашнем матче регулярного чемпионата Национальной хоккейной лиги с «Эдмонтон Ойлерз» (2:4).",
-      "image": "https://img.championat.com/news/big/s/s/lish-odin-igrok-operezhaet-kancerova-v-gonke-bombardirov-sredi-novichkov-nhl_1796614834836198762.jpg",
-      "publishedAt": "2026-12-07T03:40:40Z",
+      "id": "news-6730344",
+      "slug": "net-kreativa-fantazii-krikunov-raskritikoval-igru-ak-barsa",
+      "title": "«Нет креатива, фантазии». Крикунов раскритиковал игру «Ак Барса»",
+      "summary": "Бывший главный тренер сборной России Владимир Крикунов заявил, что у «Ак Барса» нет игры в нынешнем сезоне.",
+      "content": "Бывший главный тренер сборной России Владимир Крикунов заявил, что у «Ак Барса» нет игры в нынешнем сезоне.",
+      "image": "https://img.championat.com/news/big/r/m/net-kreativa-fantazii-krikun.jpg",
+      "publishedAt": "2026-12-07T14:14:08Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729652-lish-odin-igrok-operezhaet-kancerova-v-gonke-bombardirov-sredi-novichkov-nhl.html",
+      "url": "https://www.championat.com/hockey/news-6730344-net-kreativa-fantazii-krikunov-raskritikoval-igru-ak-barsa.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Ак Барс",
+        "Владимир Крикунов",
+        "Евгений Дадонов",
+        "Илья Сафонов"
+      ],
+      "relatedTeamIds": [
+        "khl:ak-bars"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6730306",
+      "slug": "skott-uilson-podelilsya-svoimi-oschuscheniyami-ot-igry-v-ska",
+      "title": "Скотт Уилсон поделился своими ощущениями от игры в СКА",
+      "summary": "Нападающий СКА Скотт Уилсон рассказал, как ощущает себя в команде.",
+      "content": "Нападающий СКА Скотт Уилсон рассказал, как ощущает себя в команде.",
+      "image": "https://img.championat.com/news/big/y/k/skott-uilson-podelilsya-svoi.jpg",
+      "publishedAt": "2026-12-07T13:49:54Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6730306-skott-uilson-podelilsya-svoimi-oschuscheniyami-ot-igry-v-ska.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "СКА",
+        "Скотт Уилсон"
+      ],
+      "relatedTeamIds": [
+        "khl:ska"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6730282",
+      "slug": "v-zal-slavy-otechestvennogo-hokkeya-vvedut-novyh-igrokov-i-trenerov-22-dekabrya",
+      "title": "В Зал славы отечественного хоккея введут новых игроков и тренеров 22 декабря",
+      "summary": "Президент Федерации хоккея России (ФХР) Владислав Третьяк сообщил, что 22 декабря состоится церемония включения новых игроков и тренеров в Зал славы отечественного хоккея.",
+      "content": "Президент Федерации хоккея России (ФХР) Владислав Третьяк сообщил, что 22 декабря состоится церемония включения новых игроков и тренеров в Зал славы отечественного хоккея.",
+      "image": "https://img.championat.com/news/big/v/g/v-zal-slavy-otechestvennogo-.jpg",
+      "publishedAt": "2026-12-07T13:33:09Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6730282-v-zal-slavy-otechestvennogo-hokkeya-vvedut-novyh-igrokov-i-trenerov-22-dekabrya.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Владислав Третьяк"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6730254",
+      "slug": "chelovek-akkuratnyj-dinamovskij-plyuschev-ocenil-rabotu-orehovskogo-v-dinamo",
+      "title": "«Человек аккуратный, «динамовский». Плющев оценил работу Ореховского в «Динамо»",
+      "summary": "Заслуженный тренер России Владимир Плющев оценил работу исполняющего обязанности главного тренера московского «Динамо» Олега Ореховского.",
+      "content": "Заслуженный тренер России Владимир Плющев оценил работу исполняющего обязанности главного тренера московского «Динамо» Олега Ореховского.",
+      "image": "https://img.championat.com/news/big/z/z/chelovek-akkuratnyj-dinamovs.jpg",
+      "publishedAt": "2026-12-07T13:17:23Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6730254-chelovek-akkuratnyj-dinamovskij-plyuschev-ocenil-rabotu-orehovskogo-v-dinamo.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Динамо Москва",
+        "Владимир Плющев",
+        "Олег Ореховский"
+      ],
+      "relatedTeamIds": [
+        "khl:dynamo-msk"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6730200",
+      "slug": "oschuschenie-budto-vsyo-proishodit-ne-nayavu-forvard-sent-luisa-ob-igre-s-ovechkinym-v-nhl",
+      "title": "«Ощущение, будто всё происходит не наяву». Форвард «Сент-Луиса» об игре с Овечкиным в НХЛ",
+      "summary": "Нападающий «Сент-Луис Блюз» Дилан Холлоуэй высказался об игре против форварда «Вашингтон Кэпиталз» Александра Овечкина, который проводит свой последний сезон в НХЛ.",
+      "content": "Нападающий «Сент-Луис Блюз» Дилан Холлоуэй высказался об игре против форварда «Вашингтон Кэпиталз» Александра Овечкина, который проводит свой последний сезон в НХЛ.",
+      "image": "https://img.championat.com/news/big/b/w/oschuschenie-budto-vsyo-proishodit-ne-nayavu-forvard-sent-luisa-ob-igre-s-ovechkinym-v-nhl_17966462071760301080.jpg",
+      "publishedAt": "2026-12-07T13:00:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6730200-oschuschenie-budto-vsyo-proishodit-ne-nayavu-forvard-sent-luisa-ob-igre-s-ovechkinym-v-nhl.html",
       "tags": [
         "Хоккей",
         "НХЛ",
         "Вашингтон Кэпиталз",
-        "Эдмонтон Ойлерз",
-        "Чикаго Блэкхоукс",
-        "Сан-Хосе Шаркс",
-        "Роман Канцеров",
-        "Коул Хатсон",
-        "Ивар Штенберг"
+        "Александр Овечкин",
+        "Сент-Луис Блюз",
+        "Дилан Холлоуэй"
       ],
       "relatedTeamIds": [
-        "nhl:chi",
-        "nhl:edm",
-        "nhl:sjs",
+        "nhl:stl",
+        "nhl:wsh"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8471214"
+      ]
+    },
+    {
+      "id": "news-6730230",
+      "slug": "nhl-ne-budet-ustraivat-ceremoniyu-v-chest-ovechkina-esli-on-pobyot-rekord-gretcki",
+      "title": "НХЛ не будет устраивать церемонию в честь Овечкина, если он побьёт рекорд Гретцки",
+      "summary": "Вице-комиссионер НХЛ Билл Дэйли заявил, что лига не будет устраивать церемонию в честь капитана «Вашингтон Кэпиталз» Александра Овечкина, если он побьёт рекорд Уэйна Гретцки по голам с учётом плей-офф.",
+      "content": "Вице-комиссионер НХЛ Билл Дэйли заявил, что лига не будет устраивать церемонию в честь капитана «Вашингтон Кэпиталз» Александра Овечкина, если он побьёт рекорд Уэйна Гретцки по голам с учётом плей-офф.",
+      "image": "https://img.championat.com/news/big/r/h/nhl-ne-budet-ustraivat-ceremoniyu-v-chest-ovechkina-esli-on-pobyot-rekord-gretcki_1796647769985966717.jpg",
+      "publishedAt": "2026-12-07T12:50:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6730230-nhl-ne-budet-ustraivat-ceremoniyu-v-chest-ovechkina-esli-on-pobyot-rekord-gretcki.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Эксклюзив",
+        "Вашингтон Кэпиталз",
+        "Александр Овечкин",
+        "Уэйн Гретцки",
+        "Билл Дэйли",
+        "Последний сезон Овечкина в НХЛ"
+      ],
+      "relatedTeamIds": [
+        "nhl:wsh"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8471214"
+      ]
+    },
+    {
+      "id": "news-6730190",
+      "slug": "vystavka-hokkejnoj-kollekcii-glavy-nornikelya-potanina-projdyot-v-moskve-s-22-dekabrya",
+      "title": "Выставка хоккейной коллекции главы «Норникеля» Потанина пройдёт в Москве с 22 декабря",
+      "summary": "Выставка «Олимпийская коллекция Владимира Потанина: 80 лет хоккейной славы» откроется в московском Новом Манеже, сообщает ТАСС.",
+      "content": "Выставка «Олимпийская коллекция Владимира Потанина: 80 лет хоккейной славы» откроется в московском Новом Манеже, сообщает ТАСС.",
+      "image": "https://img.championat.com/news/big/b/b/vystavka-hokkejnoj-kollekcii.jpg",
+      "publishedAt": "2026-12-07T12:15:00Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6730190-vystavka-hokkejnoj-kollekcii-glavy-nornikelya-potanina-projdyot-v-moskve-s-22-dekabrya.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Владимир Потанин"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6730128",
+      "slug": "legionery-traktora-ocenili-blyuda-russkoj-kuhni-po-desyatiballnoj-shkale",
+      "title": "Легионеры «Трактора» оценили блюда русской кухни по 10-балльной шкале",
+      "summary": "Легионеры «Трактора» попробовали блюда русской кухни и оценили их по 10-балльной шкале.",
+      "content": "Легионеры «Трактора» попробовали блюда русской кухни и оценили их по 10-балльной шкале.",
+      "image": "https://img.championat.com/news/big/c/x/legionery-traktora-ocenili-blyuda-russkoj-kuhni-po-10-ballnoj-shkale_1796644166331079649.jpg",
+      "publishedAt": "2026-12-07T11:40:30Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6730128-legionery-traktora-ocenili-blyuda-russkoj-kuhni-po-desyatiballnoj-shkale.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Трактор",
+        "Хенрик Хёукеланн",
+        "Борис Катчук",
+        "Нэйтан Легаре"
+      ],
+      "relatedTeamIds": [
+        "khl:traktor"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6730044",
+      "slug": "nabil-by-emu-lico-nikolishin-otreagiroval-na-slova-razina-nazvavshego-pedana-pupsikom",
+      "title": "«Набил бы ему лицо». Николишин отреагировал на слова Разина, назвавшего Педана «пупсиком»",
+      "summary": "Бронзовый призёр Олимпийских игр 2002 года, чемпион мира по хоккею 1993 года Андрей Николишин рассказал, как воспринял высказывания главного тренера СКА Андрея Разина, назвавшего «пупсиком» защитника Андрея Педана.",
+      "content": "Бронзовый призёр Олимпийских игр 2002 года, чемпион мира по хоккею 1993 года Андрей Николишин рассказал, как воспринял высказывания главного тренера СКА Андрея Разина, назвавшего «пупсиком» защитника Андрея Педана.",
+      "image": "https://img.championat.com/news/big/s/g/nabil-by-emu-lico-nikolishin-otreagiroval-na-slova-razina-nazvavshego-pedana-pupsikom_1796640097356792713.jpg",
+      "publishedAt": "2026-12-07T11:10:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6730044-nabil-by-emu-lico-nikolishin-otreagiroval-na-slova-razina-nazvavshego-pedana-pupsikom.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "СКА",
+        "Андрей Разин",
+        "Андрей Николишин",
+        "Андрей Педан"
+      ],
+      "relatedTeamIds": [
+        "khl:ska"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6729980",
+      "slug": "forvard-ottavy-poluchil-perelom-chelyusti-posle-broska-partnyora-po-komande",
+      "title": "Форвард «Оттавы» получил перелом челюсти после броска партнёра по команде",
+      "summary": "Нападающий «Оттавы Сенаторз» Уоррен Фёгеле получил перелом челюсти.",
+      "content": "Нападающий «Оттавы Сенаторз» Уоррен Фёгеле получил перелом челюсти.",
+      "image": "assets/images/news_nhl_season.jpg",
+      "publishedAt": "2026-12-07T10:45:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6729980-forvard-ottavy-poluchil-perelom-chelyusti-posle-broska-partnyora-po-komande.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Оттава Сенаторз",
+        "Уоррен Фёгеле"
+      ],
+      "relatedTeamIds": [
+        "nhl:ott"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6729994",
+      "slug": "khl-opredelila-luchshih-igrokov-13-j-nedeli-sezona-2026-2027",
+      "title": "КХЛ определила лучших игроков 13-й недели сезона-2026/2027",
+      "summary": "Комиссия по определению лучших хоккеистов определила лауреатов 13-й недели Фонбет Чемпионата КХЛ сезона-2026/2027 в четырёх номинациях.",
+      "content": "Комиссия по определению лучших хоккеистов определила лауреатов 13-й недели Фонбет Чемпионата КХЛ сезона-2026/2027 в четырёх номинациях.",
+      "image": "https://img.championat.com/news/big/f/u/khl-opredelila-luchshih-igro.jpg",
+      "publishedAt": "2026-12-07T10:20:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6729994-khl-opredelila-luchshih-igrokov-13-j-nedeli-sezona-2026-2027.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "ЦСКА",
+        "Динамо Москва",
+        "Автомобилист",
+        "Амур",
+        "Никита Нестеров",
+        "Владислав Подъяпольский"
+      ],
+      "relatedTeamIds": [
+        "khl:amur",
+        "khl:avtomobilist",
+        "khl:cska",
+        "khl:dynamo-msk"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6729942",
+      "slug": "rejting-trenerov-khl-orehovskij-byot-rekordy-v-dinamo-gatiyatulin-valitsya-s-ak-barsom",
+      "title": "Рейтинг тренеров КХЛ: Ореховский бьёт рекорды в «Динамо», Гатиятулин валится с «Ак Барсом»",
+      "summary": "Редакция «Чемпионата» составила рейтинг тренеров КХЛ сезона-2026/2027 на текущий момент.",
+      "content": "Редакция «Чемпионата» составила рейтинг тренеров КХЛ сезона-2026/2027 на текущий момент.",
+      "image": "https://img.championat.com/news/big/j/e/rejting-trenerov-khl-orehovs.jpg",
+      "publishedAt": "2026-12-07T10:00:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6729942-rejting-trenerov-khl-orehovskij-byot-rekordy-v-dinamo-gatiyatulin-valitsya-s-ak-barsom.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "СКА",
+        "ЦСКА",
+        "Авангард",
+        "Динамо Москва",
+        "Ак Барс",
+        "Салават Юлаев",
+        "Металлург Мг",
+        "Локомотив",
+        "Спартак",
+        "Трактор",
+        "Сибирь",
+        "Динамо Минск",
+        "Торпедо",
+        "Автомобилист",
+        "Барыс",
+        "Северсталь",
+        "Нефтехимик",
+        "Амур",
+        "Адмирал",
+        "Сочи",
+        "Лада",
+        "Шанхайские Драконы (Куньлунь Ред Стар)",
+        "Дмитрий Квартальнов",
+        "Андрей Разин",
+        "Алексей Кудашов",
+        "Игорь Никитин",
+        "Анвар Гатиятулин",
+        "Алексей Жамнов",
+        "Виктор Козлов",
+        "Михаил Кравец",
+        "Ги Буше",
+        "Александр Андриевский",
+        "Олег Браташ",
+        "Андрей Козырев",
+        "Игорь Гришин",
+        "Олег Ореховский",
+        "Ярослав Люзенков",
+        "Сергей Брылин",
+        "Алексей Исаков",
+        "Скотт Гордон",
+        "Митч Лав",
+        "Игорь Горбенко",
+        "Константин Шафранов",
+        "Андрей Миронов — тренер"
+      ],
+      "relatedTeamIds": [
+        "khl:admiral",
+        "khl:ak-bars",
+        "khl:amur",
+        "khl:avangard",
+        "khl:avtomobilist",
+        "khl:barys",
+        "khl:cska",
+        "khl:dynamo-mns",
+        "khl:dynamo-msk",
+        "khl:kunlun",
+        "khl:lada",
+        "khl:lokomotiv",
+        "khl:metallurg-mg",
+        "khl:neftekhimik",
+        "khl:salavat-yulaev",
+        "khl:severstal",
+        "khl:sibir",
+        "khl:ska",
+        "khl:sochi",
+        "khl:spartak",
+        "khl:torpedo",
+        "khl:traktor"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6729922",
+      "slug": "eto-mnogoe-govorit-o-sostoyanii-razdevalki-plyuschev-raskritikoval-rabotu-razina-v-ska",
+      "title": "«Это многое говорит о состоянии раздевалки». Плющев раскритиковал работу Разина в СКА",
+      "summary": "Заслуженный тренер России Владимир Плющев подверг критике главного тренера СКА Андрея Разина и дал прогноз на развитие ситуации в петербургском клубе.",
+      "content": "Заслуженный тренер России Владимир Плющев подверг критике главного тренера СКА Андрея Разина и дал прогноз на развитие ситуации в петербургском клубе.",
+      "image": "https://img.championat.com/news/big/c/k/eto-mnogoe-govorit-o-sostoyanii-razdevalki-plyuschev-raskritikoval-rabotu-razina-v-ska_1796633799634147592.jpg",
+      "publishedAt": "2026-12-07T09:40:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6729922-eto-mnogoe-govorit-o-sostoyanii-razdevalki-plyuschev-raskritikoval-rabotu-razina-v-ska.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Металлург Мг",
+        "Андрей Разин",
+        "Владимир Плющев"
+      ],
+      "relatedTeamIds": [
+        "khl:metallurg-mg",
+        "khl:ska"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6729926",
+      "slug": "vratar-cska-gamzin-vyzvan-v-sbornuyu-rossiya-25-dlya-uchastiya-v-kubke-pervogo-kanala",
+      "title": "Вратарь ЦСКА Гамзин вызван в сборную «Россия 25» для участия в Кубке Первого канала",
+      "summary": "Вратарь ЦСКА Дмитрий Гамзин вызван в сборную «Россия 25» для участия в Кубке Первого канала, сообщила пресс-служба ФХР.",
+      "content": "Вратарь ЦСКА Дмитрий Гамзин вызван в сборную «Россия 25» для участия в Кубке Первого канала, сообщила пресс-служба ФХР.",
+      "image": "https://img.championat.com/news/big/s/k/vratar-cska-gamzin-vyzvan-v-.jpg",
+      "publishedAt": "2026-12-07T09:15:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6729926-vratar-cska-gamzin-vyzvan-v-sbornuyu-rossiya-25-dlya-uchastiya-v-kubke-pervogo-kanala.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "ЦСКА",
+        "Сборная России 25 — хоккей",
+        "Дмитрий Гамзин",
+        "Кубок Первого канала 2026"
+      ],
+      "relatedTeamIds": [
+        "khl:cska"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6729430",
+      "slug": "raspisanie-matchej-nhl-v-noch-na-8-dekabrya-2026-goda",
+      "title": "Расписание матчей НХЛ в ночь на 8 декабря 2026 года",
+      "summary": "В ночь на 8 декабря пройдут очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
+      "content": "В ночь на 8 декабря пройдут очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
+      "image": "https://img.championat.com/news/big/h/d/raspisanie-matchej-nhl-v-noch-na-8-dekabrya-2026-goda_1796588546422304247.jpg",
+      "publishedAt": "2026-12-07T09:00:06Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6729430-raspisanie-matchej-nhl-v-noch-na-8-dekabrya-2026-goda.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Вашингтон Кэпиталз",
+        "Тампа-Бэй Лайтнинг",
+        "Нью-Йорк Рейнджерс",
+        "Колорадо Эвеланш",
+        "Коламбус Блю Джекетс",
+        "Нью-Йорк Айлендерс",
+        "Нью-Джерси Дэвилз",
+        "Ванкувер Кэнакс"
+      ],
+      "relatedTeamIds": [
+        "nhl:cbj",
+        "nhl:col",
+        "nhl:njd",
+        "nhl:nyi",
+        "nhl:nyr",
+        "nhl:tbl",
+        "nhl:van",
         "nhl:wsh"
       ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6729642",
-      "slug": "malkin-priznan-vtoroj-zvezdoj-matcha-nhl-s-pittsburg-san-hose-murashov-tretej",
-      "title": "Малкин признан второй звездой матча НХЛ с «Питтсбург» — «Сан-Хосе». Мурашов — третьей",
-      "summary": "Российский нападающий «Питтсбург Пингвинз» Евгений Малкин отметился двумя голевыми передачами в матче регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Сан-Хосе Шаркс» (3:2 ОТ) и был признан экспе...",
-      "content": "Российский нападающий «Питтсбург Пингвинз» Евгений Малкин отметился двумя голевыми передачами в матче регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Сан-Хосе Шаркс» (3:2 ОТ) и был признан экспертами НХЛ второй звездой встречи.",
-      "image": "https://img.championat.com/news/big/t/g/malkin-priznan-vtoroj-zvezdoj-matcha-nhl-s-pittsburg-san-hose-murashov-tretej_17966141121910216862.jpg",
-      "publishedAt": "2026-12-07T03:28:33Z",
+      "id": "news-6729866",
+      "slug": "kto-to-na-ego-meste-mog-by-prosto-otbyvat-nomer-rast-ob-igre-krosbi-v-sezone",
+      "title": "«Кто-то на его месте мог бы просто отбывать номер». Раст — об игре Кросби в сезоне",
+      "summary": "Нападающий «Питтсбург Пингвинз» Брайан Раст высказался об игре капитана команды Сидни Кросби в текущем сезоне.",
+      "content": "Нападающий «Питтсбург Пингвинз» Брайан Раст высказался об игре капитана команды Сидни Кросби в текущем сезоне.",
+      "image": "https://img.championat.com/news/big/x/i/kto-to-na-ego-meste-mog-by-prosto-otbyvat-nomer-rast-ob-igre-krosbi-v-sezone_1796630499145195541.jpg",
+      "publishedAt": "2026-12-07T08:40:04Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729642-malkin-priznan-vtoroj-zvezdoj-matcha-nhl-s-pittsburg-san-hose-murashov-tretej.html",
+      "url": "https://www.championat.com/hockey/news-6729866-kto-to-na-ego-meste-mog-by-prosto-otbyvat-nomer-rast-ob-igre-krosbi-v-sezone.html",
       "tags": [
         "Хоккей",
         "НХЛ",
         "Питтсбург Пингвинз",
-        "Евгений Малкин",
         "Сан-Хосе Шаркс",
         "Сидни Кросби",
-        "Сергей Мурашов"
+        "Брайан Раст"
       ],
       "relatedTeamIds": [
         "nhl:pit",
@@ -55,51 +439,187 @@
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6729640",
-      "slug": "konnor-makdevid-nabral-50-assistov-za-sezon-i-ustanovil-rekord-veka-v-nhl",
-      "title": "Коннор Макдэвид набрал 50 ассистов за сезон и установил рекорд века в НХЛ",
-      "summary": "«Эдмонтон Ойлерз» обыграл «Чикаго Блэкхоукс» в матче регулярного чемпионата НХЛ.",
-      "content": "«Эдмонтон Ойлерз» обыграл «Чикаго Блэкхоукс» в матче регулярного чемпионата НХЛ.",
-      "image": "https://img.championat.com/news/big/m/l/konnor-makdevid-nabral-50-assistov-za-sezon-i-ustanovil-rekord-veka-v-nhl_17966132631406815020.jpg",
-      "publishedAt": "2026-12-07T03:26:05Z",
+      "id": "news-6729808",
+      "slug": "evgenij-malkin-povtoril-svoyo-dostizhenie-2009-goda-svyazannoe-s-golami-krosbi",
+      "title": "Евгений Малкин повторил своё достижение 2009 года, связанное с голами Кросби",
+      "summary": "Российский нападающий «Питтсбург Пингвинз» Евгений Малкин отметился двумя результативными передачами в матче с «Сан-Хосе Шаркс» (3:2 ОТ) и повторил своё достижение 2009 года.",
+      "content": "Российский нападающий «Питтсбург Пингвинз» Евгений Малкин отметился двумя результативными передачами в матче с «Сан-Хосе Шаркс» (3:2 ОТ) и повторил своё достижение 2009 года.",
+      "image": "https://img.championat.com/news/big/l/x/evgenij-malkin-povtoril-svoyo-dostizhenie-2009-goda-svyazannoe-s-golami-krosbi_17966277401753212604.jpg",
+      "publishedAt": "2026-12-07T08:10:04Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729640-konnor-makdevid-nabral-50-assistov-za-sezon-i-ustanovil-rekord-veka-v-nhl.html",
+      "url": "https://www.championat.com/hockey/news-6729808-evgenij-malkin-povtoril-svoyo-dostizhenie-2009-goda-svyazannoe-s-golami-krosbi.html",
       "tags": [
         "Хоккей",
         "НХЛ",
-        "Эдмонтон Ойлерз",
-        "Чикаго Блэкхоукс",
-        "Коннор Макдэвид",
-        "Уэйн Гретцки",
-        "Марио Лемье"
+        "Питтсбург Пингвинз",
+        "Евгений Малкин",
+        "Сан-Хосе Шаркс",
+        "Сидни Кросби"
       ],
       "relatedTeamIds": [
-        "nhl:chi",
-        "nhl:edm"
+        "nhl:pit",
+        "nhl:sjs"
       ],
-      "relatedPlayerIds": [
-        "nhl:p_8478402"
-      ]
+      "relatedPlayerIds": []
     },
     {
-      "id": "news-6729638",
-      "slug": "monreal-kanadiens-ottava-senatorz-rezultat-matcha-7-dekabrya-2026-schyot-1-2-regulyarnyj-chempionat-nhl-2026-2027",
-      "title": "«Оттава» с Зубом одержала волевую победу над «Монреалем», забив дважды в концовке",
-      "summary": "В ночь с 6 на 7 декабря в канадском Монреале на стадионе «Белл-центр» завершился очередной матч регулярного чемпионата Национальной хоккейной лиги, в котором «Монреаль Канадиенс» принимал «Оттаву Сенаторз».",
-      "content": "В ночь с 6 на 7 декабря в канадском Монреале на стадионе «Белл-центр» завершился очередной матч регулярного чемпионата Национальной хоккейной лиги, в котором «Монреаль Канадиенс» принимал «Оттаву Сенаторз».",
-      "image": "https://img.championat.com/news/big/g/h/ottava-s-zubom-oderzhala-volevuyu-pobedu-nad-monrealem-zabiv-dvazhdy-v-koncovke_1796612908387128537.jpg",
-      "publishedAt": "2026-12-07T03:08:32Z",
+      "id": "news-6729816",
+      "slug": "stali-izvestny-eschyo-troe-belorusskih-hokkeistov-vybrannyh-na-match-zvyozd-khl",
+      "title": "Стали известны ещё трое белорусских хоккеистов, выбранных на Матч звёзд КХЛ",
+      "summary": "По итогам голосования представителей СМИ команду KHL BLR Stars пополняют нападающие Егор Римашевский («Динамо» Москва), Иван Дроздов (ЦСКА) и Даниил Сотишвили («Динамо» Минск).",
+      "content": "По итогам голосования представителей СМИ команду KHL BLR Stars пополняют нападающие Егор Римашевский («Динамо» Москва), Иван Дроздов (ЦСКА) и Даниил Сотишвили («Динамо» Минск).",
+      "image": "https://img.championat.com/news/big/d/q/stali-izvestny-eschyo-troe-b.jpg",
+      "publishedAt": "2026-12-07T07:45:04Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729638-monreal-kanadiens-ottava-senatorz-rezultat-matcha-7-dekabrya-2026-schyot-1-2-regulyarnyj-chempionat-nhl-2026-2027.html",
+      "url": "https://www.championat.com/hockey/news-6729816-stali-izvestny-eschyo-troe-belorusskih-hokkeistov-vybrannyh-na-match-zvyozd-khl.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "ЦСКА",
+        "Динамо Москва",
+        "Динамо Минск",
+        "Матч звёзд КХЛ",
+        "Егор Римашевский",
+        "Иван Дроздов",
+        "Даниил Сотишвили"
+      ],
+      "relatedTeamIds": [
+        "khl:cska",
+        "khl:dynamo-mns",
+        "khl:dynamo-msk"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6729794",
+      "slug": "krosbi-vyshel-na-vtoroe-mesto-po-matcham-s-dvumya-i-bolee-ochkami-v-regulyarkah-i-plej-off-nhl",
+      "title": "Кросби вышел на второе место по матчам с двумя и более очками в регулярках и плей-офф НХЛ",
+      "summary": "Звёздный нападающий «Питтсбург Пингвинз» Сидни Кросби отметился дублем в матче регулярного чемпионата Национальной хоккейной лиги с «Сан-Хосе Шаркс» (3:2 ОТ) и вышел на второе место в истории НХЛ по матчам с двумя и б...",
+      "content": "Звёздный нападающий «Питтсбург Пингвинз» Сидни Кросби отметился дублем в матче регулярного чемпионата Национальной хоккейной лиги с «Сан-Хосе Шаркс» (3:2 ОТ) и вышел на второе место в истории НХЛ по матчам с двумя и более очками в регулярных чемпионатах и плей-офф.",
+      "image": "https://img.championat.com/news/big/x/d/krosbi-vyshel-na-vtoroe-mesto-po-matcham-s-dvumya-i-bolee-ochkami-v-regulyarkah-i-plej-off_17966272822120486611.jpg",
+      "publishedAt": "2026-12-07T07:20:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6729794-krosbi-vyshel-na-vtoroe-mesto-po-matcham-s-dvumya-i-bolee-ochkami-v-regulyarkah-i-plej-off-nhl.html",
       "tags": [
         "Хоккей",
         "НХЛ",
-        "Видео",
+        "Питтсбург Пингвинз",
+        "Сидни Кросби",
+        "Яромир Ягр",
+        "Уэйн Гретцки",
+        "Марк Мессье"
+      ],
+      "relatedTeamIds": [
+        "nhl:pit",
+        "nhl:sjs"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6728784",
+      "slug": "andrej-nazarov-podvyol-itog-regulyarnogo-chempionata-khl-pered-pauzoj-na-kubok-pervogo-kanala",
+      "title": "Андрей Назаров подвёл итог регулярного чемпионата КХЛ перед паузой на Кубок Первого канала",
+      "summary": "Известный тренер Андрей Назаров подвёл итоги регулярного чемпионата КХЛ перед недельной паузой на Кубок Первого канала.",
+      "content": "Известный тренер Андрей Назаров подвёл итоги регулярного чемпионата КХЛ перед недельной паузой на Кубок Первого канала.",
+      "image": "https://img.championat.com/news/big/d/w/andrej-nazarov-podvyol-itog-regulyarnogo-chempionata-khl-pered-pauzoj-na-kubok-pervogo-kan_1796563530614183352.jpg",
+      "publishedAt": "2026-12-07T07:00:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6728784-andrej-nazarov-podvyol-itog-regulyarnogo-chempionata-khl-pered-pauzoj-na-kubok-pervogo-kanala.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Эксклюзив",
+        "Андрей Назаров"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6729764",
+      "slug": "s-detstva-lyubil-nablyudat-za-ih-igroj-selebrini-o-rekorde-malkina-krosbi-i-letanga",
+      "title": "«С детства любил наблюдать за их игрой». Селебрини — о рекорде Малкина, Кросби и Летанга",
+      "summary": "Капитан «Сан-Хосе Шаркс» Маклин Селебрини высказался о том, что легендарное трио «Питтсбург Пингвинз» Сидни Кросби — Евгений Малкин — Крис Летанг установили рекорд по количеству матчей в регулярном чемпионате и плей-о...",
+      "content": "Капитан «Сан-Хосе Шаркс» Маклин Селебрини высказался о том, что легендарное трио «Питтсбург Пингвинз» Сидни Кросби — Евгений Малкин — Крис Летанг установили рекорд по количеству матчей в регулярном чемпионате и плей-офф, проведённых вместе.",
+      "image": "https://img.championat.com/news/big/d/e/s-detstva-lyubil-nablyudat-za-ih-igroj-selebrini-o-rekorde-malkina-krosbi-i-letanga_1796625683103960824.jpg",
+      "publishedAt": "2026-12-07T06:45:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6729764-s-detstva-lyubil-nablyudat-za-ih-igroj-selebrini-o-rekorde-malkina-krosbi-i-letanga.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Питтсбург Пингвинз",
+        "Евгений Малкин",
+        "Сан-Хосе Шаркс",
+        "Сидни Кросби",
+        "Крис Летанг",
+        "Маклин Селебрини"
+      ],
+      "relatedTeamIds": [
+        "nhl:pit",
+        "nhl:sjs"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6729700",
+      "slug": "bolshaya-chest-vyjti-s-nim-na-lyod-rossijskij-vratar-pittsburga-murashov-o-krosbi",
+      "title": "«Большая честь выйти с ним на лёд». Российский вратарь «Питтсбурга» Мурашов — о Кросби",
+      "summary": "Российский вратарь «Питтсбург Пингвинз» Сергей Мурашов высказался об игре в одной команде с канадским форвардом Сидни Кросби.",
+      "content": "Российский вратарь «Питтсбург Пингвинз» Сергей Мурашов высказался об игре в одной команде с канадским форвардом Сидни Кросби.",
+      "image": "https://img.championat.com/news/big/e/t/bolshaya-chest-vyjti-s-nim-na-lyod-rossijskij-vratar-pittsburga-murashov-o-krosbi_1796620395270644066.jpg",
+      "publishedAt": "2026-12-07T06:20:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6729700-bolshaya-chest-vyjti-s-nim-na-lyod-rossijskij-vratar-pittsburga-murashov-o-krosbi.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Питтсбург Пингвинз",
+        "Сидни Кросби",
+        "Сергей Мурашов"
+      ],
+      "relatedTeamIds": [
+        "nhl:pit"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6727232",
+      "slug": "cvoih-ne-brosaem-sbornaya-rossii-po-hokkeyu-podpisala-dogovor-s-ligoj-stavok",
+      "title": "«Cвоих не бросаем!» Сборная России по хоккею подписала договор с «Лигой Ставок»",
+      "summary": "Букмекерская компания «Лига Ставок» возобновила сотрудничество со сборной России по хоккею в статусе премиального партнёра национальной команды и официального партнёра Федерации хоккея России.",
+      "content": "Букмекерская компания «Лига Ставок» возобновила сотрудничество со сборной России по хоккею в статусе премиального партнёра национальной команды и официального партнёра Федерации хоккея России.",
+      "image": "assets/images/hero_banner.jpg",
+      "publishedAt": "2026-12-07T06:00:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6727232-cvoih-ne-brosaem-sbornaya-rossii-po-hokkeyu-podpisala-dogovor-s-ligoj-stavok.html",
+      "tags": [
+        "Хоккей",
+        "Кубок Первого канала",
+        "Роман Ротенберг",
+        "Владислав Третьяк",
+        "Сборная России 25 — хоккей",
+        "Лига Ставок"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6729712",
+      "slug": "stalo-izvestno-pochemu-demidov-ostalsya-vne-zayavki-monrealya-na-igru-nhl-s-ottavoj",
+      "title": "Стало известно, почему Демидов остался вне заявки «Монреаля» на игру НХЛ с «Оттавой»",
+      "summary": "Главный тренер «Монреаль Канадиенс» Мартен Сан-Луи сообщил, почему форвард канадской команды Иван Демидов не сыграл в матче регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Оттавой Сенаторз» (1:2).",
+      "content": "Главный тренер «Монреаль Канадиенс» Мартен Сан-Луи сообщил, почему форвард канадской команды Иван Демидов не сыграл в матче регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Оттавой Сенаторз» (1:2).",
+      "image": "https://img.championat.com/news/big/k/x/stalo-izvestno-pochemu-demidov-ostalsya-vne-zayavki-monrealya-na-igru-nhl-s-ottavoj_17966229111884756569.jpg",
+      "publishedAt": "2026-12-07T05:55:13Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6729712-stalo-izvestno-pochemu-demidov-ostalsya-vne-zayavki-monrealya-na-igru-nhl-s-ottavoj.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
         "Монреаль Канадиенс",
         "Оттава Сенаторз",
-        "Артём Зуб",
-        "Ник Судзуки",
-        "Дилан Козенс"
+        "Иван Демидов — хоккей",
+        "Мартен Сан-Луи"
       ],
       "relatedTeamIds": [
         "nhl:mtl",
@@ -108,673 +628,253 @@
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6729634",
-      "slug": "gol-podkolzina-s-pyatyu-ochkami-makdevida-i-drajzajtlya-pomogli-edmontonu-obygrat-chikago",
-      "title": "Гол Подколзина с пятью очками Макдэвида и Драйзайтля помогли «Эдмонтону» обыграть «Чикаго»",
-      "summary": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором встречались «Чикаго Блэкхоукс» и «Эдмонтон Ойлерз».",
-      "content": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором встречались «Чикаго Блэкхоукс» и «Эдмонтон Ойлерз».",
-      "image": "https://img.championat.com/news/big/p/x/gol-podkolzina-s-pyatyu-ochkami-makdevida-i-drajzajtlya-pomogli-edmontonu-obygrat-chikago_1796612633636893139.jpg",
-      "publishedAt": "2026-12-07T03:02:19Z",
+      "id": "news-6729708",
+      "slug": "panarin-opublikoval-post-otnositelno-smerti-babushki",
+      "title": "Панарин опубликовал пост относительно смерти бабушки",
+      "summary": "Российский нападающий «Лос-Анджелес Кингз» Артемий Панарин сообщил в социальных сетях о смерти бабушки.",
+      "content": "Российский нападающий «Лос-Анджелес Кингз» Артемий Панарин сообщил в социальных сетях о смерти бабушки.",
+      "image": "https://img.championat.com/news/big/x/i/panarin-opublikoval-post-otnositelno-smerti-babushki_17966222751160496856.jpg",
+      "publishedAt": "2026-12-07T05:44:37Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729634-gol-podkolzina-s-pyatyu-ochkami-makdevida-i-drajzajtlya-pomogli-edmontonu-obygrat-chikago.html",
+      "url": "https://www.championat.com/hockey/news-6729708-panarin-opublikoval-post-otnositelno-smerti-babushki.html",
       "tags": [
         "Хоккей",
         "НХЛ",
-        "Эдмонтон Ойлерз",
-        "Чикаго Блэкхоукс",
-        "Коннор Макдэвид",
-        "Леон Драйзайтль",
-        "Василий Подколзин",
-        "Роман Канцеров"
+        "Артемий Панарин",
+        "Лос-Анджелес Кингз"
       ],
       "relatedTeamIds": [
+        "nhl:lak",
+        "nhl:nyr"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8478550"
+      ]
+    },
+    {
+      "id": "news-6729374",
+      "slug": "raspisanie-matchej-mhl-na-7-dekabrya-2026-goda",
+      "title": "Расписание матчей МХЛ на 7 декабря 2026 года",
+      "summary": "Сегодня, 7 декабря, пройдут очередные матчи регулярного чемпионата OLIMPBET Молодёжной хоккейной лиги.",
+      "content": "Сегодня, 7 декабря, пройдут очередные матчи регулярного чемпионата OLIMPBET Молодёжной хоккейной лиги.",
+      "image": "assets/images/hero_banner.jpg",
+      "publishedAt": "2026-12-07T05:40:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6729374-raspisanie-matchej-mhl-na-7-dekabrya-2026-goda.html",
+      "tags": [
+        "Хоккей",
+        "МХЛ",
+        "МХК Омские Ястребы",
+        "МХК Алмаз",
+        "МХК Тайфун"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6729694",
+      "slug": "7-dekabrya-glavnye-novosti-sporta-rezultaty-futbola-nhl-i-nba-shahmaty-volejbol",
+      "title": "11 голов в матче «Атлетико», Малкин и Кросби набрали четыре очка в НХЛ. Главное к утру",
+      "summary": "«Атлетико» проиграл «Бетису» в матче 15-го тура Ла Лиги с 11 забитыми мячами, звёздные ветераны Сидни Кросби и Евгений Малкин набрали четыре очка, чем помогли «Питтсбург Пингвинз» обыграть «Сан-Хосе Шаркс» во встрече ...",
+      "content": "«Атлетико» проиграл «Бетису» в матче 15-го тура Ла Лиги с 11 забитыми мячами, звёздные ветераны Сидни Кросби и Евгений Малкин набрали четыре очка, чем помогли «Питтсбург Пингвинз» обыграть «Сан-Хосе Шаркс» во встрече НХЛ, «Тоттенхэм Хотспур» и «Арсенал» сыграли вничью в дерби Северного Лондона в 14-м туре АПЛ.",
+      "image": "https://img.championat.com/news/big/h/x/11-golov-v-matche-atletiko-malkin-i-krosbi-nabrali-chetyre-ochka-v-nhl-glavnoe-k-utru_17966213881805565336.jpg",
+      "publishedAt": "2026-12-07T05:30:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/football/news-6729694-7-dekabrya-glavnye-novosti-sporta-rezultaty-futbola-nhl-i-nba-shahmaty-volejbol.html",
+      "tags": [
+        "Футбол",
+        "РПЛ",
+        "Италия",
+        "Испания",
+        "MLS / МЛС",
+        "Хоккей",
+        "НХЛ",
+        "Баскетбол",
+        "НБА",
+        "Авто",
+        "Формула-1",
+        "Другие",
+        "Шахматы. Гукеш – Синдаров",
+        "Волейбол",
+        "Женская Суперлига",
+        "Краснодар",
+        "Рубин Казань",
+        "Ред Булл",
+        "Арсенал Лондон",
+        "Ювентус",
+        "Лос-Анджелес Лейкерс",
+        "Макларен",
+        "Милан",
+        "Атлетико Мадрид",
+        "Тоттенхэм Хотспур",
+        "Макс Ферстаппен",
+        "Питтсбург Пингвинз",
+        "Статистика",
+        "Эдмонтон Ойлерз",
+        "Оклахома-Сити Тандер",
+        "Денвер Наггетс",
+        "Евгений Малкин",
+        "Чикаго Блэкхоукс",
+        "Сан-Хосе Шаркс",
+        "АПЛ",
+        "Сакраменто Кингз",
+        "Ландо Норрис",
+        "Лука Дончич",
+        "Сидни Кросби",
+        "Джордж Расселл",
+        "Бетис",
+        "Коннор Макдэвид",
+        "Статистика НБА",
+        "Никола Йокич",
+        "Удинезе",
+        "Примера",
+        "Андреа Кими Антонелли",
+        "Серия А",
+        "Парма",
+        "Леон Драйзайтль",
+        "ЖВК Локомотив Калининград",
+        "МЛС",
+        "Василий Подколзин",
+        "ЖВК Минчанка",
+        "Гукеш Доммараджу",
+        "Жавохир Синдаров",
+        "Ванкувер Уайткэпс",
+        "Шарлотт"
+      ],
+      "relatedTeamIds": [
+        "khl:lokomotiv",
         "nhl:chi",
-        "nhl:edm"
+        "nhl:edm",
+        "nhl:lak",
+        "nhl:pit",
+        "nhl:sjs",
+        "nhl:van"
       ],
       "relatedPlayerIds": [
         "nhl:p_8478402"
       ]
     },
     {
-      "id": "news-6729594",
-      "slug": "karberi-prokommentiroval-pobedu-vashingtona-v-matche-s-kalgari-so-schyotom-10-3",
-      "title": "Карбери прокомментировал победу «Вашингтона» в матче с «Калгари» со счётом 10:3",
-      "summary": "Главный тренер «Вашингтон Кэпиталз» Спенсер Карбери прокомментировал победу команды в матче регулярного чемпионата НХЛ с «Калгари Флэймз» со счётом 10:3.",
-      "content": "Главный тренер «Вашингтон Кэпиталз» Спенсер Карбери прокомментировал победу команды в матче регулярного чемпионата НХЛ с «Калгари Флэймз» со счётом 10:3.",
-      "image": "https://img.championat.com/news/big/i/g/karberi-prokommentiroval-pobedu-vashingtona-v-matche-s-kalgari-so-schyotom-10-3_1796607652616497461.jpg",
-      "publishedAt": "2026-12-07T01:41:00Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729594-karberi-prokommentiroval-pobedu-vashingtona-v-matche-s-kalgari-so-schyotom-10-3.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Вашингтон Кэпиталз",
-        "Калгари Флэймз",
-        "Спенсер Карбери"
-      ],
-      "relatedTeamIds": [
-        "nhl:cgy",
-        "nhl:wsh"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729592",
-      "slug": "malkin-voshyol-v-top-4-igrokov-ne-iz-severnoj-ameriki-po-chislu-peredach-na-pervye-goly-v-nhl",
-      "title": "Малкин вошёл в топ-4 игроков не из Северной Америки по числу передач на первые голы в НХЛ",
-      "summary": "Российский форвард «Питтсбург Пингвинз» Евгений Малкин в 150-й раз в карьере ассистировал при первой шайбе своей команды в матче НХЛ.",
-      "content": "Российский форвард «Питтсбург Пингвинз» Евгений Малкин в 150-й раз в карьере ассистировал при первой шайбе своей команды в матче НХЛ.",
-      "image": "https://img.championat.com/news/big/n/w/malkin-voshyol-v-top-4-igrokov-ne-iz-severnoj-ameriki-po-chislu-peredach-na-pervye-goly-v-_17966063951982264727.jpg",
-      "publishedAt": "2026-12-07T01:19:56Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729592-malkin-voshyol-v-top-4-igrokov-ne-iz-severnoj-ameriki-po-chislu-peredach-na-pervye-goly-v-nhl.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Евгений Малкин",
-        "Яромир Ягр",
-        "Анже Копитар"
-      ],
-      "relatedTeamIds": [
-        "nhl:pit"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729574",
-      "slug": "malkin-vyshel-18-e-mesto-v-gonke-bombardirov-vseh-vremyon-nhl-s-uchyotom-kubka-stenli",
-      "title": "Малкин вышел на 18-е место в гонке бомбардиров всех времён НХЛ с учётом Кубка Стэнли",
-      "summary": "Российский нападающий «Питтсбург Пингвинз» Евгений Малкин отметился двумя голевыми передачами в матче регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Сан-Хосе Шаркс» (3:2 ОТ) и улучшил свои пока...",
-      "content": "Российский нападающий «Питтсбург Пингвинз» Евгений Малкин отметился двумя голевыми передачами в матче регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Сан-Хосе Шаркс» (3:2 ОТ) и улучшил свои показатели в рейтинге игроков по системе «гол+пас» в истории североамериканской лиги с учётом плей-офф.",
-      "image": "https://img.championat.com/news/big/b/w/malkin-vyshel-na-18-e-mesto-v-gonke-bombardirov-vseh-vremyon-nhl-s-uchyotom-kubka-stenli_17966138341039870940.jpg",
-      "publishedAt": "2026-12-07T01:11:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729574-malkin-vyshel-18-e-mesto-v-gonke-bombardirov-vseh-vremyon-nhl-s-uchyotom-kubka-stenli.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Питтсбург Пингвинз",
-        "Статистика",
-        "Евгений Малкин",
-        "Сан-Хосе Шаркс",
-        "Рекорд",
-        "Уэйн Гретцки",
-        "Яри Курри"
-      ],
-      "relatedTeamIds": [
-        "nhl:pit",
-        "nhl:sjs"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729580",
-      "slug": "sent-luis-blyuz-neshvill-predatorz-rezultat-matcha-7-dekabrya-2026-schet-5-4-ot-regulyarnyj-chempionat-nhl-2026-2027",
-      "title": "«Сент-Луис» отыгрался с 0:2 и одолел «Нэшвилл» в овертайме матча НХЛ. У Торопченко — «+1»",
-      "summary": "В ночь с 6 на 7 декабря в Сент-Луисе на стадионе «Энтерпрайз-центр» завершился очередной матч регулярного чемпионата Национальной хоккейной лиги, в котором «Сент-Луис Блюз» принимал «Нэшвилл Предаторз».",
-      "content": "В ночь с 6 на 7 декабря в Сент-Луисе на стадионе «Энтерпрайз-центр» завершился очередной матч регулярного чемпионата Национальной хоккейной лиги, в котором «Сент-Луис Блюз» принимал «Нэшвилл Предаторз».",
-      "image": "https://img.championat.com/news/big/u/z/sent-luis-otygralsya-s-0-2-i-odolel-neshvill-v-overtajme-matcha-nhl-u-toropchenko-1_179660493090827663.jpg",
-      "publishedAt": "2026-12-07T00:55:31Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729580-sent-luis-blyuz-neshvill-predatorz-rezultat-matcha-7-dekabrya-2026-schet-5-4-ot-regulyarnyj-chempionat-nhl-2026-2027.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Видео",
-        "Сент-Луис Блюз",
-        "Нэшвилл Предаторз",
-        "Павел Бучневич",
-        "Стивен Стэмкос",
-        "Алексей Торопченко",
-        "Джонатан Маршессо",
-        "Роман Йози",
-        "Филип Форсберг",
-        "Колтон Парэйко",
-        "Пиус Зутер"
-      ],
-      "relatedTeamIds": [
-        "nhl:nsh",
-        "nhl:stl"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729552",
-      "slug": "krosbi-pobil-veteranskij-rekord-pittsburga-prinadlezhavshij-letangu",
-      "title": "39-летний Кросби побил ветеранский рекорд «Питтсбурга», принадлежавший Летангу",
-      "summary": "Звёздный нападающий «Питтсбург Пингвинз» Сидни Кросби отметился дублем в матче регулярного чемпионата Национальной хоккейной лиги с «Сан-Хосе Шаркс» (3:2 ОТ).",
-      "content": "Звёздный нападающий «Питтсбург Пингвинз» Сидни Кросби отметился дублем в матче регулярного чемпионата Национальной хоккейной лиги с «Сан-Хосе Шаркс» (3:2 ОТ).",
-      "image": "https://img.championat.com/news/big/f/v/39-letnij-krosbi-pobil-veteranskij-rekord-pittsburga-prinadlezhavshij-letangu_1796600785818024206.jpg",
-      "publishedAt": "2026-12-06T23:46:13Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729552-krosbi-pobil-veteranskij-rekord-pittsburga-prinadlezhavshij-letangu.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Питтсбург Пингвинз",
-        "Статистика",
-        "Сан-Хосе Шаркс",
-        "Сидни Кросби",
-        "Крис Летанг"
-      ],
-      "relatedTeamIds": [
-        "nhl:pit",
-        "nhl:sjs"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729544",
-      "slug": "krosbi-povtoril-dostizhenie-pokoryavsheesya-11-igrokam-v-istorii-nhl-rekordsmen-ovechkin",
-      "title": "Кросби повторил достижение, покорявшееся 11 игрокам в истории НХЛ. Рекордсмен — Овечкин",
-      "summary": "Звёздный нападающий «Питтсбург Пингвинз» Сидни Кросби отметился дублем в матче регулярного чемпионата Национальной хоккейной лиги с «Сан-Хосе Шаркс» (3:2 ОТ), а один из голов канадца был забит в третьем периоде и помо...",
-      "content": "Звёздный нападающий «Питтсбург Пингвинз» Сидни Кросби отметился дублем в матче регулярного чемпионата Национальной хоккейной лиги с «Сан-Хосе Шаркс» (3:2 ОТ), а один из голов канадца был забит в третьем периоде и помог «Пингвинз» сравнять счёт в игре.",
-      "image": "https://img.championat.com/news/big/e/a/krosbi-povtoril-dostizhenie-pokoryavsheesya-11-igrokam-v-istorii-nhl-rekordsmen-ovechkin_17965995851310442598.jpg",
-      "publishedAt": "2026-12-06T23:26:26Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729544-krosbi-povtoril-dostizhenie-pokoryavsheesya-11-igrokam-v-istorii-nhl-rekordsmen-ovechkin.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Александр Овечкин",
-        "Питтсбург Пингвинз",
-        "Статистика",
-        "Сан-Хосе Шаркс",
-        "Сидни Кросби"
-      ],
-      "relatedTeamIds": [
-        "nhl:pit",
-        "nhl:sjs",
-        "nhl:wsh"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8471214"
-      ]
-    },
-    {
-      "id": "news-6729542",
-      "slug": "krosbi-vplotnuyu-priblizilsya-k-rekordu-ovechkina-v-nhl",
-      "title": "Кросби вплотную приблизился к рекорду Овечкина в НХЛ",
-      "summary": "Канадский нападающий Сидни Кросби забросил 26-ю шайбу в овертаймах за карьеру в НХЛ и приблизился на один гол к Александру Овечкину (27), который удерживает рекорд лиги по этому показателю.",
-      "content": "Канадский нападающий Сидни Кросби забросил 26-ю шайбу в овертаймах за карьеру в НХЛ и приблизился на один гол к Александру Овечкину (27), который удерживает рекорд лиги по этому показателю.",
-      "image": "https://img.championat.com/news/big/x/j/krosbi-vplotnuyu-priblizilsya-k-rekordu-ovechkina-v-nhl_17965991541462154486.jpg",
-      "publishedAt": "2026-12-06T23:19:15Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729542-krosbi-vplotnuyu-priblizilsya-k-rekordu-ovechkina-v-nhl.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Вашингтон Кэпиталз",
-        "Александр Овечкин",
-        "Питтсбург Пингвинз",
-        "Сидни Кросби"
-      ],
-      "relatedTeamIds": [
-        "nhl:pit",
-        "nhl:wsh"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8471214"
-      ]
-    },
-    {
-      "id": "news-6729532",
-      "slug": "malkin-ustupaet-tolko-ovechkinu-i-eschyo-dvum-evropejcam-po-matcham-s-neskolkimi-ochkami-v-nhl",
-      "title": "Малкин уступает только Овечкину и ещё двум европейцам по матчам с несколькими очками в НХЛ",
-      "summary": "Российский нападающий «Питтсбург Пингвинз» Евгений Малкин (0+2) в 385-й раз за карьеру набрал не менее двух очков за один матч НХЛ.",
-      "content": "Российский нападающий «Питтсбург Пингвинз» Евгений Малкин (0+2) в 385-й раз за карьеру набрал не менее двух очков за один матч НХЛ.",
-      "image": "https://img.championat.com/news/big/z/u/malkin-ustupaet-tolko-ovechkinu-i-eschyo-dvum-evropejcam-po-matcham-s-neskolkimi-ochkami-v_17965977471715684682.jpg",
-      "publishedAt": "2026-12-06T22:55:49Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729532-malkin-ustupaet-tolko-ovechkinu-i-eschyo-dvum-evropejcam-po-matcham-s-neskolkimi-ochkami-v-nhl.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Александр Овечкин",
-        "Евгений Малкин",
-        "Яромир Ягр",
-        "Яри Курри"
-      ],
-      "relatedTeamIds": [
-        "nhl:pit",
-        "nhl:wsh"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8471214"
-      ]
-    },
-    {
-      "id": "news-6729526",
-      "slug": "pittsburg-pingvinz-san-hose-sharks-rezultat-matcha-6-dekabrya-2026-schet-3-2-ot-regulyarnyj-chempionat-nhl-2026-2027",
-      "title": "Дубль Кросби и две передачи Малкина помогли «Питтсбургу» обыграть «Сан-Хосе»",
-      "summary": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором «Питтсбург Пингвинз» принимал «Сан-Хосе Шаркс».",
-      "content": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором «Питтсбург Пингвинз» принимал «Сан-Хосе Шаркс».",
-      "image": "https://img.championat.com/news/big/w/n/dubl-krosbi-i-dve-peredachi-malkina-pomogli-pittsburgu-obygrat-san-hose_1796596905235100411.jpg",
-      "publishedAt": "2026-12-06T22:41:49Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729526-pittsburg-pingvinz-san-hose-sharks-rezultat-matcha-6-dekabrya-2026-schet-3-2-ot-regulyarnyj-chempionat-nhl-2026-2027.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Питтсбург Пингвинз",
-        "Евгений Малкин",
-        "Сан-Хосе Шаркс",
-        "Сидни Кросби"
-      ],
-      "relatedTeamIds": [
-        "nhl:pit",
-        "nhl:sjs"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729366",
-      "slug": "rezultaty-matchej-mhl-na-6-dekabrya-2026-goda",
-      "title": "Результаты матчей МХЛ на 6 декабря 2026 года",
-      "summary": "Сегодня, 6 декабря, прошли очередные матчи регулярного чемпионата OLIMPBET Молодёжной хоккейной лиги.",
-      "content": "Сегодня, 6 декабря, прошли очередные матчи регулярного чемпионата OLIMPBET Молодёжной хоккейной лиги.",
+      "id": "news-6729358",
+      "slug": "raspisanie-matchej-vhl-na-7-dekabrya-2026-goda",
+      "title": "Расписание матчей ВХЛ на 7 декабря 2026 года",
+      "summary": "Сегодня, 7 декабря, пройдут четыре матча OLIMPBET Чемпионата России — ВХЛ.",
+      "content": "Сегодня, 7 декабря, пройдут четыре матча OLIMPBET Чемпионата России — ВХЛ.",
       "image": "assets/images/hero_banner.jpg",
-      "publishedAt": "2026-12-06T20:50:05Z",
+      "publishedAt": "2026-12-07T05:20:05Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729366-rezultaty-matchej-mhl-na-6-dekabrya-2026-goda.html",
+      "url": "https://www.championat.com/hockey/news-6729358-raspisanie-matchej-vhl-na-7-dekabrya-2026-goda.html",
       "tags": [
         "Хоккей",
-        "МХЛ",
-        "МХК Локо",
-        "МХК Толпар",
-        "МХК Реактор",
-        "МХК Динамо",
-        "МХК Спутник Альметьевск"
+        "ВХЛ",
+        "Химик",
+        "Торос",
+        "Зауралье",
+        "Звезда",
+        "Омские Крылья",
+        "Молот",
+        "АКМ",
+        "Калуга"
       ],
       "relatedTeamIds": [],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6729356",
-      "slug": "rezultaty-matchej-vhl-na-6-dekabrya-2026-goda",
-      "title": "Результаты матчей ВХЛ на 6 декабря 2026 года",
-      "summary": "Сегодня, 6 декабря, прошли два матча OLIMPBET Чемпионата России — ВХЛ.",
-      "content": "Сегодня, 6 декабря, прошли два матча OLIMPBET Чемпионата России — ВХЛ.",
-      "image": "assets/images/news_spartak_traktor.jpg",
-      "publishedAt": "2026-12-06T20:40:05Z",
+      "id": "news-6729698",
+      "slug": "rezultaty-matchej-nhl-na-7-dekabrya-2026-goda",
+      "title": "Результаты матчей НХЛ на 7 декабря 2026 года",
+      "summary": "В ночь на 7 декабря прошли очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
+      "content": "В ночь на 7 декабря прошли очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
+      "image": "https://img.championat.com/news/big/v/h/rezultaty-matchej-nhl-na-7-dekabrya-2026-goda_17966201631669315787.jpg",
+      "publishedAt": "2026-12-07T05:10:05Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729356-rezultaty-matchej-vhl-na-6-dekabrya-2026-goda.html",
-      "tags": [
-        "Хоккей",
-        "ВХЛ",
-        "Буран",
-        "Южный Урал Орск",
-        "Тамбов",
-        "Магнитка"
-      ],
-      "relatedTeamIds": [
-        "khl:metallurg-mg"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729436",
-      "slug": "kozyrev-nazval-prichiny-porazheniya-severstali-v-matche-s-salavatom-yulaevym",
-      "title": "Козырев назвал причины поражения «Северстали» в матче с «Салаватом Юлаевым»",
-      "summary": "Главный тренер ХК «Северсталь» Андрей Козырев прокомментировал поражение в гостевом матче с «Салаватом Юлаевым» (2:3).",
-      "content": "Главный тренер ХК «Северсталь» Андрей Козырев прокомментировал поражение в гостевом матче с «Салаватом Юлаевым» (2:3).",
-      "image": "https://img.championat.com/news/big/u/g/kozyrev-nazval-prichiny-pora.jpg",
-      "publishedAt": "2026-12-06T20:35:06Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729436-kozyrev-nazval-prichiny-porazheniya-severstali-v-matche-s-salavatom-yulaevym.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Салават Юлаев",
-        "Северсталь",
-        "Андрей Козырев"
-      ],
-      "relatedTeamIds": [
-        "khl:salavat-yulaev",
-        "khl:severstal"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729342",
-      "slug": "rezultaty-matchej-khl-na-6-dekabrya-2026-goda",
-      "title": "Результаты матчей КХЛ на 6 декабря 2026 года",
-      "summary": "Сегодня, 6 декабря, продолжился регулярный чемпионат Фонбет Континентальной хоккейной лиги сезона-2026/2027.",
-      "content": "Сегодня, 6 декабря, продолжился регулярный чемпионат Фонбет Континентальной хоккейной лиги сезона-2026/2027.",
-      "image": "https://img.championat.com/news/big/b/h/rezultaty-matchej-khl-na-6-dekabrya-2026-goda_17965837811934020840.jpg",
-      "publishedAt": "2026-12-06T20:30:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729342-rezultaty-matchej-khl-na-6-dekabrya-2026-goda.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "ЦСКА",
-        "Авангард",
-        "Динамо Москва",
-        "Ак Барс",
-        "Салават Юлаев",
-        "Спартак",
-        "Динамо Минск",
-        "Барыс",
-        "Северсталь",
-        "Амур",
-        "Адмирал",
-        "Сочи",
-        "Лада",
-        "Шанхайские Драконы (Куньлунь Ред Стар)"
-      ],
-      "relatedTeamIds": [
-        "khl:admiral",
-        "khl:ak-bars",
-        "khl:amur",
-        "khl:avangard",
-        "khl:barys",
-        "khl:cska",
-        "khl:dynamo-mns",
-        "khl:dynamo-msk",
-        "khl:kunlun",
-        "khl:lada",
-        "khl:salavat-yulaev",
-        "khl:severstal",
-        "khl:sochi",
-        "khl:spartak"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729416",
-      "slug": "kanadskij-forvard-salavata-yulaeva-menya-nemnozhko-pugaet-holod-v-ufe",
-      "title": "Канадский форвард «Салавата Юлаева»: меня немножко пугает холод в Уфе",
-      "summary": "Канадский нападающий «Салавата Юлаева» Мэттью Маджио высказался о победе в матче с «Северсталью» (3:2), где он стал автором победного гола на последней минуте встречи.",
-      "content": "Канадский нападающий «Салавата Юлаева» Мэттью Маджио высказался о победе в матче с «Северсталью» (3:2), где он стал автором победного гола на последней минуте встречи.",
-      "image": "https://img.championat.com/news/big/j/e/kanadskij-forvard-salavata-yulaeva-menya-nemnozhko-pugaet-holod-v-ufe_17965877111996084494.jpg",
-      "publishedAt": "2026-12-06T20:15:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729416-kanadskij-forvard-salavata-yulaeva-menya-nemnozhko-pugaet-holod-v-ufe.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Салават Юлаев",
-        "Северсталь",
-        "Мэттью Маджио"
-      ],
-      "relatedTeamIds": [
-        "khl:salavat-yulaev",
-        "khl:severstal"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729406",
-      "slug": "ochen-obidno-forvard-ak-barsa-o-propuschennoj-shajbe-v-koncovke-igry-s-dinamo",
-      "title": "«Очень обидно». Форвард «Ак Барса» — о пропущенной шайбе в концовке игры с «Динамо»",
-      "summary": "Форвард «Ак Барса» Григорий Денисенко высказался после домашнего поражения от московского «Динамо» (0:1).",
-      "content": "Форвард «Ак Барса» Григорий Денисенко высказался после домашнего поражения от московского «Динамо» (0:1).",
-      "image": "https://img.championat.com/news/big/j/a/ochen-obidno-forvard-ak-barsa-o-propuschennoj-shajbe-v-koncovke-igry-s-dinamo_17965872231150668920.jpg",
-      "publishedAt": "2026-12-06T20:00:46Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729406-ochen-obidno-forvard-ak-barsa-o-propuschennoj-shajbe-v-koncovke-igry-s-dinamo.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Динамо Москва",
-        "Ак Барс",
-        "Григорий Денисенко"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:dynamo-msk"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729324",
-      "slug": "sergej-brylin-ocenil-svoyu-rabotu-v-minskom-dinamo-v-pervoj-polovine-sezona-khl",
-      "title": "Сергей Брылин оценил свою работу в минском «Динамо» в первой половине сезона КХЛ",
-      "summary": "Главный тренер минского «Динамо» Сергей Брылин подвёл итоги первой половины регулярного чемпионата, в котором специалист дебютировал в роли главного тренера.",
-      "content": "Главный тренер минского «Динамо» Сергей Брылин подвёл итоги первой половины регулярного чемпионата, в котором специалист дебютировал в роли главного тренера.",
-      "image": "https://img.championat.com/news/big/z/d/sergej-brylin-ocenil-svoyu-r.jpg",
-      "publishedAt": "2026-12-06T19:30:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729324-sergej-brylin-ocenil-svoyu-rabotu-v-minskom-dinamo-v-pervoj-polovine-sezona-khl.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Динамо Минск",
-        "Сергей Брылин"
-      ],
-      "relatedTeamIds": [
-        "khl:dynamo-mns"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729306",
-      "slug": "ochen-vazhnaya-dlya-nas-pobeda-brylin-ob-uspehe-minskogo-dinamo-v-matche-s-sochi",
-      "title": "«Очень важная для нас победа». Брылин — об успехе минского «Динамо» в матче с «Сочи»",
-      "summary": "Главный тренер минского «Динамо» Сергей Брылин подвёл итоги победного матча с «Сочи» (2:0) и отметил игру вратаря Василия Демченко.",
-      "content": "Главный тренер минского «Динамо» Сергей Брылин подвёл итоги победного матча с «Сочи» (2:0) и отметил игру вратаря Василия Демченко.",
-      "image": "https://img.championat.com/news/big/c/j/ochen-vazhnaya-dlya-nas-pobeda-brylin-ob-uspehe-minskogo-dinamo-v-matche-s-sochi_17965843291032784375.jpg",
-      "publishedAt": "2026-12-06T19:10:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729306-ochen-vazhnaya-dlya-nas-pobeda-brylin-ob-uspehe-minskogo-dinamo-v-matche-s-sochi.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Динамо Минск",
-        "Сочи",
-        "Василий Демченко",
-        "Сергей Брылин"
-      ],
-      "relatedTeamIds": [
-        "khl:dynamo-mns",
-        "khl:sochi"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729292",
-      "slug": "nervnaya-sistema-rabotaet-s-pereboyami-trener-admirala-o-slozhnostyah-akklimatizacii",
-      "title": "«Нервная система работает с перебоями». Тренер «Адмирала» — о сложностях акклиматизации",
-      "summary": "Главный тренер «Адмирала» Олег Браташ оценил победу в гостевом матче с «Шанхайскими Драконами» (5:2).",
-      "content": "Главный тренер «Адмирала» Олег Браташ оценил победу в гостевом матче с «Шанхайскими Драконами» (5:2).",
-      "image": "https://img.championat.com/news/big/e/h/nervnaya-sistema-rabotaet-s-.jpg",
-      "publishedAt": "2026-12-06T18:45:06Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729292-nervnaya-sistema-rabotaet-s-pereboyami-trener-admirala-o-slozhnostyah-akklimatizacii.html",
+      "url": "https://www.championat.com/hockey/news-6729698-rezultaty-matchej-nhl-na-7-dekabrya-2026-goda.html",
       "tags": [
         "Хоккей",
         "НХЛ",
-        "Адмирал",
-        "Шанхайские Драконы (Куньлунь Ред Стар)",
-        "Олег Браташ"
+        "Питтсбург Пингвинз",
+        "Эдмонтон Ойлерз",
+        "Монреаль Канадиенс",
+        "Сент-Луис Блюз",
+        "Чикаго Блэкхоукс",
+        "Сан-Хосе Шаркс",
+        "Оттава Сенаторз",
+        "Нэшвилл Предаторз",
+        "Виннипег Джетс",
+        "Баффало Сэйбрз",
+        "Анахайм Дакс",
+        "Сиэтл Кракен"
       ],
       "relatedTeamIds": [
-        "khl:admiral",
-        "khl:kunlun"
+        "nhl:ana",
+        "nhl:buf",
+        "nhl:chi",
+        "nhl:edm",
+        "nhl:mtl",
+        "nhl:nsh",
+        "nhl:ott",
+        "nhl:pit",
+        "nhl:sea",
+        "nhl:sjs",
+        "nhl:stl",
+        "nhl:wpg"
       ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6729288",
-      "slug": "lav-rasskazal-nad-kakimi-komponentami-budut-rabotat-drakony-vo-vremya-pauzy-v-khl",
-      "title": "Лав рассказал, над какими компонентами будут работать «драконы» во время паузы в КХЛ",
-      "summary": "Главный тренер «Шанхайских Драконов» Митч Лав прокомментировал поражение в домашнем матче с «Адмиралом» (2:5).",
-      "content": "Главный тренер «Шанхайских Драконов» Митч Лав прокомментировал поражение в домашнем матче с «Адмиралом» (2:5).",
-      "image": "https://img.championat.com/news/big/f/o/lav-rasskazal-nad-kakimi-komponentami-budut-rabotat-drakony-vo-vremya-pauzy-v-khl_17965816951395895981.jpg",
-      "publishedAt": "2026-12-06T18:25:05Z",
+      "id": "news-6729648",
+      "slug": "leon-drajzajtl-povtoril-rekord-nhl-ustanovlennyj-mario-leme-v-xx-veke",
+      "title": "Леон Драйзайтль повторил рекорд НХЛ, установленный Марио Лемье в XX веке",
+      "summary": "Нападающий «Эдмонтон Ойлерз» Леон Драйзайтль повторил историческое достижение Национальной хоккейной лиги по продолжительности результативной серии в матчах с «Чикаго Блэкхоукс».",
+      "content": "Нападающий «Эдмонтон Ойлерз» Леон Драйзайтль повторил историческое достижение Национальной хоккейной лиги по продолжительности результативной серии в матчах с «Чикаго Блэкхоукс».",
+      "image": "https://img.championat.com/news/big/s/s/leon-drajzajtl-povtoril-rekord-nhl-ustanovlennyj-mario-leme-v-xx-veke_17966137081172206071.jpg",
+      "publishedAt": "2026-12-07T04:47:09Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729288-lav-rasskazal-nad-kakimi-komponentami-budut-rabotat-drakony-vo-vremya-pauzy-v-khl.html",
+      "url": "https://www.championat.com/hockey/news-6729648-leon-drajzajtl-povtoril-rekord-nhl-ustanovlennyj-mario-leme-v-xx-veke.html",
       "tags": [
         "Хоккей",
-        "КХЛ",
-        "Адмирал",
-        "Шанхайские Драконы (Куньлунь Ред Стар)",
-        "Митч Лав"
+        "НХЛ",
+        "Эдмонтон Ойлерз",
+        "Чикаго Блэкхоукс",
+        "Леон Драйзайтль",
+        "Марио Лемье"
       ],
       "relatedTeamIds": [
-        "khl:admiral",
-        "khl:kunlun"
+        "nhl:chi",
+        "nhl:edm"
       ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6729254",
-      "slug": "vsyo-reshil-odin-epizod-gatiyatulin-ocenil-porazhenie-ak-barsa-ot-moskovskogo-dinamo",
-      "title": "«Всё решил один эпизод». Гатиятулин оценил поражение «Ак Барса» от московского «Динамо»",
-      "summary": "Главный тренер «Ак Барса» Анвар Гатиятулин прокомментировал поражение с минимальным счётом в матче с московским «Динамо» (0:1).",
-      "content": "Главный тренер «Ак Барса» Анвар Гатиятулин прокомментировал поражение с минимальным счётом в матче с московским «Динамо» (0:1).",
-      "image": "https://img.championat.com/news/big/d/y/vsyo-reshil-odin-epizod-gati.jpg",
-      "publishedAt": "2026-12-06T18:05:05Z",
+      "id": "news-6729660",
+      "slug": "makdevid-na-13-ochkov-otorvalsya-ot-blizhajshego-presledovatelya-v-gonke-bombardirov-nhl",
+      "title": "Макдэвид на 13 очков оторвался от ближайшего преследователя в гонке бомбардиров НХЛ",
+      "summary": "Нападающий «Эдмонтон Ойлерз» Коннор Макдэвид продолжает лидировать в гонке лучших бомбардиров регулярного чемпионата НХЛ.",
+      "content": "Нападающий «Эдмонтон Ойлерз» Коннор Макдэвид продолжает лидировать в гонке лучших бомбардиров регулярного чемпионата НХЛ.",
+      "image": "https://img.championat.com/news/big/y/f/makdevid-na-13-ochkov-otorvalsya-ot-blizhajshego-presledovatelya-v-gonke-bombardirov-nhl_179661538730227061.jpg",
+      "publishedAt": "2026-12-07T04:00:04Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729254-vsyo-reshil-odin-epizod-gatiyatulin-ocenil-porazhenie-ak-barsa-ot-moskovskogo-dinamo.html",
+      "url": "https://www.championat.com/hockey/news-6729660-makdevid-na-13-ochkov-otorvalsya-ot-blizhajshego-presledovatelya-v-gonke-bombardirov-nhl.html",
       "tags": [
         "Хоккей",
-        "КХЛ",
-        "Динамо Москва",
-        "Ак Барс",
-        "Анвар Гатиятулин"
+        "НХЛ",
+        "Эдмонтон Ойлерз",
+        "Миннесота Уайлд",
+        "Нью-Джерси Дэвилз",
+        "Кирилл Капризов",
+        "Коннор Макдэвид",
+        "Леон Драйзайтль",
+        "Джек Хьюз",
+        "Эван Бушар"
       ],
       "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:dynamo-msk"
+        "nhl:edm",
+        "nhl:min",
+        "nhl:njd"
       ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729246",
-      "slug": "oleg-orehovskij-ocenil-devyatuyu-podryad-pobedu-moskovskogo-dinamo-v-khl",
-      "title": "Олег Ореховский оценил девятую подряд победу московского «Динамо» в КХЛ",
-      "summary": "Исполняющий обязанности главного тренера московского «Динамо» Олег Ореховский высказался о победе над «Ак Барсом» (1:0), которая стала девятой подряд для бело-голубых.",
-      "content": "Исполняющий обязанности главного тренера московского «Динамо» Олег Ореховский высказался о победе над «Ак Барсом» (1:0), которая стала девятой подряд для бело-голубых.",
-      "image": "https://img.championat.com/news/big/s/w/oleg-orehovskij-ocenil-devya.jpg",
-      "publishedAt": "2026-12-06T17:45:06Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729246-oleg-orehovskij-ocenil-devyatuyu-podryad-pobedu-moskovskogo-dinamo-v-khl.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Динамо Москва",
-        "Ак Барс",
-        "Олег Ореховский"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:dynamo-msk"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729198",
-      "slug": "my-den-v-karete-dva-peshkom-glavnyj-trener-lady-ocenil-igru-komandy-v-sezone",
-      "title": "«Мы день в карете, два — пешком». Главный тренер «Лады» оценил игру команды в сезоне",
-      "summary": "Главный тренер «Лады» Игорь Горбенко прокомментировал поражение в домашнем матче с ЦСКА (2:3), которое стало пятым подряд для тольяттинской команды.",
-      "content": "Главный тренер «Лады» Игорь Горбенко прокомментировал поражение в домашнем матче с ЦСКА (2:3), которое стало пятым подряд для тольяттинской команды.",
-      "image": "https://img.championat.com/news/big/f/t/my-den-v-karete-dva-peshkom-glavnyj-trener-lady-ocenil-igru-komandy-v-sezone_17965778431971987511.jpg",
-      "publishedAt": "2026-12-06T17:20:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729198-my-den-v-karete-dva-peshkom-glavnyj-trener-lady-ocenil-igru-komandy-v-sezone.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "ЦСКА",
-        "Игорь Никитин",
-        "Игорь Горбенко"
-      ],
-      "relatedTeamIds": [
-        "khl:cska"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729178",
-      "slug": "gde-to-fokusa-ne-hvatalo-nikitin-vyskazalsya-o-gostevoj-pobede-cska-nad-ladoj",
-      "title": "«Где-то фокуса не хватало». Никитин высказался о гостевой победе ЦСКА над «Ладой»",
-      "summary": "Главный тренер команды ЦСКА Игорь Никитин высказался о гостевой победе в матче с «Ладой» (3:2).",
-      "content": "Главный тренер команды ЦСКА Игорь Никитин высказался о гостевой победе в матче с «Ладой» (3:2).",
-      "image": "https://img.championat.com/news/big/e/k/gde-to-fokusa-ne-hvatalo-nik.jpg",
-      "publishedAt": "2026-12-06T17:00:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729178-gde-to-fokusa-ne-hvatalo-nikitin-vyskazalsya-o-gostevoj-pobede-cska-nad-ladoj.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "ЦСКА",
-        "Лада",
-        "Игорь Никитин"
-      ],
-      "relatedTeamIds": [
-        "khl:cska",
-        "khl:lada"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729114",
-      "slug": "dinamo-mn-sochi-rezultat-matcha-6-dekabrya-2026-goda-schet-2-0-regulyarnyj-chempionat-khl-2026-2027",
-      "title": "Минское «Динамо» впервые в текущем сезоне обыграло ХК «Сочи»",
-      "summary": "Сегодня, 6 декабря, в Минске на стадионе «Минск-Арена» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местное «Динамо» принимало «Сочи».",
-      "content": "Сегодня, 6 декабря, в Минске на стадионе «Минск-Арена» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местное «Динамо» принимало «Сочи».",
-      "image": "https://img.championat.com/news/big/l/e/minskoe-dinamo-vpervye-v-tekuschem-sezone-obygralo-hk-sochi_179657415291600427.jpg",
-      "publishedAt": "2026-12-06T16:27:03Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729114-dinamo-mn-sochi-rezultat-matcha-6-dekabrya-2026-goda-schet-2-0-regulyarnyj-chempionat-khl-2026-2027.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Динамо Минск",
-        "Сочи"
-      ],
-      "relatedTeamIds": [
-        "khl:dynamo-mns",
-        "khl:sochi"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729098",
-      "slug": "shanhajskie-drakony-admiral-rezultat-matcha-6-dekabrya-2026-goda-schet-2-5-regulyarnyj-chempionat-khl-2026-2027",
-      "title": "«Шанхайские Драконы» уступили «Адмиралу» в матче с семью голами",
-      "summary": "Сегодня, 6 декабря, в Санкт-Петербурге на стадионе «СКА Арена» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором «Шанхайские Драконы» принимали «Адмирал».",
-      "content": "Сегодня, 6 декабря, в Санкт-Петербурге на стадионе «СКА Арена» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором «Шанхайские Драконы» принимали «Адмирал».",
-      "image": "https://img.championat.com/news/big/n/r/shanhajskie-drakony-ustupili-admiralu-v-matche-s-semyu-golami_1796573438804277682.jpg",
-      "publishedAt": "2026-12-06T16:10:44Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729098-shanhajskie-drakony-admiral-rezultat-matcha-6-dekabrya-2026-goda-schet-2-5-regulyarnyj-chempionat-khl-2026-2027.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Адмирал",
-        "Шанхайские Драконы (Куньлунь Ред Стар)"
-      ],
-      "relatedTeamIds": [
-        "khl:admiral",
-        "khl:kunlun",
-        "khl:ska"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6729086",
-      "slug": "ak-bars-dinamo-m-rezultat-matcha-6-dekabrya-2026-goda-schet-0-1-regulyarnyj-chempionat-khl-2026-2027",
-      "title": "Московское «Динамо» одержало девятую победу подряд, всухую обыграв «Ак Барс»",
-      "summary": "Сегодня, 6 декабря, в Казани на стадионе «Татнефть-Арена» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местный «Ак Барс» принимал московское «Динамо».",
-      "content": "Сегодня, 6 декабря, в Казани на стадионе «Татнефть-Арена» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местный «Ак Барс» принимал московское «Динамо».",
-      "image": "https://img.championat.com/news/big/z/o/moskovskoe-dinamo-oderzhalo-devyatuyu-pobedu-podryad-vsuhuyu-obygrav-ak-bars_17965731161046209874.jpg",
-      "publishedAt": "2026-12-06T16:05:17Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6729086-ak-bars-dinamo-m-rezultat-matcha-6-dekabrya-2026-goda-schet-0-1-regulyarnyj-chempionat-khl-2026-2027.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Динамо Москва",
-        "Ак Барс"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:dynamo-msk"
-      ],
-      "relatedPlayerIds": []
+      "relatedPlayerIds": [
+        "nhl:p_8478402"
+      ]
     }
   ]
 }
