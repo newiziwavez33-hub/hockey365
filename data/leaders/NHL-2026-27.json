@@ -31,7 +31,7 @@
         "playerId": "nhl:p_8481559",
         "playerName": "Jack Hughes",
         "teamId": "nhl:njd",
-        "value": 42
+        "value": 44
       }
     ],
     "goals": [
@@ -150,15 +150,15 @@
         "value": 0.92
       },
       {
-        "playerId": "nhl:p_8477424",
-        "playerName": "Juuse Saros",
-        "teamId": "nhl:nsh",
-        "value": 0.915
-      },
-      {
         "playerId": "nhl:p_8478009",
         "playerName": "Ilya Sorokin",
         "teamId": "nhl:nyi",
+        "value": 0.918
+      },
+      {
+        "playerId": "nhl:p_8477424",
+        "playerName": "Juuse Saros",
+        "teamId": "nhl:nsh",
         "value": 0.915
       }
     ]
