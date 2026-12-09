@@ -7,13 +7,13 @@
         "playerId": "nhl:p_8478402",
         "playerName": "Connor McDavid",
         "teamId": "nhl:edm",
-        "value": 69
+        "value": 70
       },
       {
         "playerId": "nhl:p_8477934",
         "playerName": "Leon Draisaitl",
         "teamId": "nhl:edm",
-        "value": 56
+        "value": 57
       },
       {
         "playerId": "nhl:p_8478864",
@@ -51,7 +51,7 @@
         "playerId": "nhl:p_8478398",
         "playerName": "Kyle Connor",
         "teamId": "nhl:wpg",
-        "value": 22
+        "value": 23
       },
       {
         "playerId": "nhl:p_8478864",
@@ -80,22 +80,22 @@
         "value": 36
       },
       {
-        "playerId": "nhl:p_8478864",
-        "playerName": "Kirill Kaprizov",
-        "teamId": "nhl:min",
-        "value": 31
+        "playerId": "nhl:p_8479314",
+        "playerName": "Matthew Tkachuk",
+        "teamId": "nhl:fla",
+        "value": 32
       },
       {
         "playerId": "nhl:p_8478483",
         "playerName": "Mitch Marner",
         "teamId": "nhl:vgk",
-        "value": 31
+        "value": 32
       },
       {
-        "playerId": "nhl:p_8479314",
-        "playerName": "Matthew Tkachuk",
-        "teamId": "nhl:fla",
-        "value": 30
+        "playerId": "nhl:p_8478864",
+        "playerName": "Kirill Kaprizov",
+        "teamId": "nhl:min",
+        "value": 31
       }
     ],
     "gaa": [
@@ -103,13 +103,13 @@
         "playerId": "nhl:p_8476999",
         "playerName": "Linus Ullmark",
         "teamId": "nhl:ott",
-        "value": 1.72
+        "value": 1.68
       },
       {
         "playerId": "nhl:p_8481611",
         "playerName": "Pyotr Kochetkov",
         "teamId": "nhl:car",
-        "value": 1.89
+        "value": 1.78
       },
       {
         "playerId": "nhl:p_8480193",
@@ -124,10 +124,10 @@
         "value": 2.1
       },
       {
-        "playerId": "nhl:p_8482661",
-        "playerName": "Jesper Wallstedt",
-        "teamId": "nhl:min",
-        "value": 2.21
+        "playerId": "nhl:p_8480981",
+        "playerName": "Joel Hofer",
+        "teamId": "nhl:stl",
+        "value": 2.26
       }
     ],
     "svPct": [
@@ -135,7 +135,13 @@
         "playerId": "nhl:p_8476999",
         "playerName": "Linus Ullmark",
         "teamId": "nhl:ott",
-        "value": 0.931
+        "value": 0.932
+      },
+      {
+        "playerId": "nhl:p_8480981",
+        "playerName": "Joel Hofer",
+        "teamId": "nhl:stl",
+        "value": 0.922
       },
       {
         "playerId": "nhl:p_8480193",
@@ -144,22 +150,16 @@
         "value": 0.921
       },
       {
-        "playerId": "nhl:p_8480981",
-        "playerName": "Joel Hofer",
-        "teamId": "nhl:stl",
-        "value": 0.92
-      },
-      {
         "playerId": "nhl:p_8478009",
         "playerName": "Ilya Sorokin",
         "teamId": "nhl:nyi",
         "value": 0.918
       },
       {
-        "playerId": "nhl:p_8477424",
-        "playerName": "Juuse Saros",
-        "teamId": "nhl:nsh",
-        "value": 0.915
+        "playerId": "nhl:p_8481611",
+        "playerName": "Pyotr Kochetkov",
+        "teamId": "nhl:car",
+        "value": 0.913
       }
     ]
   }
