@@ -6,31 +6,160 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-12T00:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "LIVE",
+  "period": 4,
+  "clock": "05:00",
   "finishedIn": null,
   "home": {
     "id": "nhl:car",
-    "score": null,
+    "score": 2,
     "periods": [],
-    "shots": null
+    "shots": 30
   },
   "away": {
     "id": "nhl:nyi",
-    "score": null,
+    "score": 2,
     "periods": [],
-    "shots": null
+    "shots": 33
   },
   "arena": "Lenovo Center",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "01:01",
+      "team": "away",
+      "playerId": "nhl:p_8477950",
+      "playerName": "Tony DeAngelo",
+      "minutes": 2,
+      "reason": "tripping",
+      "order": 26
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "01:31",
+      "team": "home",
+      "playerId": "nhl:p_8480830",
+      "playerName": "Andrei Svechnikov",
+      "assists": [
+        "nhl:p_8482809",
+        "nhl:p_8476906"
+      ],
+      "score": "1-0",
+      "order": 32
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "02:26",
+      "team": "away",
+      "playerId": "nhl:p_8482070",
+      "playerName": "Mitchell Chaffee",
+      "minutes": 2,
+      "reason": "interference-goalkeeper",
+      "order": 53
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "06:57",
+      "team": "away",
+      "playerId": "nhl:p_8481711",
+      "playerName": "Matias Maccelli",
+      "minutes": 2,
+      "reason": "high-sticking",
+      "order": 108
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "08:01",
+      "team": "away",
+      "playerId": "nhl:p_8477500",
+      "playerName": "Bo Horvat",
+      "assists": [
+        "nhl:p_8477018",
+        "nhl:p_8479378"
+      ],
+      "score": "1-1",
+      "order": 120
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "19:17",
+      "team": "away",
+      "playerId": "nhl:p_8476292",
+      "playerName": "Ondrej Palat",
+      "assists": [
+        "nhl:p_8476419",
+        "nhl:p_8479378"
+      ],
+      "score": "1-2",
+      "order": 522
+    },
+    {
+      "type": "PENALTY",
+      "period": 3,
+      "time": "00:31",
+      "team": "home",
+      "playerId": "nhl:p_8476958",
+      "playerName": "Jaccob Slavin",
+      "minutes": 2,
+      "reason": "holding",
+      "order": 539
+    },
+    {
+      "type": "GOAL",
+      "period": 3,
+      "time": "01:28",
+      "team": "home",
+      "playerId": "nhl:p_8482093",
+      "playerName": "Seth Jarvis",
+      "assists": [
+        "nhl:p_8478427"
+      ],
+      "score": "2-2",
+      "order": 550
+    },
+    {
+      "type": "PENALTY",
+      "period": 3,
+      "time": "06:14",
+      "team": "home",
+      "playerId": "nhl:p_8478970",
+      "playerName": "Jalen Chatfield",
+      "minutes": 2,
+      "reason": "cross-checking",
+      "order": 611
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      30,
+      33
+    ],
+    "shotsOnGoal": [
+      30,
+      33
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020512/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020512/play-by-play"
+    ],
+    "fetchedAt": "2026-12-12T02:42:57.433319+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +167,6 @@
     "url": "https://www.nhl.com/gamecenter/nyi-vs-car/2026/12/11/2026020512",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/nyi-vs-car/2026/12/11/2026020512",
-    "verifiedAt": "2026-12-11T09:28:04.300125Z"
+    "verifiedAt": "2026-12-12T02:42:57.433417Z"
   }
 }
