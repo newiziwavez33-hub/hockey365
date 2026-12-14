@@ -1,31 +1,417 @@
 {
   "news": [
     {
-      "id": "news-6739288",
-      "slug": "rezultaty-matchej-mhl-na-13-dekabrya-2026-goda",
-      "title": "Результаты матчей МХЛ на 13 декабря 2026 года",
-      "summary": "Сегодня, 13 декабря, прошли очередные матчи регулярного чемпионата OLIMPBET Молодёжной хоккейной лиги.",
-      "content": "Сегодня, 13 декабря, прошли очередные матчи регулярного чемпионата OLIMPBET Молодёжной хоккейной лиги.",
-      "image": "assets/images/news_ska_lokomotiv.jpg",
-      "publishedAt": "2026-12-13T20:50:05Z",
+      "id": "news-6739362",
+      "slug": "ne-zahotel-vynosit-sor-iz-izby-krutohvostov-o-skandalnom-rasstavanii-s-bekom",
+      "title": "«Не захотел выносить сор из избы». Крутохвостов — о скандальном расставании с Беком",
+      "summary": "Генеральный директор «Сибири» Лев Крутохвостов высказался о скандальном расставании с канадским нападающим Тейлором Беком.",
+      "content": "Генеральный директор «Сибири» Лев Крутохвостов высказался о скандальном расставании с канадским нападающим Тейлором Беком.",
+      "image": "https://img.championat.com/news/big/f/m/ne-zahotel-vynosit-sor-iz-iz.jpg",
+      "publishedAt": "2026-12-14T09:50:04Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739288-rezultaty-matchej-mhl-na-13-dekabrya-2026-goda.html",
+      "url": "https://www.championat.com/hockey/news-6739362-ne-zahotel-vynosit-sor-iz-izby-krutohvostov-o-skandalnom-rasstavanii-s-bekom.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Эксклюзив",
+        "Сибирь",
+        "Тейлор Бек",
+        "Лев Крутохвостов"
+      ],
+      "relatedTeamIds": [
+        "khl:sibir"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739724",
+      "slug": "dejstvuet-ochen-effektivno-trener-nyu-dzhersi-ob-igre-silaeva-v-debyutnom-sezone-nhl",
+      "title": "«Действует очень эффективно». Тренер «Нью-Джерси» — об игре Силаева в дебютном сезоне НХЛ",
+      "summary": "Главный тренер «Нью-Джерси Девилз» Шелдон Киф высказался об игре российского защитника Антона Силаева.",
+      "content": "Главный тренер «Нью-Джерси Девилз» Шелдон Киф высказался об игре российского защитника Антона Силаева.",
+      "image": "https://img.championat.com/news/big/j/p/dejstvuet-ochen-effektivno-trener-nyu-dzhersi-ob-igre-silaeva-v-debyutnom-sezone-nhl_1797236531741219370.jpg",
+      "publishedAt": "2026-12-14T09:30:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739724-dejstvuet-ochen-effektivno-trener-nyu-dzhersi-ob-igre-silaeva-v-debyutnom-sezone-nhl.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Нью-Джерси Дэвилз",
+        "Шелдон Киф",
+        "Антон Силаев"
+      ],
+      "relatedTeamIds": [
+        "nhl:njd"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739830",
+      "slug": "glavy-mid-stran-evrosoyuza-soglasovali-zapret-vydachi-viz-rossijskim-sportsmenam-reuters",
+      "title": "Главы МИД стран Евросоюза согласовали запрет выдачи виз российским спортсменам – Reuters",
+      "summary": "Главы МИД стран Европейского союза согласовали новый, 22-й пакет санкций против России, в частности, запрещающий выдачу виз российским спортсменам, сообщает агентство Reuters.",
+      "content": "Главы МИД стран Европейского союза согласовали новый, 22-й пакет санкций против России, в частности, запрещающий выдачу виз российским спортсменам, сообщает агентство Reuters.",
+      "image": "https://img.championat.com/news/big/z/k/glavy-mid-stran-evrosoyuza-soglasovali-zapret-vydachi-viz-rossijskim-sportsmenam-reuters_179724030774993846.jpg",
+      "publishedAt": "2026-12-14T09:22:40Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/other/news-6739830-glavy-mid-stran-evrosoyuza-soglasovali-zapret-vydachi-viz-rossijskim-sportsmenam-reuters.html",
+      "tags": [
+        "Другие",
+        "Прочие виды спорта",
+        "Футбол",
+        "Хоккей",
+        "Теннис",
+        "Баскетбол",
+        "Бокс/ММА",
+        "Авто",
+        "Олимпиада 2028",
+        "Волейбол",
+        "Олимпиада 2026",
+        "Биатлон",
+        "Фигурное катание",
+        "Лыжи"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739338",
+      "slug": "zaskuchal-pozvonil-krutohvostov-o-variante-s-naznacheniem-zavaruhina-trenerom-sibiri",
+      "title": "«Заскучал, позвонил». Крутохвостов — о варианте с назначением Заварухина тренером «Сибири»",
+      "summary": "Генеральный директор «Сибири» Лев Крутохвостов заявил, что Николай Заварухин мог войти в тренерский штаб новосибирского клуба.",
+      "content": "Генеральный директор «Сибири» Лев Крутохвостов заявил, что Николай Заварухин мог войти в тренерский штаб новосибирского клуба.",
+      "image": "https://img.championat.com/news/big/w/l/zaskuchal-pozvonil-krutohvos.jpg",
+      "publishedAt": "2026-12-14T09:10:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739338-zaskuchal-pozvonil-krutohvostov-o-variante-s-naznacheniem-zavaruhina-trenerom-sibiri.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Эксклюзив",
+        "Сибирь",
+        "Николай Заварухин",
+        "Лев Крутохвостов"
+      ],
+      "relatedTeamIds": [
+        "khl:sibir"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739310",
+      "slug": "raspisanie-matchej-nhl-v-noch-na-15-dekabrya-2026-goda",
+      "title": "Расписание матчей НХЛ в ночь на 15 декабря 2026 года",
+      "summary": "В ночь на 15 декабря пройдут очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
+      "content": "В ночь на 15 декабря пройдут очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
+      "image": "https://img.championat.com/news/big/p/b/raspisanie-matchej-nhl-v-noch-na-15-dekabrya-2026-goda_1797193860584291811.jpg",
+      "publishedAt": "2026-12-14T09:00:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739310-raspisanie-matchej-nhl-v-noch-na-15-dekabrya-2026-goda.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Эдмонтон Ойлерз",
+        "Флорида Пантерз",
+        "Колорадо Эвеланш",
+        "Монреаль Канадиенс",
+        "Филадельфия Флайерз",
+        "Ванкувер Кэнакс",
+        "Сан-Хосе Шаркс",
+        "Оттава Сенаторз",
+        "Баффало Сэйбрз",
+        "Юта Маммот"
+      ],
+      "relatedTeamIds": [
+        "nhl:buf",
+        "nhl:col",
+        "nhl:edm",
+        "nhl:fla",
+        "nhl:mtl",
+        "nhl:ott",
+        "nhl:phi",
+        "nhl:sjs",
+        "nhl:uta",
+        "nhl:van"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739334",
+      "slug": "skazalos-polnoe-doverie-lyuzenkova-krutohvostov-ob-uvolnenii-trenerov-sibiri",
+      "title": "«Сказалось полное доверие Люзенкова». Крутохвостов — об увольнении тренеров «Сибири»",
+      "summary": "Генеральный директор «Сибири» Лев Крутохвостов высказался о полном доверии к тренерскому штабу под руководством Ярослава Люзенкова.",
+      "content": "Генеральный директор «Сибири» Лев Крутохвостов высказался о полном доверии к тренерскому штабу под руководством Ярослава Люзенкова.",
+      "image": "https://img.championat.com/news/big/h/c/skazalos-polnoe-doverie-lyuz.jpg",
+      "publishedAt": "2026-12-14T08:30:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739334-skazalos-polnoe-doverie-lyuzenkova-krutohvostov-ob-uvolnenii-trenerov-sibiri.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Эксклюзив",
+        "Сибирь",
+        "Ярослав Люзенков",
+        "Лев Крутохвостов"
+      ],
+      "relatedTeamIds": [
+        "khl:sibir"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739674",
+      "slug": "ryabykin-o-matche-legend-igraem-dlya-togo-chtoby-deti-na-nashem-primere-zarazhalis-hokkeem",
+      "title": "Рябыкин — о матче легенд: играем для того, чтобы дети на нашем примере заражались хоккеем",
+      "summary": "Бывший тренер клубов КХЛ Дмитрий Рябыкин высказался о важности матчей между легендами отечественного хоккея.",
+      "content": "Бывший тренер клубов КХЛ Дмитрий Рябыкин высказался о важности матчей между легендами отечественного хоккея.",
+      "image": "https://img.championat.com/news/big/y/e/ryabykin-o-matche-legend-igr.jpg",
+      "publishedAt": "2026-12-14T08:10:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739674-ryabykin-o-matche-legend-igraem-dlya-togo-chtoby-deti-na-nashem-primere-zarazhalis-hokkeem.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Кубок Первого канала",
+        "Эксклюзив",
+        "Дмитрий Рябыкин"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739332",
+      "slug": "pridi-i-otkazhis-ot-poloviny-kontrakta-vsyo-po-chestnomu-krutohvostov-o-beke",
+      "title": "«Приди и откажись от половины контракта — всё по-честному». Крутохвостов — о Беке",
+      "summary": "Генеральный директор «Сибири» Лев Крутохвостов высказался о расторжении контракта с нападающим Тейлором Беком.",
+      "content": "Генеральный директор «Сибири» Лев Крутохвостов высказался о расторжении контракта с нападающим Тейлором Беком.",
+      "image": "https://img.championat.com/news/big/l/i/pridi-i-otkazhis-ot-poloviny-kontrakta-vsyo-po-chestnomu-krutohvostov-o-beke_17971984671959149966.jpg",
+      "publishedAt": "2026-12-14T07:50:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739332-pridi-i-otkazhis-ot-poloviny-kontrakta-vsyo-po-chestnomu-krutohvostov-o-beke.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Эксклюзив",
+        "Сибирь",
+        "Тейлор Бек",
+        "Лев Крутохвостов"
+      ],
+      "relatedTeamIds": [
+        "khl:sibir"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739608",
+      "slug": "forvard-sbornoj-rossiya-25-ilenko-hochetsya-chtoby-sport-na-zavisel-ot-politiki",
+      "title": "Форвард сборной «Россия 25» Ильенко: хочется, чтобы спорт не зависел от политики",
+      "summary": "Нападающий сборной «Россия 25» и «Авангарда» Артём Ильенко высказался об отстранении российских сборных от участия в международных соревнованиях.",
+      "content": "Нападающий сборной «Россия 25» и «Авангарда» Артём Ильенко высказался об отстранении российских сборных от участия в международных соревнованиях.",
+      "image": "https://img.championat.com/news/big/w/d/forvard-sbornoj-rossiya-25-ilenko-hochetsya-chtoby-sport-ne-zavisel-ot-politiki_17972343841487846907.jpg",
+      "publishedAt": "2026-12-14T07:30:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739608-forvard-sbornoj-rossiya-25-ilenko-hochetsya-chtoby-sport-na-zavisel-ot-politiki.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Кубок Первого канала",
+        "Эксклюзив",
+        "Авангард",
+        "Сборная России 25 — хоккей",
+        "Артём Ильенко"
+      ],
+      "relatedTeamIds": [
+        "khl:avangard"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739326",
+      "slug": "gendirektor-sibiri-rasskazal-pochemu-pri-prodlenii-igrokov-nado-uchityvat-mnenie-fanatov",
+      "title": "Гендиректор «Сибири» рассказал, почему при продлении игроков надо учитывать мнение фанатов",
+      "summary": "Генеральный директор «Сибири» Лев Крутохвостов рассказал, почему при продлении игроков надо учитывать мнение фанатов.",
+      "content": "Генеральный директор «Сибири» Лев Крутохвостов рассказал, почему при продлении игроков надо учитывать мнение фанатов.",
+      "image": "https://img.championat.com/news/big/o/z/gendirektor-sibiri-rasskazal.jpg",
+      "publishedAt": "2026-12-14T07:15:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739326-gendirektor-sibiri-rasskazal-pochemu-pri-prodlenii-igrokov-nado-uchityvat-mnenie-fanatov.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Эксклюзив",
+        "Сибирь",
+        "Лев Крутохвостов"
+      ],
+      "relatedTeamIds": [
+        "khl:sibir"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6738712",
+      "slug": "nashu-sbornuyu-banalno-boyatsya-nazarov-o-sankciyah-evropy",
+      "title": "«Нашу сборную банально боятся». Назаров — о санкциях Европы",
+      "summary": "Известный тренер Андрей Назаров высказался о санкциях Европейского союза против России, которые включают недопуск российских спортивных команд до участия в соревнованиях на территории стран ЕС.",
+      "content": "Известный тренер Андрей Назаров высказался о санкциях Европейского союза против России, которые включают недопуск российских спортивных команд до участия в соревнованиях на территории стран ЕС.",
+      "image": "https://img.championat.com/news/big/t/j/nashu-sbornuyu-banalno-boyatsya-nazarov-o-sankciyah-evropy_1797198051761840663.jpg",
+      "publishedAt": "2026-12-14T07:00:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6738712-nashu-sbornuyu-banalno-boyatsya-nazarov-o-sankciyah-evropy.html",
+      "tags": [
+        "Хоккей",
+        "Кубок Первого канала",
+        "Эксклюзив",
+        "Сборная России — Хоккей",
+        "Андрей Назаров",
+        "Возвращение России в международный хоккей"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739318",
+      "slug": "krutohvostov-o-kosolapove-byla-horoshaya-rabota-agenta-poka-eti-dengi-on-ne-podnyal",
+      "title": "Крутохвостов — о Косолапове: была «хорошая» работа агента, пока эти деньги он не поднял",
+      "summary": "Генеральный директор «Сибири» Лев Крутохвостов высказался о спаде в результативности нападающего Антона Косолапова.",
+      "content": "Генеральный директор «Сибири» Лев Крутохвостов высказался о спаде в результативности нападающего Антона Косолапова.",
+      "image": "https://img.championat.com/news/big/v/a/krutohvostov-o-kosolapove-by.jpg",
+      "publishedAt": "2026-12-14T06:50:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739318-krutohvostov-o-kosolapove-byla-horoshaya-rabota-agenta-poka-eti-dengi-on-ne-podnyal.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Эксклюзив",
+        "Сибирь",
+        "Лев Крутохвостов",
+        "Михаил Абрамов",
+        "Антон Косолапов"
+      ],
+      "relatedTeamIds": [
+        "khl:sibir"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739604",
+      "slug": "my-ne-imeem-pravo-rasslablenno-igrat-za-sbornuyu-ilenko-o-kubke-pervogo-kanala",
+      "title": "«Мы не имеем право расслабленно играть за сборную». Ильенко — о Кубке Первого канала",
+      "summary": "Нападающий сборной «Россия 25» и «Авангарда» Артём Ильенко оценил победу на Кубке Первого канала по хоккею.",
+      "content": "Нападающий сборной «Россия 25» и «Авангарда» Артём Ильенко оценил победу на Кубке Первого канала по хоккею.",
+      "image": "https://img.championat.com/news/big/h/f/my-ne-imeem-pravo-rasslablen.jpg",
+      "publishedAt": "2026-12-14T06:30:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739604-my-ne-imeem-pravo-rasslablenno-igrat-za-sbornuyu-ilenko-o-kubke-pervogo-kanala.html",
+      "tags": [
+        "Хоккей",
+        "Кубок Первого канала",
+        "Эксклюзив",
+        "Авангард",
+        "Сборная России 25 — хоккей",
+        "Артём Ильенко",
+        "Кубок Первого канала 2026"
+      ],
+      "relatedTeamIds": [
+        "khl:avangard"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739578",
+      "slug": "vladimir-tarasenko-vyskazalsya-o-debyutnom-gole-za-rejndzhers-v-svoj-den-rozhdeniya",
+      "title": "Владимир Тарасенко высказался о дебютном голе за «Рейнджерс» в свой день рождения",
+      "summary": "Нападающий «Нью-Йорк Рейнджерс» Владимир Тарасенко высказался о своём дебютном голе за команду в текущем сезоне.",
+      "content": "Нападающий «Нью-Йорк Рейнджерс» Владимир Тарасенко высказался о своём дебютном голе за команду в текущем сезоне.",
+      "image": "https://img.championat.com/news/big/p/j/vladimir-tarasenko-vyskazalsya-o-debyutnom-gole-za-rejndzhers-v-svoj-den-rozhdeniya_17972260022044125368.jpg",
+      "publishedAt": "2026-12-14T06:10:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739578-vladimir-tarasenko-vyskazalsya-o-debyutnom-gole-za-rejndzhers-v-svoj-den-rozhdeniya.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Нью-Йорк Рейнджерс",
+        "Коламбус Блю Джекетс",
+        "Владимир Тарасенко"
+      ],
+      "relatedTeamIds": [
+        "nhl:cbj",
+        "nhl:nyr"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739284",
+      "slug": "raspisanie-matchej-vhl-na-14-dekabrya-2026-goda",
+      "title": "Расписание матчей ВХЛ на 14 декабря 2026 года",
+      "summary": "Сегодня, 14 декабря, пройдут четыре матча OLIMPBET Чемпионата России — ВХЛ.",
+      "content": "Сегодня, 14 декабря, пройдут четыре матча OLIMPBET Чемпионата России — ВХЛ.",
+      "image": "assets/images/hero_banner.jpg",
+      "publishedAt": "2026-12-14T06:00:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739284-raspisanie-matchej-vhl-na-14-dekabrya-2026-goda.html",
+      "tags": [
+        "Хоккей",
+        "ВХЛ",
+        "Нефтяник Альметьевск",
+        "Барс",
+        "Сокол Красноярск",
+        "Дизель",
+        "Буран",
+        "ЦСК ВВС",
+        "Норильск",
+        "Тамбов"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739590",
+      "slug": "priyatno-vozvraschatsya-na-vtb-arenu-ilenko-ob-igre-za-sbornuyu-na-stadione-dinamo",
+      "title": "«Приятно возвращаться на «ВТБ Арену». Ильенко — об игре за сборную на стадионе «Динамо»",
+      "summary": "Нападающий сборной «Россия 25» и «Авангарда» Артём Ильенко высказался об игре на Кубке Первого канала на домашней арене московского «Динамо», за которое он ранее выступал.",
+      "content": "Нападающий сборной «Россия 25» и «Авангарда» Артём Ильенко высказался об игре на Кубке Первого канала на домашней арене московского «Динамо», за которое он ранее выступал.",
+      "image": "https://img.championat.com/news/big/f/f/priyatno-vozvraschatsya-na-v.jpg",
+      "publishedAt": "2026-12-14T05:50:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739590-priyatno-vozvraschatsya-na-vtb-arenu-ilenko-ob-igre-za-sbornuyu-na-stadione-dinamo.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Кубок Первого канала",
+        "Эксклюзив",
+        "Авангард",
+        "Динамо Москва",
+        "Сборная России 25 — хоккей",
+        "Артём Ильенко"
+      ],
+      "relatedTeamIds": [
+        "khl:avangard",
+        "khl:dynamo-msk"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739294",
+      "slug": "raspisanie-matchej-mhl-na-14-dekabrya-2026-goda",
+      "title": "Расписание матчей МХЛ на 14 декабря 2026 года",
+      "summary": "Сегодня, 14 декабря, пройдут очередные матчи регулярного чемпионата OLIMPBET Молодёжной хоккейной лиги.",
+      "content": "Сегодня, 14 декабря, пройдут очередные матчи регулярного чемпионата OLIMPBET Молодёжной хоккейной лиги.",
+      "image": "assets/images/news_ska_lokomotiv.jpg",
+      "publishedAt": "2026-12-14T05:40:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739294-raspisanie-matchej-mhl-na-14-dekabrya-2026-goda.html",
       "tags": [
         "Хоккей",
         "МХЛ",
+        "МХК Красная Армия",
         "МХК Спартак",
-        "МХК Омские Ястребы",
         "МХК СКА-1946",
-        "МХК Толпар",
         "МХК Белые Медведи",
-        "Крылья Советов",
-        "МХК Алмаз",
         "МХК Реактор",
-        "МХК Сибирские Снайперы",
-        "МХК Амурские Тигры",
+        "МХК Динамо",
+        "МХК Динамо Санкт-Петербург",
         "МХК Ирбис Казань",
-        "МХК Сахалинские Акулы",
-        "Молот"
+        "МХК Тайфун"
       ],
       "relatedTeamIds": [
         "khl:ska",
@@ -34,54 +420,251 @@
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6739282",
-      "slug": "rezultaty-matchej-vhl-na-13-dekabrya-2026-goda",
-      "title": "Результаты матчей ВХЛ на 13 декабря 2026 года",
-      "summary": "Сегодня, 13 декабря, прошли шесть матчей OLIMPBET Чемпионата России — ВХЛ.",
-      "content": "Сегодня, 13 декабря, прошли шесть матчей OLIMPBET Чемпионата России — ВХЛ.",
-      "image": "assets/images/news_ska_lokomotiv.jpg",
-      "publishedAt": "2026-12-13T20:40:04Z",
+      "id": "news-6739562",
+      "slug": "rezultaty-matchej-nhl-na-14-dekabrya-2026-goda",
+      "title": "Результаты матчей НХЛ на 14 декабря 2026 года",
+      "summary": "В ночь на 14 декабря прошли очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
+      "content": "В ночь на 14 декабря прошли очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
+      "image": "https://img.championat.com/news/big/i/h/rezultaty-matchej-nhl-na-14-dekabrya-2026-goda_17972242651113672367.jpg",
+      "publishedAt": "2026-12-14T05:30:05Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739282-rezultaty-matchej-vhl-na-13-dekabrya-2026-goda.html",
+      "url": "https://www.championat.com/hockey/news-6739562-rezultaty-matchej-nhl-na-14-dekabrya-2026-goda.html",
       "tags": [
         "Хоккей",
-        "ВХЛ",
-        "Югра",
-        "Рубин",
-        "Торос",
-        "Южный Урал Орск",
-        "Ижсталь",
-        "Рязань",
-        "Динамо Санкт-Петербург",
-        "Звезда",
-        "МХК Олимпия",
-        "Горняк",
-        "АКМ",
-        "СКА-ВМФ"
+        "НХЛ",
+        "Тампа-Бэй Лайтнинг",
+        "Нью-Йорк Рейнджерс",
+        "Торонто Мэйпл Лифс",
+        "Каролина Харрикейнз",
+        "Бостон Брюинз",
+        "Коламбус Блю Джекетс",
+        "Сент-Луис Блюз",
+        "Анахайм Дакс"
       ],
       "relatedTeamIds": [
-        "khl:ska"
+        "nhl:ana",
+        "nhl:bos",
+        "nhl:car",
+        "nhl:cbj",
+        "nhl:nyr",
+        "nhl:stl",
+        "nhl:tbl",
+        "nhl:tor"
       ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6739300",
-      "slug": "karolina-harrikejnz-boston-bryuinz-rezultat-matcha-13-dekabrya-2026-schyot-4-1-regulyarnyj-chempionat-nhl-2026-2027",
-      "title": "Передача Свечникова помогла «Каролине» обыграть «Бостон». Хуснутдинов отметился голом",
-      "summary": "На льду арены «Леново Центр» в Роли прошёл матч регулярного чемпионата НХЛ, в котором местная «Каролина Харрикейнз» принимала «Бостон Брюинз».",
-      "content": "На льду арены «Леново Центр» в Роли прошёл матч регулярного чемпионата НХЛ, в котором местная «Каролина Харрикейнз» принимала «Бостон Брюинз».",
-      "image": "https://img.championat.com/news/big/j/h/peredacha-svechnikova-pomogla-karoline-obygrat-boston-husnutdinov-otmetilsya-golom_1797193354319132865.jpg",
-      "publishedAt": "2026-12-13T20:38:50Z",
+      "id": "news-6739552",
+      "slug": "14-dekabrya-glavnye-novosti-sporta-futbol-hokkej-nhl-basketbol-nba-ufc",
+      "title": "«МЮ» проиграл «Кристал Пэлас» в АПЛ, Тарасенко забил за «Рейнджерс». Главное к утру",
+      "summary": "«Манчестер Юнайтед» уступил «Кристал Пэлас» в очередном туре АПЛ, российский форвард «Нью-Йорк Рейнджерс» Владимир Тарасенко забил первый гол после возвращения в клуб и помог команде выиграть в матче регулярки, «Реал»...",
+      "content": "«Манчестер Юнайтед» уступил «Кристал Пэлас» в очередном туре АПЛ, российский форвард «Нью-Йорк Рейнджерс» Владимир Тарасенко забил первый гол после возвращения в клуб и помог команде выиграть в матче регулярки, «Реал» со счётом 5:0 и с голом Винисиуса разгромил «Осасуну» в Ла Лиге.",
+      "image": "https://img.championat.com/news/big/y/b/myu-proigral-kristal-pelas-v-apl-tarasenko-zabil-za-rejndzhers-glavnoe-k-utru_17972244991625584987.jpg",
+      "publishedAt": "2026-12-14T05:30:05Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739300-karolina-harrikejnz-boston-bryuinz-rezultat-matcha-13-dekabrya-2026-schyot-4-1-regulyarnyj-chempionat-nhl-2026-2027.html",
+      "url": "https://www.championat.com/football/news-6739552-14-dekabrya-glavnye-novosti-sporta-futbol-hokkej-nhl-basketbol-nba-ufc.html",
+      "tags": [
+        "Футбол",
+        "Англия",
+        "Хоккей",
+        "НХЛ",
+        "Баскетбол",
+        "НБА",
+        "Бокс/ММА",
+        "UFC",
+        "Реал Мадрид",
+        "Барселона",
+        "Манчестер Юнайтед",
+        "Бавария",
+        "Милан",
+        "Тампа-Бэй Лайтнинг",
+        "Нью-Йорк Рейнджерс",
+        "Наполи",
+        "Бостон Селтикс",
+        "Бруклин Нетс",
+        "Сан-Антонио Спёрс",
+        "Торонто Мэйпл Лифс",
+        "Килиан Мбаппе",
+        "Лос-Анджелес Клипперс",
+        "Коламбус Блю Джекетс",
+        "Сент-Луис Блюз",
+        "АПЛ",
+        "Сергей Бобровский",
+        "Кристал Пэлас",
+        "Владимир Тарасенко",
+        "Егор Дёмин",
+        "Винисиус Жуниор",
+        "Примера",
+        "Джастин Гейджи",
+        "Арман Царукян",
+        "Хоффенхайм",
+        "Осасуна",
+        "Виктор Вембаньяма",
+        "Серия А",
+        "Ханс-Дитер Флик",
+        "Джейсон Тейтум",
+        "Бундеслига",
+        "Владислав Гавриков",
+        "Илья Михеев"
+      ],
+      "relatedTeamIds": [
+        "nhl:bos",
+        "nhl:cbj",
+        "nhl:fla",
+        "nhl:lak",
+        "nhl:nyr",
+        "nhl:stl",
+        "nhl:tbl",
+        "nhl:tor"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739542",
+      "slug": "v-nhl-ustanovlen-rekord-veka-posle-razgromnoj-pobedy-tampy-nad-sent-luisom",
+      "title": "В НХЛ установлен рекорд века после разгромной победы «Тампы» над «Сент-Луисом»",
+      "summary": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором «Сент-Луис Блюз» на домашнем льду принимал «Тампа-Бэй Лайтнинг».",
+      "content": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором «Сент-Луис Блюз» на домашнем льду принимал «Тампа-Бэй Лайтнинг».",
+      "image": "https://img.championat.com/news/big/l/z/v-nhl-ustanovlen-rekord-veka-posle-razgromnoj-pobedy-tampy-nad-sent-luisom_1797222629245934985.jpg",
+      "publishedAt": "2026-12-14T05:15:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739542-v-nhl-ustanovlen-rekord-veka-posle-razgromnoj-pobedy-tampy-nad-sent-luisom.html",
       "tags": [
         "Хоккей",
         "НХЛ",
+        "Тампа-Бэй Лайтнинг",
+        "Сент-Луис Блюз"
+      ],
+      "relatedTeamIds": [
+        "nhl:stl",
+        "nhl:tbl"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739540",
+      "slug": "karberi-prokommentiroval-suhuyu-pobedu-vashingtona-nad-kolorado",
+      "title": "Карбери прокомментировал сухую победу «Вашингтона» над «Колорадо»",
+      "summary": "Главный тренер «Вашингтон Кэпиталз» Спенсер Карбери поделился мыслями о победе столичной команды в матче регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Колорадо Эвеланш» (2:0).",
+      "content": "Главный тренер «Вашингтон Кэпиталз» Спенсер Карбери поделился мыслями о победе столичной команды в матче регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Колорадо Эвеланш» (2:0).",
+      "image": "https://img.championat.com/news/big/g/j/karberi-prokommentiroval-suhuyu-pobedu-vashingtona-nad-kolorado_17972229191165811606.jpg",
+      "publishedAt": "2026-12-14T04:32:53Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739540-karberi-prokommentiroval-suhuyu-pobedu-vashingtona-nad-kolorado.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Вашингтон Кэпиталз",
+        "Колорадо Эвеланш",
+        "Спенсер Карбери"
+      ],
+      "relatedTeamIds": [
+        "nhl:col",
+        "nhl:wsh"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739516",
+      "slug": "mettyus-ustanovil-istoricheskoe-dostizhenie-v-toronto-takoe-ne-delal-ni-odin-igrok-kluba",
+      "title": "Мэттьюс установил историческое достижение в «Торонто». Такое не делал ни один игрок клуба",
+      "summary": "Недавно завершился матч регулярного чемпионата НХЛ, в котором «Торонто Мэйпл Лифс» принимал «Анахайм Дакс».",
+      "content": "Недавно завершился матч регулярного чемпионата НХЛ, в котором «Торонто Мэйпл Лифс» принимал «Анахайм Дакс».",
+      "image": "https://img.championat.com/news/big/p/s/mettyus-ustanovil-istoricheskoe-dostizhenie-v-toronto-takoe-ne-delal-ni-odin-igrok-kluba_17972190481527821837.jpg",
+      "publishedAt": "2026-12-14T04:18:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739516-mettyus-ustanovil-istoricheskoe-dostizhenie-v-toronto-takoe-ne-delal-ni-odin-igrok-kluba.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Торонто Мэйпл Лифс",
+        "Анахайм Дакс",
+        "Остон Мэттьюс"
+      ],
+      "relatedTeamIds": [
+        "nhl:ana",
+        "nhl:tor"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8479318"
+      ]
+    },
+    {
+      "id": "news-6739530",
+      "slug": "sergej-bobrovskij-proigral-10-podryad-matchej-nhl-s-toronto",
+      "title": "Сергей Бобровский проиграл 10 матчей подряд в НХЛ с «Торонто»",
+      "summary": "Российский голкипер «Торонто Мэйпл Лифс» Сергей Бобровский потерпел 10-е поражение подряд в регулярном чемпионате Национальной хоккейной лиги.",
+      "content": "Российский голкипер «Торонто Мэйпл Лифс» Сергей Бобровский потерпел 10-е поражение подряд в регулярном чемпионате Национальной хоккейной лиги.",
+      "image": "https://img.championat.com/news/big/c/e/sergej-bobrovskij-proigral-10-matchej-podryad-v-nhl-s-toronto_1797230035763132774.jpg",
+      "publishedAt": "2026-12-14T04:02:22Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739530-sergej-bobrovskij-proigral-10-podryad-matchej-nhl-s-toronto.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Торонто Мэйпл Лифс",
+        "Сергей Бобровский"
+      ],
+      "relatedTeamIds": [
+        "nhl:fla",
+        "nhl:tor"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739526",
+      "slug": "sent-luis-blyuz-tampa-bej-lajtning-rezultat-matcha-13-dekabrya-2026-schet-2-7-regulyarnyj-chempionat-nhl-2026-2027",
+      "title": "«Тампа» разгромила в гостях «Сент-Луис», забив шесть голов подряд. У Михеева — два ассиста",
+      "summary": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором «Сент-Луис Блюз» принимал «Тампа-Бэй Лайтнинг».",
+      "content": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором «Сент-Луис Блюз» принимал «Тампа-Бэй Лайтнинг».",
+      "image": "https://img.championat.com/news/big/c/j/tampa-razgromila-v-gostyah-sent-luis-zabiv-shest-golov-podryad-u-miheeva-dva-assista_17972206301594681180.jpg",
+      "publishedAt": "2026-12-14T03:57:15Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739526-sent-luis-blyuz-tampa-bej-lajtning-rezultat-matcha-13-dekabrya-2026-schet-2-7-regulyarnyj-chempionat-nhl-2026-2027.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Видео",
+        "Тампа-Бэй Лайтнинг",
+        "Сент-Луис Блюз",
+        "Никита Кучеров",
+        "Павел Бучневич",
+        "Илья Михеев",
+        "Брейден Пойнт",
+        "Джейк Гюнцель",
+        "Алексей Торопченко",
+        "Райан Макдона",
+        "Дилан Холлоуэй"
+      ],
+      "relatedTeamIds": [
+        "nhl:stl",
+        "nhl:tbl"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8476453"
+      ]
+    },
+    {
+      "id": "news-6739504",
+      "slug": "kochetkov-povtoril-rekord-nabokova-lish-u-odnogo-vratarya-rezultat-byl-vyshe-v-istorii-nhl",
+      "title": "Кочетков повторил рекорд Набокова. Лишь у одного вратаря результат был выше в истории НХЛ",
+      "summary": "Вратарь «Каролины Харрикейнз» Пётр Кочетков вышел в стартовом составе на победный матч регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Бостон Брюинз» (4:1) и, таким образом, улучшил свой показат...",
+      "content": "Вратарь «Каролины Харрикейнз» Пётр Кочетков вышел в стартовом составе на победный матч регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Бостон Брюинз» (4:1) и, таким образом, улучшил свой показатель побед в текущей кампании.",
+      "image": "https://img.championat.com/news/big/f/d/kochetkov-povtoril-rekord-nabokova-lish-u-odnogo-vratarya-rezultat-byl-vyshe-v-istorii-nhl_17972179211244505651.jpg",
+      "publishedAt": "2026-12-14T03:12:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739504-kochetkov-povtoril-rekord-nabokova-lish-u-odnogo-vratarya-rezultat-byl-vyshe-v-istorii-nhl.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Статистика",
         "Каролина Харрикейнз",
         "Бостон Брюинз",
-        "Андрей Свечников",
+        "Рекорд",
+        "Евгений Набоков",
         "Пётр Кочетков",
-        "Марат Хуснутдинов"
+        "Линус Улльмарк",
+        "Брэндон Басси"
       ],
       "relatedTeamIds": [
         "nhl:bos",
@@ -90,618 +673,154 @@
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6739278",
-      "slug": "nashih-trenerov-mogut-uvolit-posle-pervogo-matcha-krikunov-o-rabote-gordona-v-traktore",
-      "title": "«Наших тренеров могут уволить после первого матча». Крикунов о работе Гордона в «Тракторе»",
-      "summary": "Бывший главный тренер сборной России Владимир Крикунов оценил игру челябинского «Трактора» под руководством Скотта Гордона в текущем сезоне КХЛ.",
-      "content": "Бывший главный тренер сборной России Владимир Крикунов оценил игру челябинского «Трактора» под руководством Скотта Гордона в текущем сезоне КХЛ.",
-      "image": "https://img.championat.com/news/big/t/m/nashih-trenerov-mogut-uvolit-posle-pervogo-matcha-krikunov-o-rabote-gordona-v-traktore_17971919601120473283.jpg",
-      "publishedAt": "2026-12-13T20:20:05Z",
+      "id": "news-6739496",
+      "slug": "vladimir-tarasenko-priznan-pervoj-zvezdoj-vstrechi-rejndzhers-kolambus",
+      "title": "Владимир Тарасенко признан первой звездой встречи «Рейнджерс» — «Коламбус»",
+      "summary": "Российский нападающий «Нью-Йорк Рейнджерс» Владимир Тарасенко забросил победную шайбу в матче регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Коламбус Блю Джекетс» (2:1) и был признан первой зве...",
+      "content": "Российский нападающий «Нью-Йорк Рейнджерс» Владимир Тарасенко забросил победную шайбу в матче регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Коламбус Блю Джекетс» (2:1) и был признан первой звездой встречи.",
+      "image": "https://img.championat.com/news/big/r/f/vladimir-tarasenko-priznan-pervoj-zvezdoj-vstrechi-rejndzhers-kolambus_17972165341387341966.jpg",
+      "publishedAt": "2026-12-14T02:48:55Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739278-nashih-trenerov-mogut-uvolit-posle-pervogo-matcha-krikunov-o-rabote-gordona-v-traktore.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Трактор",
-        "Владимир Крикунов",
-        "Скотт Гордон"
-      ],
-      "relatedTeamIds": [
-        "khl:traktor"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739266",
-      "slug": "vyacheslav-fetisov-nazval-samogo-krutogo-forvarda-za-vsyu-istoriyu-hokkeya",
-      "title": "Вячеслав Фетисов назвал «самого крутого» форварда за всю историю хоккея",
-      "summary": "Двукратный олимпийский чемпион Вячеслав Фетисов назвал Сергея Макарова самым креативным нападающим за всю историю отечественного хоккея.",
-      "content": "Двукратный олимпийский чемпион Вячеслав Фетисов назвал Сергея Макарова самым креативным нападающим за всю историю отечественного хоккея.",
-      "image": "https://img.championat.com/news/big/u/l/vyacheslav-fetisov-nazval-sa.jpg",
-      "publishedAt": "2026-12-13T20:00:06Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739266-vyacheslav-fetisov-nazval-samogo-krutogo-forvarda-za-vsyu-istoriyu-hokkeya.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Вячеслав Фетисов",
-        "Сборная СССР — Хоккей",
-        "Сергей Макаров - хоккей"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739248",
-      "slug": "fetisov-olimpiada-v-sochi-ne-bylo-komandy-a-my-rukovodstvovalis-principami-tarasova",
-      "title": "Фетисов: Олимпиада в Сочи — не было команды. А мы руководствовались принципами Тарасова",
-      "summary": "Двукратный олимпийский чемпион Вячеслав Фетисов заявил, что у сборной России не было команды на домашней Олимпиаде по хоккею в Сочи.",
-      "content": "Двукратный олимпийский чемпион Вячеслав Фетисов заявил, что у сборной России не было команды на домашней Олимпиаде по хоккею в Сочи.",
-      "image": "https://img.championat.com/news/big/b/d/fetisov-olimpiada-v-sochi-ne.jpg",
-      "publishedAt": "2026-12-13T19:45:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739248-fetisov-olimpiada-v-sochi-ne-bylo-komandy-a-my-rukovodstvovalis-principami-tarasova.html",
-      "tags": [
-        "Хоккей",
-        "Олимпиада 2026",
-        "Сборная России — Хоккей",
-        "Сочи-2014",
-        "Вячеслав Фетисов"
-      ],
-      "relatedTeamIds": [
-        "khl:sochi"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739188",
-      "slug": "stabilnyj-i-moschnyj-kollektiv-plyuschev-nazval-luchshuyu-komandu-tekuschego-sezona-khl",
-      "title": "«Стабильный и мощный коллектив». Плющев назвал лучшую команду текущего сезона КХЛ",
-      "summary": "Бывший главный тренер сборной России Владимир Плющев назвал ЦСКА лучшей командой Континентальной хоккейной лиги в 2026 году, отметив стабильность и силу армейцев.",
-      "content": "Бывший главный тренер сборной России Владимир Плющев назвал ЦСКА лучшей командой Континентальной хоккейной лиги в 2026 году, отметив стабильность и силу армейцев.",
-      "image": "https://img.championat.com/news/big/x/x/stabilnyj-i-moschnyj-kollekt.jpg",
-      "publishedAt": "2026-12-13T19:30:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739188-stabilnyj-i-moschnyj-kollektiv-plyuschev-nazval-luchshuyu-komandu-tekuschego-sezona-khl.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "ЦСКА",
-        "Советский спорт",
-        "Владимир Плющев"
-      ],
-      "relatedTeamIds": [
-        "khl:cska"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739220",
-      "slug": "fetisov-mirovoe-soobschestvo-priznalo-nashe-velichie-a-teper-otnimaet-shans-u-nashih-zvyozd",
-      "title": "Фетисов: мировое сообщество признало наше величие. А теперь отнимает шанс у наших звёзд",
-      "summary": "Двукратный олимпийский чемпион Вячеслав Фетисов высказался об отстранении российских сборных от участия в международных матчах по хоккею.",
-      "content": "Двукратный олимпийский чемпион Вячеслав Фетисов высказался об отстранении российских сборных от участия в международных матчах по хоккею.",
-      "image": "https://img.championat.com/news/big/c/b/fetisov-mirovoe-soobschestvo.jpg",
-      "publishedAt": "2026-12-13T19:05:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739220-fetisov-mirovoe-soobschestvo-priznalo-nashe-velichie-a-teper-otnimaet-shans-u-nashih-zvyozd.html",
-      "tags": [
-        "Хоккей",
-        "ЧМ по хоккею 2027",
-        "Сборная России — Хоккей",
-        "Отстранение России",
-        "Вячеслав Фетисов"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739208",
-      "slug": "fetisov-nado-sest-za-stol-i-ponyat-kuda-dvizhemsya-sorientiruemsya-budem-nepobedimymi",
-      "title": "Фетисов: надо сесть за стол и понять, куда движемся. Сориентируемся — будем непобедимыми",
-      "summary": "Двукратный олимпийский чемпион Вячеслав Фетисов высказался об изменениях в отечественном хоккее.",
-      "content": "Двукратный олимпийский чемпион Вячеслав Фетисов высказался об изменениях в отечественном хоккее.",
-      "image": "https://img.championat.com/news/big/p/p/fetisov-nado-sest-za-stol-i-ponyat-kuda-dvizhemsya-sorientiruemsya-budem-nepobedimymi_17971877601557519667.jpg",
-      "publishedAt": "2026-12-13T18:46:16Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739208-fetisov-nado-sest-za-stol-i-ponyat-kuda-dvizhemsya-sorientiruemsya-budem-nepobedimymi.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "МХЛ",
-        "Вячеслав Фетисов"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739170",
-      "slug": "chudesa-sluchayutsya-v-zhizni-bucaev-vyskazalsya-o-vozmozhnosti-kuznecova-vernutsya-v-nhl",
-      "title": "«Чудеса случаются в жизни». Буцаев высказался о возможности Кузнецова вернуться в НХЛ",
-      "summary": "Олимпийский чемпион и чемпион мира Вячеслав Буцаев порассуждал о том, может ли нападающий Евгений Кузнецов вернуться в НХЛ.",
-      "content": "Олимпийский чемпион и чемпион мира Вячеслав Буцаев порассуждал о том, может ли нападающий Евгений Кузнецов вернуться в НХЛ.",
-      "image": "https://img.championat.com/news/big/s/n/chudesa-sluchayutsya-v-zhizn.jpg",
-      "publishedAt": "2026-12-13T18:10:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739170-chudesa-sluchayutsya-v-zhizni-bucaev-vyskazalsya-o-vozmozhnosti-kuznecova-vernutsya-v-nhl.html",
+      "url": "https://www.championat.com/hockey/news-6739496-vladimir-tarasenko-priznan-pervoj-zvezdoj-vstrechi-rejndzhers-kolambus.html",
       "tags": [
         "Хоккей",
         "НХЛ",
-        "КХЛ",
-        "Евгений Кузнецов — хоккей",
-        "Вячеслав Буцаев"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739136",
-      "slug": "albert-yarullin-posle-pauzy-v-khl-vy-uvidite-drugoj-ak-bars",
-      "title": "Альберт Яруллин: после паузы в КХЛ вы увидите другой «Ак Барс»",
-      "summary": "Защитник «Ак Барса» Альберт Яруллин заявил, что пауза в регулярном чемпионате КХЛ пойдёт на пользу казанскому клубу.",
-      "content": "Защитник «Ак Барса» Альберт Яруллин заявил, что пауза в регулярном чемпионате КХЛ пойдёт на пользу казанскому клубу.",
-      "image": "https://img.championat.com/news/big/p/y/albert-yarullin-posle-pauzy-v-khl-vy-uvidite-drugoj-ak-bars_1797183761206073527.jpg",
-      "publishedAt": "2026-12-13T17:45:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739136-albert-yarullin-posle-pauzy-v-khl-vy-uvidite-drugoj-ak-bars.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Ак Барс",
-        "Альберт Яруллин"
+        "Видео",
+        "Нью-Йорк Рейнджерс",
+        "Коламбус Блю Джекетс",
+        "Владимир Тарасенко",
+        "Мика Зибанеджад"
       ],
       "relatedTeamIds": [
-        "khl:ak-bars"
+        "nhl:cbj",
+        "nhl:nyr"
       ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6739100",
-      "slug": "sbornaya-shvejcarii-obygrala-finlyandiyu-v-zaklyuchitelnom-matche-domashnego-etapa-evrotura",
-      "title": "Сборная Швейцарии обыграла Финляндию в заключительном матче домашнего этапа Евротура",
-      "summary": "Сегодня, 13 декабря, завершился матч Швейцарских игр Еврохоккейтура, в котором встречались сборные Швейцарии и Финляндии.",
-      "content": "Сегодня, 13 декабря, завершился матч Швейцарских игр Еврохоккейтура, в котором встречались сборные Швейцарии и Финляндии.",
-      "image": "assets/images/hero_banner.jpg",
-      "publishedAt": "2026-12-13T17:15:05Z",
+      "id": "news-6739492",
+      "slug": "tarasenko-zabil-pervyj-gol-posle-vozvrascheniya-v-rejndzhers",
+      "title": "Тарасенко забил первый гол после возвращения в «Рейнджерс»",
+      "summary": "Российский нападающий Владимир Тарасенко отметился победным голом в составе «Нью-Йорк Рейнджерс» в матче регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Коламбус Блю Джекетс», который проходил н...",
+      "content": "Российский нападающий Владимир Тарасенко отметился победным голом в составе «Нью-Йорк Рейнджерс» в матче регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027 с «Коламбус Блю Джекетс», который проходил на стадионе «Мэдисон Сквер Гарден» в Нью-Йорке и завершился со счётом 2:1 в пользу хозяев льда.",
+      "image": "https://img.championat.com/news/big/t/g/tarasenko-zabil-pervyj-gol-posle-vozvrascheniya-v-rejndzhers_179721617916579182.jpg",
+      "publishedAt": "2026-12-14T02:43:02Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739100-sbornaya-shvejcarii-obygrala-finlyandiyu-v-zaklyuchitelnom-matche-domashnego-etapa-evrotura.html",
+      "url": "https://www.championat.com/hockey/news-6739492-tarasenko-zabil-pervyj-gol-posle-vozvrascheniya-v-rejndzhers.html",
       "tags": [
         "Хоккей",
-        "Евротур",
-        "Сборная Финляндии — Хоккей",
-        "Сборная Швейцарии — Хоккей"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739074",
-      "slug": "nazvany-luchshie-igroki-kubka-pervogo-kanala-po-hokkeyu",
-      "title": "Названы лучшие игроки Кубка Первого канала по хоккею",
-      "summary": "Названы лучшие игроки Кубка Первого канала по хоккею.",
-      "content": "Названы лучшие игроки Кубка Первого канала по хоккею.",
-      "image": "https://img.championat.com/news/big/x/j/nazvany-luchshie-igroki-kubk.jpg",
-      "publishedAt": "2026-12-13T16:40:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739074-nazvany-luchshie-igroki-kubka-pervogo-kanala-po-hokkeyu.html",
-      "tags": [
-        "Хоккей",
-        "Кубок Первого канала",
-        "Никита Гусев",
-        "Сборная России 25 — хоккей",
-        "Дамир Шарипзянов",
-        "Егор Сурин",
-        "Дмитрий Гамзин"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": [
-        "khl:p_gusev"
-      ]
-    },
-    {
-      "id": "news-6739072",
-      "slug": "rotenberg-o-kpk-v-kazahstane-i-chempionat-mira-mozhno-provesti-tuda-tochno-vse-priedut",
-      "title": "Ротенберг — о КПК в Казахстане: и чемпионат мира можно провести. Туда точно все приедут",
-      "summary": "Главный тренер сборной «Россия 25» Роман Ротенберг оценил идею проведения Кубка Первого канала в Казахстане.",
-      "content": "Главный тренер сборной «Россия 25» Роман Ротенберг оценил идею проведения Кубка Первого канала в Казахстане.",
-      "image": "https://img.championat.com/news/big/q/n/rotenberg-o-kpk-v-kazahstane-i-chempionat-mira-mozhno-provesti-tuda-tochno-vse-priedut_1797179146911939433.jpg",
-      "publishedAt": "2026-12-13T16:20:03Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739072-rotenberg-o-kpk-v-kazahstane-i-chempionat-mira-mozhno-provesti-tuda-tochno-vse-priedut.html",
-      "tags": [
-        "Хоккей",
-        "Кубок Первого канала",
-        "ЧМ по хоккею 2027",
-        "Роман Ротенберг",
-        "Сборная Казахстана — Хоккей",
-        "Сборная России 25 — хоккей",
-        "Кубок Первого канала 2026"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739050",
-      "slug": "rotenberg-s-gusevym-derzhali-kubok-veterany-uchastvovali-vo-vbrasyvanii-foto-pobedy-rossii",
-      "title": "Ротенберг с Гусевым держали кубок, ветераны участвовали во вбрасывании. Фото победы России",
-      "summary": "Сегодня, 13 декабря, в Москве на стадионе «ВТБ Арена — имени Аркадия Чернышёва» состоялся матч Кубка Первого канала, в котором команда «Россия 25» принимала сборную Казахстана.",
-      "content": "Сегодня, 13 декабря, в Москве на стадионе «ВТБ Арена — имени Аркадия Чернышёва» состоялся матч Кубка Первого канала, в котором команда «Россия 25» принимала сборную Казахстана.",
-      "image": "https://img.championat.com/news/big/x/p/rotenberg-s-gusevym-derzhali-kubok-veterany-uchastvovali-vo-vbrasyvanii-foto-pobedy-rossii_1797178678551455213.jpg",
-      "publishedAt": "2026-12-13T16:11:03Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739050-rotenberg-s-gusevym-derzhali-kubok-veterany-uchastvovali-vo-vbrasyvanii-foto-pobedy-rossii.html",
-      "tags": [
-        "Хоккей",
-        "Кубок Первого канала",
-        "Фото",
-        "Роман Ротенберг",
-        "Фоторепортаж",
-        "Никита Гусев",
-        "Сборная Казахстана — Хоккей",
-        "Сборная России 25 — хоккей",
-        "Дамир Шарипзянов",
-        "Егор Сурин",
-        "Александр Жаровский",
-        "Артём Ильенко",
-        "Кубок Первого канала 2026"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": [
-        "khl:p_gusev"
-      ]
-    },
-    {
-      "id": "news-6739046",
-      "slug": "zavtra-vsyo-pomenyaetsya-i-eto-soglashenie-pomenyaetsya-rotenberg-ob-evroture-bez-rossii",
-      "title": "«Завтра всё поменяется, и это соглашение поменяется». Ротенберг — о Евротуре без России",
-      "summary": "Главный тренер сборной «Россия 25» Роман Ротенберг высказался о решении европейских хоккейных федераций проводить Евротур без российской сборной до 2031 года.",
-      "content": "Главный тренер сборной «Россия 25» Роман Ротенберг высказался о решении европейских хоккейных федераций проводить Евротур без российской сборной до 2031 года.",
-      "image": "https://img.championat.com/news/big/y/x/zavtra-vsyo-pomenyaetsya-i-eto-soglashenie-pomenyaetsya-rotenberg-o-evroture-bez-rossii_17971782541707280769.jpg",
-      "publishedAt": "2026-12-13T16:05:06Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739046-zavtra-vsyo-pomenyaetsya-i-eto-soglashenie-pomenyaetsya-rotenberg-ob-evroture-bez-rossii.html",
-      "tags": [
-        "Хоккей",
-        "Евротур",
-        "Кубок Первого канала",
-        "Сборная России — Хоккей",
-        "Роман Ротенберг",
-        "Отстранение России",
-        "Возвращение России в международный хоккей"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739038",
-      "slug": "rotenberg-rossiya-pokazala-yarkij-hokkej-eto-i-est-kulturnoe-dnk-kotoroe-u-nas-v-krovi",
-      "title": "Ротенберг: Россия показала яркий хоккей. Это и есть культурная ДНК, которая у нас в крови",
-      "summary": "Главный тренер сборной «Россия 25» Роман Ротенберг высказался о победе российской команды на Кубке Первого канала, которая стала четвёртой подряд.",
-      "content": "Главный тренер сборной «Россия 25» Роман Ротенберг высказался о победе российской команды на Кубке Первого канала, которая стала четвёртой подряд.",
-      "image": "https://img.championat.com/news/big/r/k/rotenberg-rossiya-pokazala-yarkij-hokkej-eto-i-est-kulturnaya-dnk-kotoraya-u-nas-v-krovi_1797178090112472311.jpg",
-      "publishedAt": "2026-12-13T16:00:11Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739038-rotenberg-rossiya-pokazala-yarkij-hokkej-eto-i-est-kulturnoe-dnk-kotoroe-u-nas-v-krovi.html",
-      "tags": [
-        "Хоккей",
-        "Кубок Первого канала",
-        "Роман Ротенберг",
-        "Сборная Беларуси — Хоккей",
-        "Сборная Казахстана — Хоккей",
-        "Сборная России 25 — хоккей",
-        "Кубок Первого канала 2026"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739034",
-      "slug": "rotenberg-o-pobede-na-kubke-pervogo-kanala-mne-povezlo-rabotat-s-takimi-igrokami",
-      "title": "Ротенберг — о победе на Кубке Первого канала: мне повезло работать с такими игроками",
-      "summary": "Главный тренер сборной «Россия 25» Роман Ротенберг высказался о победе на Кубке Первого канала.",
-      "content": "Главный тренер сборной «Россия 25» Роман Ротенберг высказался о победе на Кубке Первого канала.",
-      "image": "https://img.championat.com/news/big/w/b/rotenberg-o-pobede-na-kubke-pervogo-kanala-mne-povezlo-rabotat-s-takimi-igrokami_1797177733766412362.jpg",
-      "publishedAt": "2026-12-13T15:55:37Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739034-rotenberg-o-pobede-na-kubke-pervogo-kanala-mne-povezlo-rabotat-s-takimi-igrokami.html",
-      "tags": [
-        "Хоккей",
-        "Кубок Первого канала",
-        "Роман Ротенберг",
-        "Сборная Казахстана — Хоккей",
-        "Сборная России 25 — хоккей",
-        "Егор Сурин",
-        "Кубок Первого канала 2026"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739014",
-      "slug": "rebyata-v-khl-nado-vosstanovitsya-trener-kazahstana-obyasnil-nevyzov-silnejshih-na-kpk",
-      "title": "«Ребята в КХЛ, надо восстановиться». Тренер Казахстана объяснил невызов сильнейших на КПК",
-      "summary": "Главный тренер сборной Казахстана Талгат Жайлауов объяснил, почему не вызвал некоторых игроков КХЛ для участия в Кубке Первого канала.",
-      "content": "Главный тренер сборной Казахстана Талгат Жайлауов объяснил, почему не вызвал некоторых игроков КХЛ для участия в Кубке Первого канала.",
-      "image": "assets/images/news_spartak_traktor.jpg",
-      "publishedAt": "2026-12-13T15:45:06Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739014-rebyata-v-khl-nado-vosstanovitsya-trener-kazahstana-obyasnil-nevyzov-silnejshih-na-kpk.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Кубок Первого канала",
-        "Сборная Казахстана — Хоккей",
-        "Талгат Жайлауов",
-        "Кубок Первого канала 2026"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739010",
-      "slug": "uroven-chut-drugoj-oni-moschno-igrayut-trener-kazahstana-o-porazhenii-ot-rossii",
-      "title": "«Уровень чуть другой. Они мощно играют». Тренер Казахстана — о поражении от России",
-      "summary": "Главный тренер сборной Казахстана Талгат Жайлауов высказался о поражении от сборной «Россия 25» (1:5) на Кубке Первого канала.",
-      "content": "Главный тренер сборной Казахстана Талгат Жайлауов высказался о поражении от сборной «Россия 25» (1:5) на Кубке Первого канала.",
-      "image": "https://img.championat.com/news/big/j/c/uroven-chut-drugoj-oni-mosch.jpg",
-      "publishedAt": "2026-12-13T15:35:50Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739010-uroven-chut-drugoj-oni-moschno-igrayut-trener-kazahstana-o-porazhenii-ot-rossii.html",
-      "tags": [
-        "Хоккей",
-        "Кубок Первого канала",
-        "Сборная Казахстана — Хоккей",
-        "Сборная России 25 — хоккей",
-        "Талгат Жайлауов",
-        "Кубок Первого канала 2026"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6739000",
-      "slug": "tretyak-kogda-putin-20-let-nazad-priglasil-menya-v-kreml-on-skazal-mne-pobedy-nuzhny",
-      "title": "Третьяк: когда Путин 20 лет назад пригласил меня в Кремль, он сказал: «Мне победы нужны»",
-      "summary": "Президент Федерации хоккея России Владислав Третьяк вспомнил о предложении президента России Владимира Путина возглавить ФХР.",
-      "content": "Президент Федерации хоккея России Владислав Третьяк вспомнил о предложении президента России Владимира Путина возглавить ФХР.",
-      "image": "https://img.championat.com/news/big/e/r/tretyak-kogda-putin-20-let-n.jpg",
-      "publishedAt": "2026-12-13T15:32:40Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6739000-tretyak-kogda-putin-20-let-nazad-priglasil-menya-v-kreml-on-skazal-mne-pobedy-nuzhny.html",
-      "tags": [
-        "Хоккей",
-        "Кубок Первого канала",
-        "Владимир Путин",
-        "Владислав Третьяк",
-        "ФХР",
-        "Сборная СССР — Хоккей"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6738994",
-      "slug": "tretyak-sravnil-zal-slavy-v-toronto-i-vystavku-v-chest-yubileya-hokkeya-v-rossii",
-      "title": "Третьяк сравнил Зал славы в Торонто и выставку в честь юбилея хоккея в России",
-      "summary": "Президент Федерации хоккея России Владислав Третьяк сравнил Зал славы в Торонто и выставку в честь юбилея хоккея в России.",
-      "content": "Президент Федерации хоккея России Владислав Третьяк сравнил Зал славы в Торонто и выставку в честь юбилея хоккея в России.",
-      "image": "https://img.championat.com/news/big/n/z/tretyak-sravnil-zal-slavy-v-.jpg",
-      "publishedAt": "2026-12-13T15:25:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6738994-tretyak-sravnil-zal-slavy-v-toronto-i-vystavku-v-chest-yubileya-hokkeya-v-rossii.html",
-      "tags": [
-        "Хоккей",
-        "Кубок Первого канала",
-        "Владислав Третьяк"
+        "НХЛ",
+        "Видео",
+        "Нью-Йорк Рейнджерс",
+        "Коламбус Блю Джекетс",
+        "Владимир Тарасенко",
+        "Мика Зибанеджад",
+        "Алекси Лафреньер"
       ],
       "relatedTeamIds": [
+        "nhl:cbj",
+        "nhl:nyr"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6739494",
+      "slug": "29-sejvov-sergeya-bobrovskogo-ne-spasli-toronto-ot-porazheniya-v-matche-s-anahajmom",
+      "title": "29 сейвов Сергея Бобровского не спасли «Торонто» от поражения в матче с «Анахаймом»",
+      "summary": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором «Торонто Мэйпл Лифс» принимал «Анахайм Дакс».",
+      "content": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором «Торонто Мэйпл Лифс» принимал «Анахайм Дакс».",
+      "image": "https://img.championat.com/news/big/p/z/29-sejvov-sergeya-bobrovskogo-ne-spasli-toronto-ot-porazheniya-v-matche-s-anahajmom_17972164741100474072.jpg",
+      "publishedAt": "2026-12-14T02:42:31Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6739494-29-sejvov-sergeya-bobrovskogo-ne-spasli-toronto-ot-porazheniya-v-matche-s-anahajmom.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Торонто Мэйпл Лифс",
+        "Сергей Бобровский",
+        "Анахайм Дакс",
+        "Видеообзор",
+        "Остон Мэттьюс"
+      ],
+      "relatedTeamIds": [
+        "nhl:ana",
+        "nhl:fla",
         "nhl:tor"
       ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6738984",
-      "slug": "tretyak-o-pobednom-gole-kaprizova-v-finale-olimpiady-2018-ya-videl-eto-chudo-na-ldu",
-      "title": "Третьяк — о победном голе Капризова в финале Олимпиады-2018: я видел это чудо на льду!",
-      "summary": "Президент Федерации хоккея России Владислав Третьяк вспомнил победный гол Кирилла Капризова в овертайме финала Олимпийских игр 2018 года со сборной Германии (4:3 ОТ).",
-      "content": "Президент Федерации хоккея России Владислав Третьяк вспомнил победный гол Кирилла Капризова в овертайме финала Олимпийских игр 2018 года со сборной Германии (4:3 ОТ).",
-      "image": "https://img.championat.com/news/big/u/t/tretyak-o-pobednom-gole-kaprizova-v-finale-olimpiady-2018-ya-videl-eto-chudo-na-ldu_17971751841048245004.jpg",
-      "publishedAt": "2026-12-13T15:16:12Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6738984-tretyak-o-pobednom-gole-kaprizova-v-finale-olimpiady-2018-ya-videl-eto-chudo-na-ldu.html",
-      "tags": [
-        "Хоккей",
-        "Олимпиада 2026",
-        "Сборная России — Хоккей",
-        "ОИ-2018",
-        "Кирилл Капризов",
-        "Владислав Третьяк",
-        "Сборная Германии — Хоккей"
-      ],
-      "relatedTeamIds": [
-        "nhl:min"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6738966",
-      "slug": "vladislav-tretyak-vydelil-chetyryoh-sovremennyh-rossiyan-kogo-by-on-vzyal-v-sbornuyu-sssr",
-      "title": "Владислав Третьяк выделил четырёх современных россиян, кого бы он взял в сборную СССР",
-      "summary": "Президент Федерации хоккея России Владислав Третьяк выделил четырёх современных российских хоккеистов, кого бы он взял в сборную СССР.",
-      "content": "Президент Федерации хоккея России Владислав Третьяк выделил четырёх современных российских хоккеистов, кого бы он взял в сборную СССР.",
-      "image": "https://img.championat.com/news/big/j/a/vladislav-tretyak-vydelil-ch.jpg",
-      "publishedAt": "2026-12-13T15:07:14Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6738966-vladislav-tretyak-vydelil-chetyryoh-sovremennyh-rossiyan-kogo-by-on-vzyal-v-sbornuyu-sssr.html",
-      "tags": [
-        "Хоккей",
-        "Кубок Первого канала",
-        "Александр Овечкин",
-        "Артемий Панарин",
-        "Сергей Бобровский",
-        "Кирилл Капризов",
-        "Владислав Третьяк",
-        "Сборная СССР — Хоккей"
-      ],
-      "relatedTeamIds": [
-        "nhl:fla",
-        "nhl:min",
-        "nhl:nyr",
-        "nhl:wsh"
-      ],
       "relatedPlayerIds": [
-        "nhl:p_8471214",
-        "nhl:p_8478550"
+        "nhl:p_8479318"
       ]
     },
     {
-      "id": "news-6738950",
-      "slug": "staraemsya-sohranit-eto-prazdnik-tretyak-podvyol-itogi-kubka-pervogo-kanala-2026",
-      "title": "«Стараемся сохранить это праздник». Третьяк подвёл итоги Кубка Первого канала — 2026",
-      "summary": "Президент Федерации хоккея России Владислав Третьяк подвёл итоги Кубка Первого канала — 2026, победителем которого стала сборная «Россия 25».",
-      "content": "Президент Федерации хоккея России Владислав Третьяк подвёл итоги Кубка Первого канала — 2026, победителем которого стала сборная «Россия 25».",
-      "image": "https://img.championat.com/news/big/g/m/staraemsya-sohranit-eto-praz.jpg",
-      "publishedAt": "2026-12-13T15:00:05Z",
+      "id": "news-6739464",
+      "slug": "nyu-jork-rejndzhers-kolambus-blyu-dzhekets-rezultat-matcha-14-dekabrya-2026-schyot-2-1-regulyarnyj-chempionat-nhl-2026-2027",
+      "title": "Победный гол Тарасенко и ассист Гаврикова помогли «Рейнджерс» обыграть «Коламбус» в НХЛ",
+      "summary": "Сегодня, 14 декабря, в Нью-Йорке, США, на стадионе «Мэдисон Сквер Гарден» завершился очередной матч регулярного чемпионата Национальной хоккейной лиги (НХЛ), в котором «Нью-Йорк Рейнджерс» принимал «Коламбус Блю Джеке...",
+      "content": "Сегодня, 14 декабря, в Нью-Йорке, США, на стадионе «Мэдисон Сквер Гарден» завершился очередной матч регулярного чемпионата Национальной хоккейной лиги (НХЛ), в котором «Нью-Йорк Рейнджерс» принимал «Коламбус Блю Джекетс».",
+      "image": "https://img.championat.com/news/big/g/q/pobednyj-gol-tarasenko-i-assist-gavrikova-pomogli-rejndzhers-obygrat-kolambus-v-nhl_17972125491172537932.jpg",
+      "publishedAt": "2026-12-14T01:48:50Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6738950-staraemsya-sohranit-eto-prazdnik-tretyak-podvyol-itogi-kubka-pervogo-kanala-2026.html",
+      "url": "https://www.championat.com/hockey/news-6739464-nyu-jork-rejndzhers-kolambus-blyu-dzhekets-rezultat-matcha-14-dekabrya-2026-schyot-2-1-regulyarnyj-chempionat-nhl-2026-2027.html",
       "tags": [
         "Хоккей",
-        "Кубок Первого канала",
-        "Болельщики — Хоккей",
-        "Владислав Третьяк",
-        "ФХР",
-        "Сборная России 25 — хоккей",
-        "Кубок Первого канала 2026"
+        "НХЛ",
+        "Видео",
+        "Нью-Йорк Рейнджерс",
+        "Коламбус Блю Джекетс",
+        "Владимир Тарасенко",
+        "Валерий Ничушкин",
+        "Иван Проворов",
+        "Владислав Гавриков"
       ],
-      "relatedTeamIds": [],
+      "relatedTeamIds": [
+        "nhl:cbj",
+        "nhl:nyr"
+      ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6738922",
-      "slug": "rossiya-25-kazahstan-rezultat-matcha-13-dekabrya-2026-goda-schet-5-1-kubok-pervogo-kanala-2026",
-      "title": "Сборная «Россия 25» разгромила Казахстан и стала обладателем Кубка Первого канала",
-      "summary": "Сегодня, 13 декабря, в Москве на стадионе «ВТБ Арена — имени Аркадия Чернышёва» состоялся матч Кубка Первого канала, в котором встречались команда «Россия 25» и сборная Казахстана.",
-      "content": "Сегодня, 13 декабря, в Москве на стадионе «ВТБ Арена — имени Аркадия Чернышёва» состоялся матч Кубка Первого канала, в котором встречались команда «Россия 25» и сборная Казахстана.",
-      "image": "https://img.championat.com/news/big/y/j/sbornaya-rossiya-25-razgromila-kazahstan-i-stala-obladatelem-kubka-pervogo-kanala_17971726981025481332.jpg",
-      "publishedAt": "2026-12-13T14:50:51Z",
+      "id": "news-6739450",
+      "slug": "insajder-nhl-vyskazalsya-o-buduschem-evgeniya-malkina-v-pittsburge",
+      "title": "Инсайдер НХЛ высказался о будущем Евгения Малкина в «Питтсбурге»",
+      "summary": "Инсайдер НХЛ Дэвид Паньотта поделился мнением о дальнейшем будущем российского нападающего Евгения Малкина в «Питтсбург Пингвинз».",
+      "content": "Инсайдер НХЛ Дэвид Паньотта поделился мнением о дальнейшем будущем российского нападающего Евгения Малкина в «Питтсбург Пингвинз».",
+      "image": "https://img.championat.com/news/big/l/k/insajder-nhl-vyskazalsya-o-buduschem-evgeniya-malkina-v-pittsburge_17972088981774495455.jpg",
+      "publishedAt": "2026-12-14T00:41:40Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6738922-rossiya-25-kazahstan-rezultat-matcha-13-dekabrya-2026-goda-schet-5-1-kubok-pervogo-kanala-2026.html",
+      "url": "https://www.championat.com/hockey/news-6739450-insajder-nhl-vyskazalsya-o-buduschem-evgeniya-malkina-v-pittsburge.html",
       "tags": [
         "Хоккей",
-        "Кубок Первого канала",
-        "Сборная Казахстана — Хоккей",
-        "Сборная России 25 — хоккей",
-        "Кубок Первого канала 2026"
+        "НХЛ",
+        "Питтсбург Пингвинз",
+        "Евгений Малкин"
       ],
-      "relatedTeamIds": [],
+      "relatedTeamIds": [
+        "nhl:pit"
+      ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6738940",
-      "slug": "tretyak-o-evropejskih-sankciyah-eto-bezobrazie-i-narushenie-olimpijskoj-hartii",
-      "title": "Третьяк — о европейских санкциях: это безобразие и нарушение Олимпийской хартии",
-      "summary": "Президент Федерации хоккея России Владислав Третьяк высказался о том, что страны Евросоюза согласовали 22-й пакет санкций, который вводит запрет на участие российских команд в турнирах на территории объединения.",
-      "content": "Президент Федерации хоккея России Владислав Третьяк высказался о том, что страны Евросоюза согласовали 22-й пакет санкций, который вводит запрет на участие российских команд в турнирах на территории объединения.",
-      "image": "https://img.championat.com/news/big/j/a/tretyak-o-evropejskih-sankciyah-eto-bezobrazie-i-narushenie-olimpijskoj-hartii_17971738981761982323.jpg",
-      "publishedAt": "2026-12-13T14:39:25Z",
+      "id": "news-6739448",
+      "slug": "dlya-vratarya-eto-bylo-neprosto-trener-pittsburga-ob-igre-murashova-v-matche-s-tampoj",
+      "title": "«Для вратаря это было непросто». Тренер «Питтсбурга» — об игре Мурашова в матче с «Тампой»",
+      "summary": "Главный тренер Дэн Мьюз отметил, что российскому вратарю Сергею Мурашову пришлось справляться с серьёзной эмоциональной нагрузкой в матче с «Тампа-Бэй Лайтинг» (2:1 ОТ).",
+      "content": "Главный тренер Дэн Мьюз отметил, что российскому вратарю Сергею Мурашову пришлось справляться с серьёзной эмоциональной нагрузкой в матче с «Тампа-Бэй Лайтинг» (2:1 ОТ).",
+      "image": "https://img.championat.com/news/big/v/t/dlya-vratarya-eto-bylo-neprosto-trener-pittsburga-ob-igre-murashova-v-matche-s-tampoj_17972075951701562863.jpg",
+      "publishedAt": "2026-12-14T00:19:56Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6738940-tretyak-o-evropejskih-sankciyah-eto-bezobrazie-i-narushenie-olimpijskoj-hartii.html",
-      "tags": [
-        "Хоккей",
-        "Кубок Первого канала",
-        "Сборная России — Хоккей",
-        "Отстранение России",
-        "Владислав Третьяк",
-        "Сборная Словакии — Хоккей",
-        "Возвращение России в международный хоккей",
-        "Кубок Первого канала 2026"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6738900",
-      "slug": "evrotur-sohranit-prezhnij-sostav-uchastnikov-bez-sbornoj-rossii-do-sezona-2030-2031",
-      "title": "Евротур сохранит прежний состав участников без сборной России до сезона-2030/2031",
-      "summary": "Федерации хоккея Финляндии, Чехии, Швеции и Швейцарии договорились о совместном проведении Евротура до сезона-2030/2031 включительно, сообщает пресс-служба финской федерации хоккея.",
-      "content": "Федерации хоккея Финляндии, Чехии, Швеции и Швейцарии договорились о совместном проведении Евротура до сезона-2030/2031 включительно, сообщает пресс-служба финской федерации хоккея.",
-      "image": "https://img.championat.com/news/big/s/n/evrotur-sohranit-prezhnij-so.jpg",
-      "publishedAt": "2026-12-13T14:20:06Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6738900-evrotur-sohranit-prezhnij-sostav-uchastnikov-bez-sbornoj-rossii-do-sezona-2030-2031.html",
-      "tags": [
-        "Хоккей",
-        "Евротур",
-        "Сборная России — Хоккей",
-        "Сборная Финляндии — Хоккей",
-        "Сборная Швеции — Хоккей",
-        "Сборная Чехии — Хоккей",
-        "Отстранение России",
-        "Сборная Швейцарии — Хоккей"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6738866",
-      "slug": "v-kazahstanskoj-federacii-hokkeya-zayavili-o-zhelanii-provesti-kubok-pervogo-kanala",
-      "title": "В Казахстанской федерации хоккея заявили о желании провести Кубок Первого канала",
-      "summary": "Аскар Мамин, глава Казахстанской федерации хоккея (КФХ), заявил, что КФХ может выступить в роли организатора Кубка Первого канала.",
-      "content": "Аскар Мамин, глава Казахстанской федерации хоккея (КФХ), заявил, что КФХ может выступить в роли организатора Кубка Первого канала.",
-      "image": "https://img.championat.com/news/big/t/e/v-kazahstanskoj-federacii-ho.jpg",
-      "publishedAt": "2026-12-13T13:50:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6738866-v-kazahstanskoj-federacii-hokkeya-zayavili-o-zhelanii-provesti-kubok-pervogo-kanala.html",
-      "tags": [
-        "Хоккей",
-        "Кубок Первого канала",
-        "Сборная Казахстана — Хоккей",
-        "Кубок Первого канала 2026"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6738834",
-      "slug": "on-byl-velikolepen-forvard-pittsburga-pohvalil-vratarya-murashova-za-igru-s-tampoj",
-      "title": "«Он был великолепен». Форвард «Питтсбурга» похвалил вратаря Мурашова за игру с «Тампой»",
-      "summary": "Нападающий «Питтсбург Пингвинз» Брайан Раст оценил игру российского вратаря команды Сергея Мурашова в матче с «Тампа-Бэй Лайтнинг» (2:1 Б).",
-      "content": "Нападающий «Питтсбург Пингвинз» Брайан Раст оценил игру российского вратаря команды Сергея Мурашова в матче с «Тампа-Бэй Лайтнинг» (2:1 Б).",
-      "image": "https://img.championat.com/news/big/u/g/on-byl-velikolepen-forvard-pittsburga-pohvalil-vratarya-murashova-za-igru-s-tampoj_17971675581329675635.jpg",
-      "publishedAt": "2026-12-13T13:20:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6738834-on-byl-velikolepen-forvard-pittsburga-pohvalil-vratarya-murashova-za-igru-s-tampoj.html",
+      "url": "https://www.championat.com/hockey/news-6739448-dlya-vratarya-eto-bylo-neprosto-trener-pittsburga-ob-igre-murashova-v-matche-s-tampoj.html",
       "tags": [
         "Хоккей",
         "НХЛ",
         "Тампа-Бэй Лайтнинг",
         "Питтсбург Пингвинз",
-        "Брайан Раст",
-        "Сергей Мурашов"
+        "Сергей Мурашов",
+        "Дэн Мьюз"
       ],
       "relatedTeamIds": [
         "nhl:pit",
         "nhl:tbl"
       ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6738820",
-      "slug": "sbornaya-shvecii-uverenno-pobedila-komandu-chehii-v-matche-evrotura",
-      "title": "Сборная Швеции уверенно победила команду Чехии в матче Евротура",
-      "summary": "Сегодня, 13 декабря, состоялся матч Швейцарских игр Еврохоккейтура, в котором встречались сборные Чехии и Швеции.",
-      "content": "Сегодня, 13 декабря, состоялся матч Швейцарских игр Еврохоккейтура, в котором встречались сборные Чехии и Швеции.",
-      "image": "assets/images/hero_banner.jpg",
-      "publishedAt": "2026-12-13T12:58:48Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6738820-sbornaya-shvecii-uverenno-pobedila-komandu-chehii-v-matche-evrotura.html",
-      "tags": [
-        "Хоккей",
-        "Евротур",
-        "Сборная Швеции — Хоккей",
-        "Сборная Чехии — Хоккей"
-      ],
-      "relatedTeamIds": [],
       "relatedPlayerIds": []
     }
   ]
