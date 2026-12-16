@@ -6,31 +6,147 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-16T00:30:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "LIVE",
+  "period": 3,
+  "clock": "04:20",
   "finishedIn": null,
   "home": {
     "id": "nhl:det",
-    "score": null,
+    "score": 3,
     "periods": [],
-    "shots": null
+    "shots": 28
   },
   "away": {
     "id": "nhl:lak",
-    "score": null,
+    "score": 0,
     "periods": [],
-    "shots": null
+    "shots": 25
   },
   "arena": "Little Caesars Arena",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "15:40",
+      "team": "home",
+      "playerId": "nhl:p_8484160",
+      "playerName": "Nate Danielson",
+      "minutes": 2,
+      "reason": "interference-goalkeeper",
+      "order": 239
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "03:26",
+      "team": "home",
+      "playerId": "nhl:p_8482762",
+      "playerName": "Simon Edvinsson",
+      "minutes": 2,
+      "reason": "slashing",
+      "order": 358
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "05:49",
+      "team": "away",
+      "playerId": "nhl:p_8476469",
+      "playerName": "Joel Armia",
+      "minutes": 2,
+      "reason": "slashing",
+      "order": 384
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "06:41",
+      "team": "home",
+      "playerId": "nhl:p_8478042",
+      "playerName": "Viktor Arvidsson",
+      "assists": [
+        "nhl:p_8479337",
+        "nhl:p_8482078"
+      ],
+      "score": "1-0",
+      "order": 393
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "10:19",
+      "team": "home",
+      "playerId": "nhl:p_8484471",
+      "playerName": "Emmitt Finnie",
+      "assists": [
+        "nhl:p_8482762",
+        "nhl:p_8479337"
+      ],
+      "score": "2-0",
+      "order": 438
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "13:06",
+      "team": "home",
+      "playerId": "nhl:p_8475753",
+      "playerName": "Justin Faulk",
+      "assists": [
+        "nhl:p_8482078",
+        "nhl:p_8478042"
+      ],
+      "score": "3-0",
+      "order": 474
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "14:53",
+      "team": "home",
+      "playerId": "nhl:p_8478434",
+      "playerName": "Keegan Kolesar",
+      "minutes": 2,
+      "reason": "tripping",
+      "order": 496
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "17:42",
+      "team": "away",
+      "playerId": "nhl:p_8479998",
+      "playerName": "Mikey Anderson",
+      "minutes": 2,
+      "reason": "tripping",
+      "order": 526
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      28,
+      25
+    ],
+    "shotsOnGoal": [
+      28,
+      25
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020538/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020538/play-by-play"
+    ],
+    "fetchedAt": "2026-12-16T03:07:17.376842+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +154,6 @@
     "url": "https://www.nhl.com/gamecenter/lak-vs-det/2026/12/15/2026020538",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/lak-vs-det/2026/12/15/2026020538",
-    "verifiedAt": "2026-12-15T07:34:37.891938Z"
+    "verifiedAt": "2026-12-16T03:07:17.376959Z"
   }
 }
