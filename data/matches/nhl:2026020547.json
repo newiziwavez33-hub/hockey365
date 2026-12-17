@@ -6,31 +6,189 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-17T00:30:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "INTERMISSION",
+  "period": 2,
+  "clock": "05:24",
   "finishedIn": null,
   "home": {
     "id": "nhl:phi",
-    "score": null,
+    "score": 3,
     "periods": [],
-    "shots": null
+    "shots": 23
   },
   "away": {
     "id": "nhl:nyr",
-    "score": null,
+    "score": 0,
     "periods": [],
-    "shots": null
+    "shots": 16
   },
   "arena": "Xfinity Mobile Arena",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "02:22",
+      "team": "home",
+      "playerId": "nhl:p_8484387",
+      "playerName": "Matvei Michkov",
+      "assists": [
+        "nhl:p_8480220",
+        "nhl:p_8478047"
+      ],
+      "score": "1-0",
+      "order": 41
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "04:19",
+      "team": "away",
+      "playerId": "nhl:p_8480434",
+      "playerName": "Sean Durzi",
+      "minutes": 2,
+      "reason": "interference",
+      "order": 68
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "05:03",
+      "team": "home",
+      "playerId": "nhl:p_8485406",
+      "playerName": "Porter Martone",
+      "minutes": 2,
+      "reason": "slashing",
+      "order": 78
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "05:03",
+      "team": "home",
+      "playerId": "nhl:p_8485406",
+      "playerName": "Porter Martone",
+      "minutes": 2,
+      "reason": "roughing",
+      "order": 80
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "05:03",
+      "team": "away",
+      "playerId": "nhl:p_8478882",
+      "playerName": "Vladislav Gavrikov",
+      "minutes": 2,
+      "reason": "roughing",
+      "order": 82
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "12:17",
+      "team": "home",
+      "playerId": "nhl:p_8479361",
+      "playerName": "Joseph Woll",
+      "minutes": 2,
+      "reason": "tripping",
+      "order": 187
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "14:12",
+      "team": "away",
+      "playerId": "nhl:p_8478882",
+      "playerName": "Vladislav Gavrikov",
+      "minutes": 2,
+      "reason": "holding",
+      "order": 209
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "19:49",
+      "team": "home",
+      "playerId": "nhl:p_8476461",
+      "playerName": "Sean Couturier",
+      "assists": [
+        "nhl:p_8485406"
+      ],
+      "score": "2-0",
+      "order": 283
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "02:19",
+      "team": "home",
+      "playerId": "nhl:p_8484142",
+      "playerName": "Denver Barkey",
+      "assists": [
+        "nhl:p_8481122"
+      ],
+      "score": "3-0",
+      "order": 324
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "10:56",
+      "team": "away",
+      "playerId": "nhl:p_8484136",
+      "playerName": "Max Sasson",
+      "minutes": 2,
+      "reason": "slashing",
+      "order": 432
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "15:49",
+      "team": "home",
+      "playerId": "nhl:p_8476372",
+      "playerName": "Nick Seeler",
+      "minutes": 2,
+      "reason": "roughing",
+      "order": 486
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "15:49",
+      "team": "away",
+      "playerId": "nhl:p_8482877",
+      "playerName": "Jaroslav Chmelar",
+      "minutes": 2,
+      "reason": "roughing",
+      "order": 488
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      23,
+      16
+    ],
+    "shotsOnGoal": [
+      23,
+      16
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020547/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020547/play-by-play"
+    ],
+    "fetchedAt": "2026-12-17T02:22:39.652509+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +196,6 @@
     "url": "https://www.nhl.com/gamecenter/nyr-vs-phi/2026/12/16/2026020547",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/nyr-vs-phi/2026/12/16/2026020547",
-    "verifiedAt": "2026-12-16T22:12:12.473448Z"
+    "verifiedAt": "2026-12-17T02:22:39.652587Z"
   }
 }
