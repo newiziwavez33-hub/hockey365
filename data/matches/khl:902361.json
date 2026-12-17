@@ -6,19 +6,20 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-17T13:30:00Z",
-  "status": "LIVE",
-  "period": 3,
+  "status": "FINISHED",
+  "period": null,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "OT",
   "home": {
     "id": "khl:avangard",
     "name": "Авангард",
     "logo": "https://thumbs.webcaster.pro/rec-2-2.webcaster.pro/fc/sdh/team_pics/10/original/Avangard_2026_500x500_NEW.png",
-    "score": 2,
+    "score": 3,
     "periods": [
       1,
       0,
-      1
+      2,
+      0
     ],
     "shots": null
   },
@@ -26,11 +27,12 @@
     "id": "khl:ska",
     "name": "СКА",
     "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdd/team_pics/44/original/SKA_logo_2025_RU_200x200_NEW.png",
-    "score": 1,
+    "score": 4,
     "periods": [
       0,
       1,
-      0
+      2,
+      1
     ],
     "shots": null
   },
@@ -58,6 +60,6 @@
     "stageId": 407,
     "eventId": 3001603,
     "matchId": "902361",
-    "fetchedAt": "2026-12-17T15:21:21.725685Z"
+    "fetchedAt": "2026-12-17T19:48:32.042049Z"
   }
 }
