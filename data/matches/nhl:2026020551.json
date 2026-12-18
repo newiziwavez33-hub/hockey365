@@ -6,190 +6,31 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-18T00:00:00Z",
-  "status": "LIVE",
+  "status": "FINISHED",
   "period": 3,
-  "clock": "11:19",
-  "finishedIn": null,
+  "clock": null,
+  "finishedIn": "REG",
   "home": {
     "id": "nhl:bos",
-    "score": 2,
+    "score": 3,
     "periods": [],
-    "shots": 27
+    "shots": null
   },
   "away": {
     "id": "nhl:stl",
     "score": 5,
     "periods": [],
-    "shots": 21
+    "shots": null
   },
   "arena": "TD Garden",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [
-    {
-      "type": "GOAL",
-      "period": 1,
-      "time": "02:56",
-      "team": "away",
-      "playerId": "nhl:p_8482089",
-      "playerName": "Jake Neighbours",
-      "assists": [
-        "nhl:p_8475764",
-        "nhl:p_8480023"
-      ],
-      "score": "0-1",
-      "order": 47
-    },
-    {
-      "type": "GOAL",
-      "period": 1,
-      "time": "04:11",
-      "team": "away",
-      "playerId": "nhl:p_8482745",
-      "playerName": "Mason McTavish",
-      "assists": [
-        "nhl:p_8482111"
-      ],
-      "score": "0-2",
-      "order": 69
-    },
-    {
-      "type": "PENALTY",
-      "period": 1,
-      "time": "06:52",
-      "team": "away",
-      "playerId": "nhl:p_8482733",
-      "playerName": "Logan Mailloux",
-      "minutes": 2,
-      "reason": "holding",
-      "order": 110
-    },
-    {
-      "type": "GOAL",
-      "period": 1,
-      "time": "08:20",
-      "team": "away",
-      "playerId": "nhl:p_8480281",
-      "playerName": "Alexey Toropchenko",
-      "assists": [
-        "nhl:p_8480459"
-      ],
-      "score": "0-3",
-      "order": 126
-    },
-    {
-      "type": "GOAL",
-      "period": 2,
-      "time": "04:22",
-      "team": "home",
-      "playerId": "nhl:p_8482177",
-      "playerName": "Marat Khusnutdinov",
-      "assists": [
-        "nhl:p_8478840",
-        "nhl:p_8482175"
-      ],
-      "score": "1-3",
-      "order": 344
-    },
-    {
-      "type": "PENALTY",
-      "period": 2,
-      "time": "04:58",
-      "team": "away",
-      "playerId": "nhl:p_8476892",
-      "playerName": "Colton Parayko",
-      "minutes": 2,
-      "reason": "hooking",
-      "order": 354
-    },
-    {
-      "type": "GOAL",
-      "period": 2,
-      "time": "10:30",
-      "team": "away",
-      "playerId": "nhl:p_8477527",
-      "playerName": "Ross Johnston",
-      "assists": [
-        "nhl:p_8480459",
-        "nhl:p_8480281"
-      ],
-      "score": "1-4",
-      "order": 425
-    },
-    {
-      "type": "GOAL",
-      "period": 2,
-      "time": "12:28",
-      "team": "away",
-      "playerId": "nhl:p_8476892",
-      "playerName": "Colton Parayko",
-      "assists": [
-        "nhl:p_8481013",
-        "nhl:p_8481598"
-      ],
-      "score": "1-5",
-      "order": 450
-    },
-    {
-      "type": "GOAL",
-      "period": 2,
-      "time": "16:47",
-      "team": "home",
-      "playerId": "nhl:p_8479987",
-      "playerName": "Morgan Geekie",
-      "assists": [
-        "nhl:p_8477956",
-        "nhl:p_8478401"
-      ],
-      "score": "2-5",
-      "order": 516
-    },
-    {
-      "type": "PENALTY",
-      "period": 2,
-      "time": "19:09",
-      "team": "home",
-      "playerId": "nhl:p_8477956",
-      "playerName": "David Pastrnak",
-      "minutes": 2,
-      "reason": "slashing",
-      "order": 550
-    },
-    {
-      "type": "PENALTY",
-      "period": 3,
-      "time": "08:41",
-      "team": "home",
-      "playerId": "nhl:p_8478401",
-      "playerName": "Pavel Zacha",
-      "minutes": 2,
-      "reason": "minor",
-      "order": 681
-    }
-  ],
+  "events": [],
   "lineups": null,
-  "stats": {
-    "shots": [
-      27,
-      21
-    ],
-    "shotsOnGoal": [
-      27,
-      21
-    ]
-  },
+  "stats": null,
   "h2h": [],
-  "source": {
-    "provider": "NHL Web API",
-    "official": true,
-    "endpoints": [
-      "https://api-web.nhle.com/v1/gamecenter/2026020551/boxscore",
-      "https://api-web.nhle.com/v1/gamecenter/2026020551/play-by-play"
-    ],
-    "fetchedAt": "2026-12-18T02:12:11.018865+00:00"
-  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -197,6 +38,6 @@
     "url": "https://www.nhl.com/gamecenter/stl-vs-bos/2026/12/17/2026020551",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/stl-vs-bos/2026/12/17/2026020551",
-    "verifiedAt": "2026-12-18T02:12:11.018979Z"
+    "verifiedAt": "2026-12-18T08:12:30.257543Z"
   }
 }
