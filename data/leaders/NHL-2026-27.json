@@ -100,16 +100,16 @@
     ],
     "gaa": [
       {
-        "playerId": "nhl:p_8476999",
-        "playerName": "Linus Ullmark",
-        "teamId": "nhl:ott",
-        "value": 1.66
-      },
-      {
         "playerId": "nhl:p_8481611",
         "playerName": "Pyotr Kochetkov",
         "teamId": "nhl:car",
         "value": 1.75
+      },
+      {
+        "playerId": "nhl:p_8476999",
+        "playerName": "Linus Ullmark",
+        "teamId": "nhl:ott",
+        "value": 1.77
       },
       {
         "playerId": "nhl:p_8479979",
@@ -135,7 +135,7 @@
         "playerId": "nhl:p_8476999",
         "playerName": "Linus Ullmark",
         "teamId": "nhl:ott",
-        "value": 0.932
+        "value": 0.928
       },
       {
         "playerId": "nhl:p_8480022",
