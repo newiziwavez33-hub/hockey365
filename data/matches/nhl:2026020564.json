@@ -6,31 +6,110 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-19T01:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "INTERMISSION",
+  "period": 1,
+  "clock": "04:35",
   "finishedIn": null,
   "home": {
     "id": "nhl:min",
-    "score": null,
+    "score": 1,
     "periods": [],
-    "shots": null
+    "shots": 11
   },
   "away": {
     "id": "nhl:ana",
-    "score": null,
+    "score": 2,
     "periods": [],
-    "shots": null
+    "shots": 7
   },
   "arena": "Grand Casino Arena",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "08:00",
+      "team": "home",
+      "playerId": "nhl:p_8476463",
+      "playerName": "Jonas Brodin",
+      "minutes": 2,
+      "reason": "tripping",
+      "order": 108
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "09:16",
+      "team": "away",
+      "playerId": "nhl:p_8484153",
+      "playerName": "Leo Carlsson",
+      "assists": [
+        "nhl:p_8481605",
+        "nhl:p_8484762"
+      ],
+      "score": "0-1",
+      "order": 117
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "15:51",
+      "team": "away",
+      "playerId": "nhl:p_8483490",
+      "playerName": "Pavel Mintyukov",
+      "minutes": 2,
+      "reason": "hooking",
+      "order": 191
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "16:36",
+      "team": "home",
+      "playerId": "nhl:p_8477451",
+      "playerName": "Ryan Hartman",
+      "assists": [
+        "nhl:p_8485702",
+        "nhl:p_8481557"
+      ],
+      "score": "1-1",
+      "order": 202
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "19:22",
+      "team": "away",
+      "playerId": "nhl:p_8484201",
+      "playerName": "Nico Myatovic",
+      "score": "1-2",
+      "order": 233
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      11,
+      7
+    ],
+    "shotsOnGoal": [
+      11,
+      7
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020564/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020564/play-by-play"
+    ],
+    "fetchedAt": "2026-12-19T01:58:15.698783+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +117,6 @@
     "url": "https://www.nhl.com/gamecenter/ana-vs-min/2026/12/18/2026020564",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/ana-vs-min/2026/12/18/2026020564",
-    "verifiedAt": "2026-12-18T23:01:58.069633Z"
+    "verifiedAt": "2026-12-19T01:58:15.698848Z"
   }
 }

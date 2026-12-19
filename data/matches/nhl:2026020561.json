@@ -6,31 +6,147 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-19T00:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "LIVE",
+  "period": 3,
+  "clock": "20:00",
   "finishedIn": null,
   "home": {
     "id": "nhl:nyr",
-    "score": null,
+    "score": 1,
     "periods": [],
-    "shots": null
+    "shots": 14
   },
   "away": {
     "id": "nhl:nsh",
-    "score": null,
+    "score": 2,
     "periods": [],
-    "shots": null
+    "shots": 14
   },
   "arena": "Madison Square Garden",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "00:51",
+      "team": "away",
+      "playerId": "nhl:p_8479525",
+      "playerName": "Ross Colton",
+      "minutes": 2,
+      "reason": "interference",
+      "order": 304
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "04:56",
+      "team": "home",
+      "playerId": "nhl:p_8482157",
+      "playerName": "Will Cuylle",
+      "minutes": 4,
+      "reason": "high-sticking-double-minor",
+      "order": 351
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "05:01",
+      "team": "away",
+      "playerId": "nhl:p_8476539",
+      "playerName": "Jonathan Marchessault",
+      "minutes": 2,
+      "reason": "tripping",
+      "order": 356
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "06:02",
+      "team": "away",
+      "playerId": "nhl:p_8482482",
+      "playerName": "Adam Wilsby",
+      "assists": [
+        "nhl:p_8476887",
+        "nhl:p_8476869"
+      ],
+      "score": "0-1",
+      "order": 370
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "11:16",
+      "team": "home",
+      "playerId": "nhl:p_8476459",
+      "playerName": "Mika Zibanejad",
+      "assists": [
+        "nhl:p_8478882",
+        "nhl:p_8482109"
+      ],
+      "score": "1-1",
+      "order": 430
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "15:26",
+      "team": "away",
+      "playerId": "nhl:p_8474564",
+      "playerName": "Steven Stamkos",
+      "minutes": 2,
+      "reason": "slashing",
+      "order": 482
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "17:38",
+      "team": "home",
+      "playerId": "nhl:p_8482157",
+      "playerName": "Will Cuylle",
+      "minutes": 2,
+      "reason": "high-sticking",
+      "order": 508
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "18:10",
+      "team": "away",
+      "playerId": "nhl:p_8476887",
+      "playerName": "Filip Forsberg",
+      "assists": [
+        "nhl:p_8474600",
+        "nhl:p_8475158"
+      ],
+      "score": "1-2",
+      "order": 517
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      14,
+      14
+    ],
+    "shotsOnGoal": [
+      14,
+      14
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020561/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020561/play-by-play"
+    ],
+    "fetchedAt": "2026-12-19T01:58:15.389020+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +154,6 @@
     "url": "https://www.nhl.com/gamecenter/nsh-vs-nyr/2026/12/18/2026020561",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/nsh-vs-nyr/2026/12/18/2026020561",
-    "verifiedAt": "2026-12-18T23:01:58.069352Z"
+    "verifiedAt": "2026-12-19T01:58:15.389098Z"
   }
 }

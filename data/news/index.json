@@ -1,6 +1,51 @@
 {
   "news": [
     {
+      "id": "news-6746258",
+      "slug": "nabokov-i-uedzhvud-zamenyat-blekvuda-v-vorotah-kolorado",
+      "title": "Набоков и Уэджвуд заменят Блэквуда в воротах «Колорадо»",
+      "summary": "Голкипер «Колорадо Эвеланш» Маккензи Блэквуд выбыл на несколько недель из-за травмы голеностопа.",
+      "content": "Голкипер «Колорадо Эвеланш» Маккензи Блэквуд выбыл на несколько недель из-за травмы голеностопа.",
+      "image": "https://img.championat.com/news/big/j/d/nabokov-i-uedzhvud-zamenyat-blekvuda-v-vorotah-kolorado_17976372662142815246.jpg",
+      "publishedAt": "2026-12-18T23:41:13Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746258-nabokov-i-uedzhvud-zamenyat-blekvuda-v-vorotah-kolorado.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Колорадо Эвеланш",
+        "Илья Набоков"
+      ],
+      "relatedTeamIds": [
+        "nhl:col"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746238",
+      "slug": "aleksandr-ovechkin-v-shapke-santa-klausa-pozdravil-detej-s-nastupayuschim-rozhdestvom",
+      "title": "Александр Овечкин в шапке Санта-Клауса поздравил детей с наступающим Рождеством",
+      "summary": "Российский нападающий «Вашингтон Кэпиталз» Александр Овечкин в шапке Санта-Клауса посетил магазин детских игрушек и поздравил детей с наступающим Рождеством.",
+      "content": "Российский нападающий «Вашингтон Кэпиталз» Александр Овечкин в шапке Санта-Клауса посетил магазин детских игрушек и поздравил детей с наступающим Рождеством.",
+      "image": "https://img.championat.com/news/big/i/j/aleksandr-ovechkin-v-shapke-santa-klausa-pozdravil-detej-s-nastupayuschim-rozhdestvom_1797635087717914218.jpg",
+      "publishedAt": "2026-12-18T23:04:48Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746238-aleksandr-ovechkin-v-shapke-santa-klausa-pozdravil-detej-s-nastupayuschim-rozhdestvom.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Фото",
+        "Вашингтон Кэпиталз",
+        "Александр Овечкин"
+      ],
+      "relatedTeamIds": [
+        "nhl:wsh"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8471214"
+      ]
+    },
+    {
       "id": "news-6746222",
       "slug": "komissar-nhl-otreagiroval-na-provedenie-matcha-nhl-v-germanii",
       "title": "Комиссар НХЛ отреагировал на проведение матча НХЛ в Германии",
@@ -688,51 +733,6 @@
       ],
       "relatedTeamIds": [
         "khl:salavat-yulaev"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745450",
-      "slug": "boris-mihajlov-nazval-uslovie-sohraneniya-pobednyh-tradicij-cska",
-      "title": "Борис Михайлов назвал условие сохранения победных традиций ЦСКА",
-      "summary": "Двукратный олимпийский чемпион Борис Михайлов рассказал о формировании традиций ХК ЦСКА и о поддержке клуба со стороны «Роснефти» и его руководителя Игоря Сечина.",
-      "content": "Двукратный олимпийский чемпион Борис Михайлов рассказал о формировании традиций ХК ЦСКА и о поддержке клуба со стороны «Роснефти» и его руководителя Игоря Сечина.",
-      "image": "https://img.championat.com/news/big/e/c/boris-mihajlov-nazval-uslovi.jpg",
-      "publishedAt": "2026-12-18T13:39:19Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745450-boris-mihajlov-nazval-uslovie-sohraneniya-pobednyh-tradicij-cska.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "ЦСКА",
-        "Борис Михайлов"
-      ],
-      "relatedTeamIds": [
-        "khl:cska"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745554",
-      "slug": "forvard-sibiri-kejn-diskvalificirovan-na-dva-matcha-nekolenko-na-odin",
-      "title": "Форвард «Сибири» Кейн дисквалифицирован на два матча, Неколенко — на один",
-      "summary": "Нападающий «Сибири» Эвандер Кейн дисквалифицирован на два матча по итогам встречи регулярного чемпионата Фонбет КХЛ с «Амуром» (0:2), а форвард новосибирского клуба Архип Неколенко — на одну игру.",
-      "content": "Нападающий «Сибири» Эвандер Кейн дисквалифицирован на два матча по итогам встречи регулярного чемпионата Фонбет КХЛ с «Амуром» (0:2), а форвард новосибирского клуба Архип Неколенко — на одну игру.",
-      "image": "https://img.championat.com/news/big/x/c/forvard-sibiri-kejn-diskvalificirovan-na-dva-matcha-nekolenko-na-odin_17976010051184841941.jpg",
-      "publishedAt": "2026-12-18T13:33:11Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745554-forvard-sibiri-kejn-diskvalificirovan-na-dva-matcha-nekolenko-na-odin.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Сибирь",
-        "Амур",
-        "Эвандер Кейн",
-        "Архип Неколенко"
-      ],
-      "relatedTeamIds": [
-        "khl:amur",
-        "khl:sibir"
       ],
       "relatedPlayerIds": []
     }
