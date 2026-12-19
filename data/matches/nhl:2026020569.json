@@ -6,19 +6,19 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-19T20:30:00Z",
-  "status": "SCHEDULED",
-  "period": null,
+  "status": "FINISHED",
+  "period": 4,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "OT",
   "home": {
     "id": "nhl:edm",
-    "score": null,
+    "score": 3,
     "periods": [],
     "shots": null
   },
   "away": {
     "id": "nhl:uta",
-    "score": null,
+    "score": 2,
     "periods": [],
     "shots": null
   },
@@ -38,6 +38,6 @@
     "url": "https://www.nhl.com/gamecenter/uta-vs-edm/2026/12/19/2026020569",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/uta-vs-edm/2026/12/19/2026020569",
-    "verifiedAt": "2026-12-19T20:35:05.799123Z"
+    "verifiedAt": "2026-12-19T23:26:16.740318Z"
   }
 }
