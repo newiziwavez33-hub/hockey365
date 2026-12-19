@@ -6,24 +6,34 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-19T11:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
+  "status": "LIVE",
+  "period": 4,
   "clock": null,
   "finishedIn": null,
   "home": {
     "id": "khl:avangard",
     "name": "Авангард",
     "logo": "https://thumbs.webcaster.pro/rec-2-2.webcaster.pro/fc/sdh/team_pics/10/original/Avangard_2026_500x500_NEW.png",
-    "score": null,
-    "periods": [],
+    "score": 2,
+    "periods": [
+      0,
+      1,
+      1,
+      0
+    ],
     "shots": null
   },
   "away": {
     "id": "khl:traktor",
     "name": "Трактор",
     "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdb/team_pics/28/original/traktor_2020__200x200.png",
-    "score": null,
-    "periods": [],
+    "score": 2,
+    "periods": [
+      1,
+      0,
+      1,
+      0
+    ],
     "shots": null
   },
   "arena": null,
@@ -50,6 +60,6 @@
     "stageId": 407,
     "eventId": 3001635,
     "matchId": "902369",
-    "fetchedAt": "2026-12-19T07:29:29.175426Z"
+    "fetchedAt": "2026-12-19T13:29:10.759463Z"
   }
 }

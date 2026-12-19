@@ -1,42 +1,393 @@
 {
   "news": [
     {
-      "id": "news-6746258",
-      "slug": "nabokov-i-uedzhvud-zamenyat-blekvuda-v-vorotah-kolorado",
-      "title": "Набоков и Уэджвуд заменят Блэквуда в воротах «Колорадо»",
-      "summary": "Голкипер «Колорадо Эвеланш» Маккензи Блэквуд выбыл на несколько недель из-за травмы голеностопа.",
-      "content": "Голкипер «Колорадо Эвеланш» Маккензи Блэквуд выбыл на несколько недель из-за травмы голеностопа.",
-      "image": "https://img.championat.com/news/big/j/d/nabokov-i-uedzhvud-zamenyat-blekvuda-v-vorotah-kolorado_17976372662142815246.jpg",
-      "publishedAt": "2026-12-18T23:41:13Z",
+      "id": "news-6746856",
+      "slug": "nikita-schitov-sibiri-ochen-tyazhelo-budet-vyjti-v-plej-off",
+      "title": "Никита Щитов: «Сибири» очень тяжело будет выйти в плей-офф",
+      "summary": "Бывший защитник клубов КХЛ Никита Щитов оценил шансы «Сибири» на попадание в плей-офф Фонбет Континентальной хоккейной лиги.",
+      "content": "Бывший защитник клубов КХЛ Никита Щитов оценил шансы «Сибири» на попадание в плей-офф Фонбет Континентальной хоккейной лиги.",
+      "image": "https://img.championat.com/news/big/w/m/nikita-schitov-sibiri-ochen-tyazhelo-budet-vyjti-v-plej-off_17976865931621029132.jpg",
+      "publishedAt": "2026-12-19T13:21:50Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746258-nabokov-i-uedzhvud-zamenyat-blekvuda-v-vorotah-kolorado.html",
+      "url": "https://www.championat.com/hockey/news-6746856-nikita-schitov-sibiri-ochen-tyazhelo-budet-vyjti-v-plej-off.html",
       "tags": [
         "Хоккей",
-        "НХЛ",
-        "Колорадо Эвеланш",
-        "Илья Набоков"
+        "КХЛ",
+        "Ак Барс",
+        "Сибирь",
+        "Амур",
+        "Адмирал",
+        "Никита Щитов",
+        "Эвандер Кейн",
+        "Ярослав Люзенков"
       ],
       "relatedTeamIds": [
-        "nhl:col"
+        "khl:admiral",
+        "khl:ak-bars",
+        "khl:amur",
+        "khl:sibir"
       ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6746238",
-      "slug": "aleksandr-ovechkin-v-shapke-santa-klausa-pozdravil-detej-s-nastupayuschim-rozhdestvom",
-      "title": "Александр Овечкин в шапке Санта-Клауса поздравил детей с наступающим Рождеством",
-      "summary": "Российский нападающий «Вашингтон Кэпиталз» Александр Овечкин в шапке Санта-Клауса посетил магазин детских игрушек и поздравил детей с наступающим Рождеством.",
-      "content": "Российский нападающий «Вашингтон Кэпиталз» Александр Овечкин в шапке Санта-Клауса посетил магазин детских игрушек и поздравил детей с наступающим Рождеством.",
-      "image": "https://img.championat.com/news/big/i/j/aleksandr-ovechkin-v-shapke-santa-klausa-pozdravil-detej-s-nastupayuschim-rozhdestvom_1797635087717914218.jpg",
-      "publishedAt": "2026-12-18T23:04:48Z",
+      "id": "news-6746798",
+      "slug": "avangard-predstavil-prazdnichnuyu-formu-v-krasnom-cvete",
+      "title": "«Авангард» представил праздничную форму в красном цвете",
+      "summary": "«Авангард» представил новогодний комплект формы, выполненный в красном цвете, сообщает пресс-служба омского клуба.",
+      "content": "«Авангард» представил новогодний комплект формы, выполненный в красном цвете, сообщает пресс-служба омского клуба.",
+      "image": "https://img.championat.com/news/big/g/r/avangard-predstavil-prazdnichnuyu-formu-v-krasnom-cvete_17976836711654268251.jpg",
+      "publishedAt": "2026-12-19T12:48:05Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746238-aleksandr-ovechkin-v-shapke-santa-klausa-pozdravil-detej-s-nastupayuschim-rozhdestvom.html",
+      "url": "https://www.championat.com/hockey/news-6746798-avangard-predstavil-prazdnichnuyu-formu-v-krasnom-cvete.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Фото",
+        "Авангард"
+      ],
+      "relatedTeamIds": [
+        "khl:avangard"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746780",
+      "slug": "ilya-sam-ne-osoznayot-naskolko-horosh-zaschitnik-ajlenders-shefer-o-sorokine",
+      "title": "«Илья сам не осознаёт, насколько хорош». Защитник «Айлендерс» Шефер — о Сорокине",
+      "summary": "Защитник «Нью-Йорк Айлендерс» Мэттью Шефер высоко оценил игру российского вратаря клуба Ильи Сорокина.",
+      "content": "Защитник «Нью-Йорк Айлендерс» Мэттью Шефер высоко оценил игру российского вратаря клуба Ильи Сорокина.",
+      "image": "https://img.championat.com/news/big/v/l/ilya-sam-ne-osoznayot-naskolko-horosh-zaschitnik-ajlenders-shefer-o-sorokine_1797682673652130109.jpg",
+      "publishedAt": "2026-12-19T12:27:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746780-ilya-sam-ne-osoznayot-naskolko-horosh-zaschitnik-ajlenders-shefer-o-sorokine.html",
       "tags": [
         "Хоккей",
         "НХЛ",
-        "Фото",
+        "Нью-Йорк Айлендерс",
+        "Вегас Голден Найтс",
+        "Илья Сорокин",
+        "Мэттью Шефер"
+      ],
+      "relatedTeamIds": [
+        "nhl:nyi",
+        "nhl:vgk"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746752",
+      "slug": "dajte-emu-porabotat-chto-vy-nachinaete-so-vseh-storon-dushit-kozhevnikov-o-razine",
+      "title": "«Дайте ему поработать, что вы начинаете со всех сторон душить?» Кожевников — о Разине",
+      "summary": "Двукратный олимпийский чемпион Александр Кожевников выступил в защиту главного тренера СКА Андрея Разина после наложения на специалиста денежного штрафа за нарушение кодекса этики КХЛ.",
+      "content": "Двукратный олимпийский чемпион Александр Кожевников выступил в защиту главного тренера СКА Андрея Разина после наложения на специалиста денежного штрафа за нарушение кодекса этики КХЛ.",
+      "image": "https://img.championat.com/news/big/p/b/dajte-emu-porabotat-chto-vy-nachinaete-so-vseh-storon-dushit-kozhevnikov-o-razine_17976809651963017491.jpg",
+      "publishedAt": "2026-12-19T12:04:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746752-dajte-emu-porabotat-chto-vy-nachinaete-so-vseh-storon-dushit-kozhevnikov-o-razine.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "СКА",
+        "Андрей Разин",
+        "Александр Кожевников",
+        "Советский спорт"
+      ],
+      "relatedTeamIds": [
+        "khl:ska"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746720",
+      "slug": "ilya-kovalchuk-komanda-rossii-dolzhna-byt-na-kubke-mira-2028",
+      "title": "Илья Ковальчук: команда России должна быть на Кубке мира — 2028",
+      "summary": "Олимпийский чемпион, двукратный чемпион мира Илья Ковальчук заявил, что российские хоккеисты должны сыграть на Кубке мира — 2028.",
+      "content": "Олимпийский чемпион, двукратный чемпион мира Илья Ковальчук заявил, что российские хоккеисты должны сыграть на Кубке мира — 2028.",
+      "image": "https://img.championat.com/news/big/e/z/ilya-kovalchuk-komanda-rossii-dolzhna-byt-na-kubke-mira-2028_17976795941834709713.jpg",
+      "publishedAt": "2026-12-19T11:36:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746720-ilya-kovalchuk-komanda-rossii-dolzhna-byt-na-kubke-mira-2028.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Сборная России — Хоккей",
+        "Илья Ковальчук",
+        "Кубок мира — Хоккей",
+        "Возвращение России в международный хоккей"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746382",
+      "slug": "shanhajskie-drakony-spartak-onlajn-translyaciya-matcha-khl-sezona-2026-2027-nachnetsya-v-17-00-msk",
+      "title": "«Шанхайские Драконы» — «Спартак»: онлайн-трансляция матча КХЛ начнётся в 17:00 мск",
+      "summary": "Сегодня, 19 декабря, в Санкт-Петербурге на стадионе «СКА Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором «Шанхайские Драконы» примут «Спартак».",
+      "content": "Сегодня, 19 декабря, в Санкт-Петербурге на стадионе «СКА Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором «Шанхайские Драконы» примут «Спартак».",
+      "image": "https://img.championat.com/news/big/m/q/shanhajskie-drakony-spartak-onlajn-translyaciya-matcha-khl-nachnyotsya-v-17-00-msk_1797657849675240083.jpg",
+      "publishedAt": "2026-12-19T11:20:06Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746382-shanhajskie-drakony-spartak-onlajn-translyaciya-matcha-khl-sezona-2026-2027-nachnetsya-v-17-00-msk.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Спартак",
+        "Шанхайские Драконы (Куньлунь Ред Стар)"
+      ],
+      "relatedTeamIds": [
+        "khl:kunlun",
+        "khl:ska",
+        "khl:spartak"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746386",
+      "slug": "dinamo-mn-cska-onlajn-translyaciya-matcha-khl-sezona-2026-2027-nachnetsya-v-17-10-msk",
+      "title": "«Динамо» Мн — ЦСКА: онлайн-трансляция матча КХЛ начнётся в 17:10 мск",
+      "summary": "Сегодня, 19 декабря, в Минске на стадионе «Минск-Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местное «Динамо» примет ЦСКА.",
+      "content": "Сегодня, 19 декабря, в Минске на стадионе «Минск-Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местное «Динамо» примет ЦСКА.",
+      "image": "https://img.championat.com/news/big/s/l/dinamo-mn-cska-onlajn-translyaciya-matcha-khl-nachnyotsya-v-17-10-msk_1797658075307469755.jpg",
+      "publishedAt": "2026-12-19T11:10:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746386-dinamo-mn-cska-onlajn-translyaciya-matcha-khl-sezona-2026-2027-nachnetsya-v-17-10-msk.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "ЦСКА",
+        "Динамо Минск"
+      ],
+      "relatedTeamIds": [
+        "khl:cska",
+        "khl:dynamo-mns"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746376",
+      "slug": "torpedo-lokomotiv-onlajn-translyaciya-matcha-khl-sezona-2026-2027-nachnetsya-v-17-00-msk",
+      "title": "«Торпедо» — «Локомотив»: онлайн-трансляция матча КХЛ начнётся в 17:00 мск",
+      "summary": "Сегодня, 19 декабря, в Нижнем Новгороде на стадионе «Волга-Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местное «Торпедо» примет «Локомотив».",
+      "content": "Сегодня, 19 декабря, в Нижнем Новгороде на стадионе «Волга-Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местное «Торпедо» примет «Локомотив».",
+      "image": "https://img.championat.com/news/big/m/u/torpedo-lokomotiv-onlajn-translyaciya-matcha-khl-nachnyotsya-v-17-00-msk_17976576621341821095.jpg",
+      "publishedAt": "2026-12-19T11:00:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746376-torpedo-lokomotiv-onlajn-translyaciya-matcha-khl-sezona-2026-2027-nachnetsya-v-17-00-msk.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Локомотив",
+        "Торпедо"
+      ],
+      "relatedTeamIds": [
+        "khl:lokomotiv",
+        "khl:torpedo"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746662",
+      "slug": "ne-znayu-kak-eto-povliyaet-na-poziciyu-iihf-fetisov-o-reshenii-federalnogo-suda-shvejcarii",
+      "title": "«Не знаю, как это повлияет на позицию ИИХФ». Фетисов о решении Федерального суда Швейцарии",
+      "summary": "Двукратный олимпийский чемпион депутат Госдумы Вячеслав Фетисов оценил решение Федерального суда Швейцарии, который отклонил ходатайство Международной федерации хоккея (ИИХФ) о приостановлении действия решения Спортив...",
+      "content": "Двукратный олимпийский чемпион депутат Госдумы Вячеслав Фетисов оценил решение Федерального суда Швейцарии, который отклонил ходатайство Международной федерации хоккея (ИИХФ) о приостановлении действия решения Спортивного арбитражного суда (CAS) о допуске российских команд на международные соревнования.",
+      "image": "https://img.championat.com/news/big/f/b/ne-znayu-kak-eto-povliyaet-na-poziciyu-iihf-fetisov-o-reshenii-federalnogo-suda-shvejcarii_17976764801246952070.jpg",
+      "publishedAt": "2026-12-19T10:45:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746662-ne-znayu-kak-eto-povliyaet-na-poziciyu-iihf-fetisov-o-reshenii-federalnogo-suda-shvejcarii.html",
+      "tags": [
+        "Хоккей",
+        "Прочие турниры",
+        "Сборная России — Хоккей",
+        "Вячеслав Фетисов",
+        "Возвращение России в международный хоккей"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746648",
+      "slug": "kozhevnikov-sbornaya-rossii-nahoditsya-na-odnom-urovne-s-kanadoj-i-ssha",
+      "title": "Кожевников: сборная России находится на одном уровне с Канадой и США",
+      "summary": "Двукратный олимпийский чемпион по хоккею Александр Кожевников оценил конкурентоспособность сборной России на Кубке мира 2028 года в случае допуска национальной команды к участию в турнире.",
+      "content": "Двукратный олимпийский чемпион по хоккею Александр Кожевников оценил конкурентоспособность сборной России на Кубке мира 2028 года в случае допуска национальной команды к участию в турнире.",
+      "image": "https://img.championat.com/news/big/a/m/kozhevnikov-sbornaya-rossii-nahoditsya-na-odnom-urovne-s-kanadoj-i-ssha_1797675636577986563.jpg",
+      "publishedAt": "2026-12-19T10:20:45Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746648-kozhevnikov-sbornaya-rossii-nahoditsya-na-odnom-urovne-s-kanadoj-i-ssha.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Сборная России — Хоккей",
+        "Сборная Канады — Хоккей",
+        "Сборная США — Хоккей",
+        "Александр Кожевников",
+        "Кубок мира — Хоккей",
+        "Советский спорт"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746628",
+      "slug": "rossiya-veroyatno-ne-sygraet-na-kubke-mira-2028-iz-za-pozicii-nekotoryh-stran-lebryun",
+      "title": "Россия, вероятно, не сыграет на Кубке мира — 2028 из-за позиции некоторых стран — Лебрюн",
+      "summary": "Инсайдер НХЛ Пьер Лебрюн заявил, что сборная России, скорее всего, не сыграет на Кубке мира — 2028 из-за позиции правительства Канады и европейских стран.",
+      "content": "Инсайдер НХЛ Пьер Лебрюн заявил, что сборная России, скорее всего, не сыграет на Кубке мира — 2028 из-за позиции правительства Канады и европейских стран.",
+      "image": "https://img.championat.com/news/big/b/b/rossiya-veroyatno-ne-sygraet-na-kubke-mira-2028-iz-za-pozicii-nekotoryh-stran-lebryun_17976742481607098328.jpg",
+      "publishedAt": "2026-12-19T09:57:52Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746628-rossiya-veroyatno-ne-sygraet-na-kubke-mira-2028-iz-za-pozicii-nekotoryh-stran-lebryun.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Сборная России — Хоккей",
+        "Сборная Канады — Хоккей",
+        "Кубок мира — Хоккей",
+        "Сборная Словакии — Хоккей",
+        "Пьер Лебрюн"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746616",
+      "slug": "smysl-lomat-to-chto-rabotalo-tolchinskij-ob-igre-metallurga-posle-uhoda-razina",
+      "title": "«Смысл ломать то, что работало?» Толчинский — об игре «Металлурга» после ухода Разина",
+      "summary": "Нападающий «Металлурга» Сергей Толчинский заявил, что система игры магнитогорской команды после увольнения главного тренера Андрея Разина не изменилась.",
+      "content": "Нападающий «Металлурга» Сергей Толчинский заявил, что система игры магнитогорской команды после увольнения главного тренера Андрея Разина не изменилась.",
+      "image": "https://img.championat.com/news/big/q/u/smysl-lomat-to-chto-rabotalo-tolchinskij-ob-igre-metallurga-posle-uhoda-razina_1797673326736395684.jpg",
+      "publishedAt": "2026-12-19T09:45:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746616-smysl-lomat-to-chto-rabotalo-tolchinskij-ob-igre-metallurga-posle-uhoda-razina.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Матч ТВ",
+        "Металлург Мг",
+        "Андрей Разин",
+        "Сергей Толчинский",
+        "Константин Шафранов"
+      ],
+      "relatedTeamIds": [
+        "khl:metallurg-mg"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746590",
+      "slug": "19-letnij-igrok-sistemy-ak-barsa-mne-nuzhno-vremya-posle-chego-ya-budu-dominirovat-v-khl",
+      "title": "19-летний игрок системы «Ак Барса»: мне нужно время, после чего я буду доминировать в КХЛ",
+      "summary": "Лидер снайперской гонки и девятый бомбардир Молодёжной хоккейной лиги текущего сезона, нападающий «Ирбиса» Артур Гимадиев рассказал о своём дебюте в КХЛ.",
+      "content": "Лидер снайперской гонки и девятый бомбардир Молодёжной хоккейной лиги текущего сезона, нападающий «Ирбиса» Артур Гимадиев рассказал о своём дебюте в КХЛ.",
+      "image": "https://img.championat.com/news/big/y/f/19-letnij-igrok-sistemy-ak-barsa-mne-nuzhno-vremya-posle-chego-ya-budu-dominirovat-v-khl_1797672128275337420.jpg",
+      "publishedAt": "2026-12-19T09:27:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746590-19-letnij-igrok-sistemy-ak-barsa-mne-nuzhno-vremya-posle-chego-ya-budu-dominirovat-v-khl.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "МХЛ",
+        "Ак Барс",
+        "МХК Ирбис Казань"
+      ],
+      "relatedTeamIds": [
+        "khl:ak-bars"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746568",
+      "slug": "raspisanie-matchej-nhl-v-noch-na-20-dekabrya-2026-goda",
+      "title": "Расписание матчей НХЛ в ночь на 20 декабря 2026 года",
+      "summary": "Вечером 19 декабря и в ночь на 20 декабря пройдут очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
+      "content": "Вечером 19 декабря и в ночь на 20 декабря пройдут очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
+      "image": "https://img.championat.com/news/big/y/n/raspisanie-matchej-nhl-v-noch-na-20-dekabrya-2026-goda_1797670940424788469.jpg",
+      "publishedAt": "2026-12-19T09:05:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746568-raspisanie-matchej-nhl-v-noch-na-20-dekabrya-2026-goda.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
         "Вашингтон Кэпиталз",
-        "Александр Овечкин"
+        "Тампа-Бэй Лайтнинг",
+        "Эдмонтон Ойлерз",
+        "Флорида Пантерз",
+        "Торонто Мэйпл Лифс",
+        "Бостон Брюинз",
+        "Монреаль Канадиенс",
+        "Коламбус Блю Джекетс",
+        "Миннесота Уайлд",
+        "Сент-Луис Блюз",
+        "Даллас Старз",
+        "Нью-Джерси Дэвилз",
+        "Ванкувер Кэнакс",
+        "Сан-Хосе Шаркс",
+        "Лос-Анджелес Кингз",
+        "Виннипег Джетс",
+        "Калгари Флэймз",
+        "Юта Маммот"
+      ],
+      "relatedTeamIds": [
+        "nhl:bos",
+        "nhl:cbj",
+        "nhl:cgy",
+        "nhl:dal",
+        "nhl:edm",
+        "nhl:fla",
+        "nhl:lak",
+        "nhl:min",
+        "nhl:mtl",
+        "nhl:njd",
+        "nhl:sjs",
+        "nhl:stl",
+        "nhl:tbl",
+        "nhl:tor",
+        "nhl:uta",
+        "nhl:van",
+        "nhl:wpg",
+        "nhl:wsh"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746556",
+      "slug": "yurzinov-starshij-nazval-firmennyj-stil-raboty-romana-rotenberga",
+      "title": "Юрзинов-старший назвал фирменный стиль работы Романа Ротенберга",
+      "summary": "Двукратный чемпион мира и Европы Владимир Юрзинов-старший высоко оценил работу Романа Ротенберга на посту главного тренера сборной «Россия 25» во время Кубка Первого канала — 2026.",
+      "content": "Двукратный чемпион мира и Европы Владимир Юрзинов-старший высоко оценил работу Романа Ротенберга на посту главного тренера сборной «Россия 25» во время Кубка Первого канала — 2026.",
+      "image": "https://img.championat.com/news/big/l/r/yurzinov-starshij-nazval-firmennyj-stil-raboty-romana-rotenberga_17976702081048384020.jpg",
+      "publishedAt": "2026-12-19T08:50:15Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746556-yurzinov-starshij-nazval-firmennyj-stil-raboty-romana-rotenberga.html",
+      "tags": [
+        "Хоккей",
+        "Кубок Первого канала",
+        "Роман Ротенберг",
+        "Сборная России 25 — хоккей",
+        "Владимир Юрзинов-старший",
+        "Кубок Первого канала 2026"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746538",
+      "slug": "on-postupil-po-chelovecheski-ochen-verno-mihajlov-ob-otkaze-ovechkina-ot-matcha-zvyozd",
+      "title": "«Он поступил по-человечески очень верно». Михайлов — об отказе Овечкина от Матча звёзд",
+      "summary": "Двукратный олимпийский чемпион Борис Михайлов оценил решение российского форварда «Вашингтон Кэпиталз» Александра Овечкина отказаться от участия в Матче звёзд НХЛ.",
+      "content": "Двукратный олимпийский чемпион Борис Михайлов оценил решение российского форварда «Вашингтон Кэпиталз» Александра Овечкина отказаться от участия в Матче звёзд НХЛ.",
+      "image": "https://img.championat.com/news/big/x/x/on-postupil-po-chelovecheski-ochen-verno-mihajlov-ob-otkaze-ovechkina-ot-matcha-zvyozd_179766904378905708.jpg",
+      "publishedAt": "2026-12-19T08:30:59Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746538-on-postupil-po-chelovecheski-ochen-verno-mihajlov-ob-otkaze-ovechkina-ot-matcha-zvyozd.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Вашингтон Кэпиталз",
+        "Александр Овечкин",
+        "Борис Михайлов",
+        "Матч звёзд НХЛ"
       ],
       "relatedTeamIds": [
         "nhl:wsh"
@@ -46,693 +397,428 @@
       ]
     },
     {
-      "id": "news-6746222",
-      "slug": "komissar-nhl-otreagiroval-na-provedenie-matcha-nhl-v-germanii",
-      "title": "Комиссар НХЛ отреагировал на проведение матча НХЛ в Германии",
-      "summary": "Комиссар Национальной хоккейной лиги Гэри Беттмэн сообщил, что лига продолжит развивать проекты за пределами Северной Америки, прежде всего в странах, где хоккей пользуется популярностью.",
-      "content": "Комиссар Национальной хоккейной лиги Гэри Беттмэн сообщил, что лига продолжит развивать проекты за пределами Северной Америки, прежде всего в странах, где хоккей пользуется популярностью.",
-      "image": "https://img.championat.com/news/big/g/u/komissar-nhl-otreagiroval-na-provedenie-matcha-nhl-v-germanii_17976340411701512081.jpg",
-      "publishedAt": "2026-12-18T22:47:24Z",
+      "id": "news-6746516",
+      "slug": "nado-inogda-drug-ot-druga-otdyhat-forvard-lokomotiva-ivanov-ob-otsutstvii-radulova",
+      "title": "«Надо иногда друг от друга отдыхать». Форвард «Локомотива» Иванов — об отсутствии Радулова",
+      "summary": "Нападающий «Локомотива» Георгий Иванов высказался об отсутствии форварда Александра Радулова в составе ярославского клуба из-за травмы.",
+      "content": "Нападающий «Локомотива» Георгий Иванов высказался об отсутствии форварда Александра Радулова в составе ярославского клуба из-за травмы.",
+      "image": "https://img.championat.com/news/big/j/i/nado-inogda-drug-ot-druga-otdyhat-forvard-lokomotiva-ivanov-ob-otsutstvii-radulova_17976678671651448665.jpg",
+      "publishedAt": "2026-12-19T08:17:05Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746222-komissar-nhl-otreagiroval-na-provedenie-matcha-nhl-v-germanii.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Чикаго Блэкхоукс",
-        "Оттава Сенаторз",
-        "Гэри Беттмэн",
-        "Тим Штюцле"
-      ],
-      "relatedTeamIds": [
-        "nhl:chi",
-        "nhl:ott"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6746148",
-      "slug": "rezultaty-matchej-mhl-na-18-dekabrya-2026-goda",
-      "title": "Результаты матчей МХЛ на 18 декабря 2026 года",
-      "summary": "В пятницу, 18 декабря, прошли семь матчей OLIMPBET Молодёжной хоккейной лиги.",
-      "content": "В пятницу, 18 декабря, прошли семь матчей OLIMPBET Молодёжной хоккейной лиги.",
-      "image": "assets/images/news_ska_lokomotiv.jpg",
-      "publishedAt": "2026-12-18T21:02:10Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746148-rezultaty-matchej-mhl-na-18-dekabrya-2026-goda.html",
-      "tags": [
-        "Хоккей",
-        "МХЛ",
-        "МХК Красная Армия",
-        "МХК СКА-1946",
-        "МХК Белые Медведи",
-        "МХК Чайка",
-        "МХК Авто",
-        "МХК Реактор",
-        "МХК Снежные Барсы",
-        "МХК Динамо Санкт-Петербург",
-        "МХК Ирбис Казань",
-        "МХК Спутник Альметьевск"
-      ],
-      "relatedTeamIds": [
-        "khl:ska"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6746146",
-      "slug": "ottava-senatorz-chikago-blekhouks-rezultat-matcha-18-dekabrya-2026-goda-schet-1-5-regulyarnyj-chempionat-nhl-2026-2027",
-      "title": "«Чикаго» одержал победу над «Оттавой» в Германии. У Зуба — ассист, Канцеров — без очков",
-      "summary": "В пятницу, 18 декабря, в Дюссельдорфе (Германия) на стадионе «Пи-Эс-Ди Банк Доум» состоялся матч регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027, в котором встречались «Оттава Сенаторз» и «Чикаго Б...",
-      "content": "В пятницу, 18 декабря, в Дюссельдорфе (Германия) на стадионе «Пи-Эс-Ди Банк Доум» состоялся матч регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027, в котором встречались «Оттава Сенаторз» и «Чикаго Блэкхоукс».",
-      "image": "assets/images/news_nhl_season.jpg",
-      "publishedAt": "2026-12-18T21:00:45Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746146-ottava-senatorz-chikago-blekhouks-rezultat-matcha-18-dekabrya-2026-goda-schet-1-5-regulyarnyj-chempionat-nhl-2026-2027.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Чикаго Блэкхоукс",
-        "Оттава Сенаторз",
-        "Артём Зуб",
-        "Роман Канцеров"
-      ],
-      "relatedTeamIds": [
-        "nhl:chi",
-        "nhl:ott"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6746142",
-      "slug": "rezultaty-matchej-vhl-na-18-dekabrya-2026-goda",
-      "title": "Результаты матчей ВХЛ на 18 декабря 2026 года",
-      "summary": "Сегодня, 18 декабря, состоялись четыре матча OLIMPBET Чемпионата России — ВХЛ.",
-      "content": "Сегодня, 18 декабря, состоялись четыре матча OLIMPBET Чемпионата России — ВХЛ.",
-      "image": "assets/images/news_spartak_traktor.jpg",
-      "publishedAt": "2026-12-18T20:45:20Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746142-rezultaty-matchej-vhl-na-18-dekabrya-2026-goda.html",
-      "tags": [
-        "Хоккей",
-        "ВХЛ",
-        "Барс",
-        "Буран",
-        "Южный Урал Орск",
-        "Зауралье",
-        "Молот-Прикамье",
-        "ЦСК ВВС",
-        "Магнитка"
-      ],
-      "relatedTeamIds": [
-        "khl:metallurg-mg"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6746132",
-      "slug": "rezultaty-matchej-khl-na-18-dekabrya-2026-goda",
-      "title": "Результаты матчей КХЛ на 18 декабря 2026 года",
-      "summary": "Сегодня, 18 декабря, состоялись два матча регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027.",
-      "content": "Сегодня, 18 декабря, состоялись два матча регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027.",
-      "image": "assets/images/news_ska_lokomotiv.jpg",
-      "publishedAt": "2026-12-18T20:40:11Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746132-rezultaty-matchej-khl-na-18-dekabrya-2026-goda.html",
+      "url": "https://www.championat.com/hockey/news-6746516-nado-inogda-drug-ot-druga-otdyhat-forvard-lokomotiva-ivanov-ob-otsutstvii-radulova.html",
       "tags": [
         "Хоккей",
         "КХЛ",
-        "Ак Барс",
-        "Северсталь",
-        "Нефтехимик",
-        "Лада"
+        "Локомотив",
+        "Александр Радулов",
+        "Георгий Иванов — хоккей"
       ],
       "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:lada",
-        "khl:neftekhimik",
-        "khl:severstal"
+        "khl:lokomotiv"
       ],
-      "relatedPlayerIds": []
+      "relatedPlayerIds": [
+        "khl:p_radulov"
+      ]
     },
     {
-      "id": "news-6746100",
-      "slug": "dukla-rastorgla-kontrakt-s-rajanom-merkli-teper-zaschitnik-smozhet-igrat-za-ska",
-      "title": "«Дукла» расторгла контракт с Райаном Меркли. Теперь защитник сможет играть за СКА",
-      "summary": "Словацкий хоккейный клуб «Дукла» объявил, что расторг контракт с защитником Райаном Меркли.",
-      "content": "Словацкий хоккейный клуб «Дукла» объявил, что расторг контракт с защитником Райаном Меркли.",
-      "image": "https://img.championat.com/news/big/e/h/dukla-rastorgla-kontrakt-s-rajanom-merkli-teper-zaschitnik-smozhet-igrat-za-ska_17976250941193710417.jpg",
-      "publishedAt": "2026-12-18T20:18:15Z",
+      "id": "news-6746372",
+      "slug": "avangard-traktor-onlajn-translyaciya-matcha-khl-sezona-2026-2027-nachnetsya-v-14-00-msk",
+      "title": "«Авангард» — «Трактор»: онлайн-трансляция матча КХЛ начнётся в 14:00 мск",
+      "summary": "Сегодня, 19 декабря, в Омске на стадионе «Джи-Драйв-Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местный «Авангард» примет «Трактор».",
+      "content": "Сегодня, 19 декабря, в Омске на стадионе «Джи-Драйв-Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местный «Авангард» примет «Трактор».",
+      "image": "https://img.championat.com/news/big/b/b/avangard-traktor-onlajn-translyaciya-matcha-khl-nachnyotsya-v-14-00-msk_1797657499997777921.jpg",
+      "publishedAt": "2026-12-19T08:00:05Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746100-dukla-rastorgla-kontrakt-s-rajanom-merkli-teper-zaschitnik-smozhet-igrat-za-ska.html",
+      "url": "https://www.championat.com/hockey/news-6746372-avangard-traktor-onlajn-translyaciya-matcha-khl-sezona-2026-2027-nachnetsya-v-14-00-msk.html",
       "tags": [
         "Хоккей",
         "КХЛ",
-        "СКА",
-        "Дукла",
-        "Райан Меркли"
+        "Авангард",
+        "Трактор"
       ],
       "relatedTeamIds": [
-        "khl:ska"
+        "khl:avangard",
+        "khl:traktor"
       ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6746086",
-      "slug": "forvard-severstali-david-dumbadze-ocenil-pobedu-nad-ladoj",
-      "title": "Форвард «Северстали» Давид Думбадзе оценил победу над «Ладой»",
-      "summary": "Нападающий «Северстали» Давид Думбадзе высказался о победе своей команды в матче с «Ладой» со счётом 4:2.",
-      "content": "Нападающий «Северстали» Давид Думбадзе высказался о победе своей команды в матче с «Ладой» со счётом 4:2.",
-      "image": "https://img.championat.com/news/big/b/p/forvard-severstali-david-dum.jpg",
-      "publishedAt": "2026-12-18T20:05:55Z",
+      "id": "news-6746490",
+      "slug": "kozhevnikov-nazval-dvuh-luchshih-hokkeistov-khl-v-2026-godu",
+      "title": "Кожевников назвал двух лучших хоккеистов КХЛ в 2026 году",
+      "summary": "Двукратный олимпийский чемпион Александр Кожевников выделил нападающего «Сочи» Никиту Гусева и форварда ярославского «Локомотива» Егора Сурина среди лучших игроков Континентальной хоккейной лиги по итогам 2026 года.",
+      "content": "Двукратный олимпийский чемпион Александр Кожевников выделил нападающего «Сочи» Никиту Гусева и форварда ярославского «Локомотива» Егора Сурина среди лучших игроков Континентальной хоккейной лиги по итогам 2026 года.",
+      "image": "https://img.championat.com/news/big/y/i/kozhevnikov-nazval-dvuh-luchshih-hokkeistov-khl-v-2026-godu_1797665974519720393.jpg",
+      "publishedAt": "2026-12-19T07:44:05Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746086-forvard-severstali-david-dumbadze-ocenil-pobedu-nad-ladoj.html",
+      "url": "https://www.championat.com/hockey/news-6746490-kozhevnikov-nazval-dvuh-luchshih-hokkeistov-khl-v-2026-godu.html",
       "tags": [
         "Хоккей",
         "КХЛ",
-        "Северсталь",
-        "Лада"
+        "Локомотив",
+        "Сочи",
+        "Александр Кожевников",
+        "Советский спорт",
+        "Никита Гусев",
+        "Егор Сурин"
       ],
       "relatedTeamIds": [
-        "khl:lada",
-        "khl:severstal"
+        "khl:lokomotiv",
+        "khl:sochi"
       ],
-      "relatedPlayerIds": []
+      "relatedPlayerIds": [
+        "khl:p_gusev"
+      ]
     },
     {
-      "id": "news-6746066",
-      "slug": "glavnyj-trener-lady-gorbenko-vyskazalsya-o-porazhenii-ot-severstali",
-      "title": "Главный тренер «Лады» Горбенко высказался о поражении от «Северстали»",
-      "summary": "Главный тренер «Лады» Игорь Горбенко прокомментировал домашнее поражение от «Северстали» со счётом 2:4.",
-      "content": "Главный тренер «Лады» Игорь Горбенко прокомментировал домашнее поражение от «Северстали» со счётом 2:4.",
-      "image": "https://img.championat.com/news/big/d/h/glavnyj-trener-lady-gorbenko-vyskazalsya-o-porazhenii-ot-severstali_17976234171168486206.jpg",
-      "publishedAt": "2026-12-18T19:50:18Z",
+      "id": "news-6746466",
+      "slug": "aleksandr-eryomenko-orehovskij-prodolzhaet-v-dinamo-liniyu-tambieva",
+      "title": "Александр Ерёменко: Ореховский продолжает в «Динамо» линию Тамбиева",
+      "summary": "Бывший вратарь московского «Динамо» Александр Ерёменко высказался о работе главного тренера команды Олега Ореховского.",
+      "content": "Бывший вратарь московского «Динамо» Александр Ерёменко высказался о работе главного тренера команды Олега Ореховского.",
+      "image": "https://img.championat.com/news/big/n/j/aleksandr-eryomenko-orehovsk.jpg",
+      "publishedAt": "2026-12-19T07:21:27Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746066-glavnyj-trener-lady-gorbenko-vyskazalsya-o-porazhenii-ot-severstali.html",
+      "url": "https://www.championat.com/hockey/news-6746466-aleksandr-eryomenko-orehovskij-prodolzhaet-v-dinamo-liniyu-tambieva.html",
       "tags": [
         "Хоккей",
         "КХЛ",
-        "Северсталь",
-        "Лада",
-        "Игорь Горбенко"
+        "Динамо Москва",
+        "Александр Ерёменко",
+        "Леонид Тамбиев",
+        "Олег Ореховский"
       ],
       "relatedTeamIds": [
-        "khl:lada",
-        "khl:severstal"
+        "khl:dynamo-msk"
       ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6746046",
-      "slug": "gatiyatulin-zayavil-chto-pri-podpisanii-kontrakta-dadonov-prinyal-vazhnoe-lichnoe-uslovie",
-      "title": "Гатиятулин заявил, что при подписании контракта Дадонов принял важное личное условие",
-      "summary": "Главный тренер «Ак Барса» Анвар Гатиятулин после матча с «Нефтехимиком» (3:2 ОТ) поделился подробностями о подписании контракта с нападающим Евгением Дадоновым.",
-      "content": "Главный тренер «Ак Барса» Анвар Гатиятулин после матча с «Нефтехимиком» (3:2 ОТ) поделился подробностями о подписании контракта с нападающим Евгением Дадоновым.",
-      "image": "https://img.championat.com/news/big/f/e/gatiyatulin-zayavil-chto-pri-podpisanii-kontrakta-dadonov-prinyal-vazhnoe-lichnoe-uslovie_1797622212814784717.jpg",
-      "publishedAt": "2026-12-18T19:30:12Z",
+      "id": "news-6746440",
+      "slug": "baffalo-ustanovil-rekord-nhl-oderzhav-chetyre-pobedy-podryad-v-overtajme",
+      "title": "«Баффало» установил рекорд НХЛ, одержав четыре победы подряд в овертайме",
+      "summary": "«Баффало Сэйбрз» стал первой командой в истории НХЛ, которой удалось выиграть в овертайме четыре матча подряд.",
+      "content": "«Баффало Сэйбрз» стал первой командой в истории НХЛ, которой удалось выиграть в овертайме четыре матча подряд.",
+      "image": "https://img.championat.com/news/big/u/s/baffalo-ustanovil-rekord-nhl-oderzhav-chetyre-pobedy-podryad-v-overtajme_17976632271360568896.jpg",
+      "publishedAt": "2026-12-19T07:03:04Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746046-gatiyatulin-zayavil-chto-pri-podpisanii-kontrakta-dadonov-prinyal-vazhnoe-lichnoe-uslovie.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Ак Барс",
-        "Нефтехимик",
-        "Евгений Дадонов",
-        "Анвар Гатиятулин"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:neftekhimik"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6746044",
-      "slug": "trener-ak-barsa-gatiyatulin-rasskazal-o-prichinah-rotacii-sostava",
-      "title": "Тренер «Ак Барса» Гатиятулин рассказал о причинах ротации состава",
-      "summary": "Главный тренер «Ак Барса» Анвар Гатиятулин после победы над «Нефтехимиком» (3:2 ОТ) ответил на вопрос о ротации состава.",
-      "content": "Главный тренер «Ак Барса» Анвар Гатиятулин после победы над «Нефтехимиком» (3:2 ОТ) ответил на вопрос о ротации состава.",
-      "image": "https://img.championat.com/news/big/w/b/trener-ak-barsa-gatiyatulin-.jpg",
-      "publishedAt": "2026-12-18T19:26:21Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746044-trener-ak-barsa-gatiyatulin-rasskazal-o-prichinah-rotacii-sostava.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Ак Барс",
-        "Нефтехимик",
-        "Евгений Дадонов",
-        "Анвар Гатиятулин",
-        "Артём Галимов",
-        "Митчелл Миллер"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:neftekhimik"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6746042",
-      "slug": "trener-ak-barsa-gatiyatulin-vyskazalsya-o-domashnej-pobede-nad-neftehimikom",
-      "title": "Тренер «Ак Барса» Гатиятулин высказался о домашней победе над «Нефтехимиком»",
-      "summary": "Главный тренер «Ак Барса» Анвар Гатиятулин прокомментировал победу над «Нефтехимиком» (3:2 ОТ) в матче регулярного чемпионата Фонбет КХЛ.",
-      "content": "Главный тренер «Ак Барса» Анвар Гатиятулин прокомментировал победу над «Нефтехимиком» (3:2 ОТ) в матче регулярного чемпионата Фонбет КХЛ.",
-      "image": "https://img.championat.com/news/big/n/b/trener-ak-barsa-gatiyatulin-.jpg",
-      "publishedAt": "2026-12-18T19:22:14Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746042-trener-ak-barsa-gatiyatulin-vyskazalsya-o-domashnej-pobede-nad-neftehimikom.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Ак Барс",
-        "Нефтехимик",
-        "Анвар Гатиятулин"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:neftekhimik"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6746032",
-      "slug": "trener-neftehimika-grishin-otreagiroval-na-porazhenie-komandy-v-kazani",
-      "title": "Тренер «Нефтехимика» Гришин отреагировал на поражение команды в Казани",
-      "summary": "Главный тренер «Нефтехимика» Игорь Гришин высказался о гостевом поражении от «Ак Барса» в овертайме со счётом 2:3.",
-      "content": "Главный тренер «Нефтехимика» Игорь Гришин высказался о гостевом поражении от «Ак Барса» в овертайме со счётом 2:3.",
-      "image": "https://img.championat.com/news/big/a/u/trener-neftehimika-grishin-o.jpg",
-      "publishedAt": "2026-12-18T19:17:15Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746032-trener-neftehimika-grishin-otreagiroval-na-porazhenie-komandy-v-kazani.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Ак Барс",
-        "Нефтехимик",
-        "Игорь Гришин"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:neftekhimik"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6746020",
-      "slug": "trener-neftehimika-grishin-nazval-kalendar-khl-strannym",
-      "title": "Тренер «Нефтехимика» Гришин назвал календарь КХЛ странным",
-      "summary": "Главный тренер «Нефтехимика» Игорь Гришин после поражения от «Ак Барса» в овертайме со счётом 2:3 назвал странным календарь текущего регулярного чемпионата Фонбет КХЛ.",
-      "content": "Главный тренер «Нефтехимика» Игорь Гришин после поражения от «Ак Барса» в овертайме со счётом 2:3 назвал странным календарь текущего регулярного чемпионата Фонбет КХЛ.",
-      "image": "https://img.championat.com/news/big/n/s/trener-neftehimika-grishin-n.jpg",
-      "publishedAt": "2026-12-18T19:13:46Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746020-trener-neftehimika-grishin-nazval-kalendar-khl-strannym.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Ак Барс",
-        "Нефтехимик",
-        "Игорь Гришин"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:neftekhimik"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6746012",
-      "slug": "forvard-ak-barsa-dadonov-poka-privykayu-eschyo-tyazhelo-no-chto-podelat",
-      "title": "Форвард «Ак Барса» Дадонов: пока привыкаю, ещё тяжело, но что поделать",
-      "summary": "Нападающий «Ак Барса» Евгений Дадонов прокомментировал победу над «Нефтехимиком» в овертайме со счётом 3:2.",
-      "content": "Нападающий «Ак Барса» Евгений Дадонов прокомментировал победу над «Нефтехимиком» в овертайме со счётом 3:2.",
-      "image": "https://img.championat.com/news/big/d/v/forvard-ak-barsa-dadonov-poka-privykayu-eschyo-tyazhelo-no-chto-podelat_17976209341219247245.jpg",
-      "publishedAt": "2026-12-18T19:08:55Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6746012-forvard-ak-barsa-dadonov-poka-privykayu-eschyo-tyazhelo-no-chto-podelat.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Ак Барс",
-        "Нефтехимик",
-        "Евгений Дадонов"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:neftekhimik"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745998",
-      "slug": "kozyrev-o-pobede-severstali-nad-ladoj-v-konce-proyavili-harakter-i-vzyali-etot-match",
-      "title": "Козырев — о победе «Северстали» над «Ладой»: в конце проявили характер и взяли этот матч",
-      "summary": "Главный тренер «Северстали» Андрей Козырев прокомментировал победу над «Ладой» (4:2) в матче регулярного чемпионата Фонбет КХЛ.",
-      "content": "Главный тренер «Северстали» Андрей Козырев прокомментировал победу над «Ладой» (4:2) в матче регулярного чемпионата Фонбет КХЛ.",
-      "image": "https://img.championat.com/news/big/v/a/kozyrev-o-pobede-severstali-.jpg",
-      "publishedAt": "2026-12-18T19:04:29Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745998-kozyrev-o-pobede-severstali-nad-ladoj-v-konce-proyavili-harakter-i-vzyali-etot-match.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Северсталь",
-        "Лада",
-        "Андрей Козырев"
-      ],
-      "relatedTeamIds": [
-        "khl:lada",
-        "khl:severstal"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745984",
-      "slug": "forvard-tampa-bej-skott-saburen-oshtrafovan-za-podkat-na-yane-kuznecove",
-      "title": "Форвард «Тампа-Бэй» Скотт Сабурен оштрафован за подкат на Яне Кузнецове",
-      "summary": "Нападающий «Тампа-Бэй Лайтнинг» Скотт Сабурен оштрафован за опасный подкат на российском защитнике «Калгари Флэймз» Яне Кузнецове.",
-      "content": "Нападающий «Тампа-Бэй Лайтнинг» Скотт Сабурен оштрафован за опасный подкат на российском защитнике «Калгари Флэймз» Яне Кузнецове.",
-      "image": "https://img.championat.com/news/big/i/s/forvard-tampa-bej-skott-saburen-oshtrafovan-za-podkat-na-yane-kuznecove_1797619680458174438.jpg",
-      "publishedAt": "2026-12-18T18:48:08Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745984-forvard-tampa-bej-skott-saburen-oshtrafovan-za-podkat-na-yane-kuznecove.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Тампа-Бэй Лайтнинг",
-        "Калгари Флэймз",
-        "Ян Кузнецов"
-      ],
-      "relatedTeamIds": [
-        "nhl:cgy",
-        "nhl:tbl"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745962",
-      "slug": "ak-bars-neftehimik-rezultat-matcha-18-dekabrya-2026-goda-schet-3-2-ot-regulyarnyj-chempionat-khl-2026-2027",
-      "title": "«Ак Барс» дома победил «Нефтехимик» в овертайме",
-      "summary": "Сегодня, 18 декабря, в Казани на стадионе «Татнефть-Арена» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местный «Ак Барс» принимал нижнекамский «Нефтехимик».",
-      "content": "Сегодня, 18 декабря, в Казани на стадионе «Татнефть-Арена» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местный «Ак Барс» принимал нижнекамский «Нефтехимик».",
-      "image": "https://img.championat.com/news/big/o/f/ak-bars-doma-pobedil-neftehimik-v-overtajme_17976186042022895454.jpg",
-      "publishedAt": "2026-12-18T18:30:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745962-ak-bars-neftehimik-rezultat-matcha-18-dekabrya-2026-goda-schet-3-2-ot-regulyarnyj-chempionat-khl-2026-2027.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Видео",
-        "Ак Барс",
-        "Нефтехимик"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:neftekhimik"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745920",
-      "slug": "zaschitnik-cska-dzheremi-roj-prizval-vernut-sbornuyu-rossii-na-mezhdunarodnye-turniry",
-      "title": "Защитник ЦСКА Джереми Рой призвал вернуть сборную России на международные турниры",
-      "summary": "Защитник ЦСКА Джереми Рой заявил, что для сохранения конкуренции мировое сообщество должно вернуть сборные России на международные турниры.",
-      "content": "Защитник ЦСКА Джереми Рой заявил, что для сохранения конкуренции мировое сообщество должно вернуть сборные России на международные турниры.",
-      "image": "https://img.championat.com/news/big/h/s/zaschitnik-cska-dzheremi-roj.jpg",
-      "publishedAt": "2026-12-18T17:53:15Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745920-zaschitnik-cska-dzheremi-roj-prizval-vernut-sbornuyu-rossii-na-mezhdunarodnye-turniry.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "ЧМ по хоккею 2027",
-        "МЧМ по хоккею 2027",
-        "ЦСКА",
-        "Сборная России — Хоккей",
-        "Молодёжная сборная России — Хоккей",
-        "Возвращение России в международный хоккей",
-        "Джереми Рой"
-      ],
-      "relatedTeamIds": [
-        "khl:cska"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745900",
-      "slug": "zinetula-bilyaletdinov-ak-bars-tochechno-usilivaetsya-chto-podtverzhdaet-rabotu-menedzhmenta",
-      "title": "Зинэтула Билялетдинов: «Ак Барс» точечно усиливается, что подтверждает работу менеджмента",
-      "summary": "Бывший главный тренер «Ак Барса» Зинэтула Билялетдинов выразил мнение, что казанская команда усилилась с подписанием Ильи Сафонова, Евгения Дадонова и Степана Фальковского.",
-      "content": "Бывший главный тренер «Ак Барса» Зинэтула Билялетдинов выразил мнение, что казанская команда усилилась с подписанием Ильи Сафонова, Евгения Дадонова и Степана Фальковского.",
-      "image": "https://img.championat.com/news/big/w/h/zinetula-bilyaletdinov-ak-ba.jpg",
-      "publishedAt": "2026-12-18T17:32:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745900-zinetula-bilyaletdinov-ak-bars-tochechno-usilivaetsya-chto-podtverzhdaet-rabotu-menedzhmenta.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Ак Барс",
-        "Зинэтула Билялетдинов",
-        "Евгений Дадонов",
-        "Илья Сафонов",
-        "Степан Фальковский"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745888",
-      "slug": "lada-severstal-rezultat-matcha-18-dekabrya-2026-goda-schet-2-4-regulyarnyj-chempionat-khl-2026-2027",
-      "title": "«Северсталь» одержала волевую победу над «Ладой», тольяттинцы проиграли седьмой матч кряду",
-      "summary": "Сегодня, 18 декабря, в Тольятти на стадионе «Лада-Арена» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местная «Лада» принимала череповецкую «Северсталь».",
-      "content": "Сегодня, 18 декабря, в Тольятти на стадионе «Лада-Арена» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местная «Лада» принимала череповецкую «Северсталь».",
-      "image": "https://img.championat.com/news/big/k/m/severstal-oderzhala-volevuyu-pobedu-nad-ladoj-tolyattincy-proigrali-sedmoj-match-kryadu_17976140941308842625.jpg",
-      "publishedAt": "2026-12-18T17:14:57Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745888-lada-severstal-rezultat-matcha-18-dekabrya-2026-goda-schet-2-4-regulyarnyj-chempionat-khl-2026-2027.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Видео",
-        "Северсталь",
-        "Лада"
-      ],
-      "relatedTeamIds": [
-        "khl:lada",
-        "khl:severstal"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745840",
-      "slug": "on-byl-na-vysote-myuz-pohvalil-murashova-posle-porazheniya-ot-los-andzhelesa",
-      "title": "«Он был на высоте». Мьюз похвалил Мурашова после поражения от «Лос-Анджелеса»",
-      "summary": "Главный тренер «Питтсбург Пингвинз» Дэн Мьюз назвал великолепной игру вратаря Сергея Мурашова в матче с «Лос-Анджелес Кингз» (2:3 ОТ).",
-      "content": "Главный тренер «Питтсбург Пингвинз» Дэн Мьюз назвал великолепной игру вратаря Сергея Мурашова в матче с «Лос-Анджелес Кингз» (2:3 ОТ).",
-      "image": "https://img.championat.com/news/big/t/i/on-byl-na-vysote-myuz-pohvalil-murashova-posle-porazheniya-ot-los-andzhelesa_17976123201781094602.jpg",
-      "publishedAt": "2026-12-18T16:45:22Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745840-on-byl-na-vysote-myuz-pohvalil-murashova-posle-porazheniya-ot-los-andzhelesa.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Питтсбург Пингвинз",
-        "Лос-Анджелес Кингз",
-        "Сергей Мурашов",
-        "Дэн Мьюз"
-      ],
-      "relatedTeamIds": [
-        "nhl:lak",
-        "nhl:pit"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745800",
-      "slug": "bounessa-vnov-ne-bylo-na-skamejke-kolambusa-iz-za-problem-so-zdorovem",
-      "title": "Боунесса вновь не было на скамейке «Коламбуса» из-за проблем со здоровьем",
-      "summary": "Главный тренер «Коламбус Блю Джекетс» Рик Боунесс вновь не руководил командой в матче регулярного чемпионата НХЛ с «Сиэтл Кракен» (4:3 ОТ) из-за проблем со здоровьем.",
-      "content": "Главный тренер «Коламбус Блю Джекетс» Рик Боунесс вновь не руководил командой в матче регулярного чемпионата НХЛ с «Сиэтл Кракен» (4:3 ОТ) из-за проблем со здоровьем.",
-      "image": "https://img.championat.com/news/big/s/k/bounessa-vnov-ne-bylo-na-skamejke-kolambusa-iz-za-problem-so-zdorovem_1797610347215104361.jpg",
-      "publishedAt": "2026-12-18T16:12:28Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745800-bounessa-vnov-ne-bylo-na-skamejke-kolambusa-iz-za-problem-so-zdorovem.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Коламбус Блю Джекетс",
-        "Сиэтл Кракен",
-        "Рик Боунесс",
-        "Дон Гранато"
-      ],
-      "relatedTeamIds": [
-        "nhl:cbj",
-        "nhl:sea"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745768",
-      "slug": "espn-predlozhil-obmen-michkova-iz-filadelfii-v-pittsburg",
-      "title": "ESPN предложил обмен Мичкова из «Филадельфии» в «Питтсбург»",
-      "summary": "Журналистка Рэйчел Кришак в своей статье для ESPN поделилась мыслями относительно будущего российского нападающего «Филадельфии Флайерз» Матвея Мичкова и предложила обменять его в «Питтсбург Пингвинз».",
-      "content": "Журналистка Рэйчел Кришак в своей статье для ESPN поделилась мыслями относительно будущего российского нападающего «Филадельфии Флайерз» Матвея Мичкова и предложила обменять его в «Питтсбург Пингвинз».",
-      "image": "https://img.championat.com/news/big/m/z/espn-predlozhil-obmen-michkova-iz-filadelfii-v-pittsburg_1797608675961152584.jpg",
-      "publishedAt": "2026-12-18T15:44:38Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745768-espn-predlozhil-obmen-michkova-iz-filadelfii-v-pittsburg.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Питтсбург Пингвинз",
-        "Филадельфия Флайерз",
-        "Матвей Мичков"
-      ],
-      "relatedTeamIds": [
-        "nhl:phi",
-        "nhl:pit"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745720",
-      "slug": "demidov-otpravitsya-s-monrealem-na-vyezd-posle-pyati-propuschennyh-matchej-iz-za-travmy-tsn",
-      "title": "Демидов отправится с «Монреалем» на выезд после пяти пропущенных матчей из-за травмы — TSN",
-      "summary": "Российский нападающий «Монреаль Канадиенс» Иван Демидов вместе с командой отправится на выездную серию, сообщает TSN.",
-      "content": "Российский нападающий «Монреаль Канадиенс» Иван Демидов вместе с командой отправится на выездную серию, сообщает TSN.",
-      "image": "https://img.championat.com/news/big/j/c/demidov-otpravitsya-s-monrealem-na-vyezd-posle-pyati-propuschennyh-matchej-iz-za-travmy-ts_1797607052677491053.jpg",
-      "publishedAt": "2026-12-18T15:17:41Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745720-demidov-otpravitsya-s-monrealem-na-vyezd-posle-pyati-propuschennyh-matchej-iz-za-travmy-tsn.html",
+      "url": "https://www.championat.com/hockey/news-6746440-baffalo-ustanovil-rekord-nhl-oderzhav-chetyre-pobedy-podryad-v-overtajme.html",
       "tags": [
         "Хоккей",
         "НХЛ",
         "Монреаль Канадиенс",
-        "Коламбус Блю Джекетс",
-        "Миннесота Уайлд",
         "Баффало Сэйбрз",
-        "Травмы — хоккей",
-        "Иван Демидов — хоккей",
-        "Крис Крайдер"
+        "Линди Рафф"
       ],
       "relatedTeamIds": [
         "nhl:buf",
-        "nhl:cbj",
-        "nhl:min",
         "nhl:mtl"
       ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6745706",
-      "slug": "prezident-metallurga-rashnikov-vyskazalsya-ob-otkrytii-akademii-kluba",
-      "title": "Президент «Металлурга» Рашников высказался об открытии академии клуба",
-      "summary": "Президент «Металлурга» Виктор Рашников прокомментировал открытие академии магнитогорского клуба.",
-      "content": "Президент «Металлурга» Виктор Рашников прокомментировал открытие академии магнитогорского клуба.",
-      "image": "https://img.championat.com/news/big/v/a/prezident-metallurga-rashnikov-vyskazalsya-ob-otkrytii-akademii-kluba_17976065231066704686.jpg",
-      "publishedAt": "2026-12-18T15:08:50Z",
+      "id": "news-6746384",
+      "slug": "dinamo-mn-cska-vo-skolko-nachalo-matcha-khl-sezona-2026-2027-gde-smotret-pryamuyu-translyaciyu-19-dekabrya-2026",
+      "title": "«Динамо» Мн — ЦСКА: во сколько начало матча КХЛ, где смотреть трансляцию",
+      "summary": "Сегодня, 19 декабря, в Минске на стадионе «Минск-Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местное «Динамо» примет ЦСКА.",
+      "content": "Сегодня, 19 декабря, в Минске на стадионе «Минск-Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местное «Динамо» примет ЦСКА.",
+      "image": "https://img.championat.com/news/big/t/l/dinamo-mn-cska-vo-skolko-nachalo-matcha-khl-gde-smotret-translyaciyu_17976580161427951524.jpg",
+      "publishedAt": "2026-12-19T06:40:05Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745706-prezident-metallurga-rashnikov-vyskazalsya-ob-otkrytii-akademii-kluba.html",
+      "url": "https://www.championat.com/hockey/news-6746384-dinamo-mn-cska-vo-skolko-nachalo-matcha-khl-sezona-2026-2027-gde-smotret-pryamuyu-translyaciyu-19-dekabrya-2026.html",
       "tags": [
         "Хоккей",
         "КХЛ",
-        "Металлург Мг",
-        "Виктор Рашников"
+        "ЦСКА",
+        "Динамо Минск"
       ],
       "relatedTeamIds": [
-        "khl:metallurg-mg"
+        "khl:cska",
+        "khl:dynamo-mns"
       ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6745674",
-      "slug": "v-magnitogorske-otkrylas-akademiya-hokkeya-metallurg",
-      "title": "В Магнитогорске открылась академия хоккея «Металлург»",
-      "summary": "В пятницу, 18 декабря, в Магнитогорске состоялась официальная церемония открытия академии хоккейного клуба «Металлург».",
-      "content": "В пятницу, 18 декабря, в Магнитогорске состоялась официальная церемония открытия академии хоккейного клуба «Металлург».",
-      "image": "https://img.championat.com/news/big/q/i/v-magnitogorske-otkrylas-akademiya-hokkeya-metallurg_17976054721751572251.jpg",
-      "publishedAt": "2026-12-18T14:51:20Z",
+      "id": "news-6746378",
+      "slug": "19-dekabrya-glavnye-novosti-sporta-futbol-hokkej-nhl-basketbol-nba-ufc-khl",
+      "title": "Ассистентский хет-трик Шабанова в НХЛ, Махачев подписал контракт с RAF. Главное к утру",
+      "summary": "Российский форвард «Миннесоты Уайлд» Максим Шабанов оформил ассистентский хет-трик в матче НХЛ и помог клубу добиться победы, чемпион UFC Ислам Махачев подписал контракт с борцовской лигой RAF, «Бавария» обыграла «Вер...",
+      "content": "Российский форвард «Миннесоты Уайлд» Максим Шабанов оформил ассистентский хет-трик в матче НХЛ и помог клубу добиться победы, чемпион UFC Ислам Махачев подписал контракт с борцовской лигой RAF, «Бавария» обыграла «Вердер» в чемпионате Германии.",
+      "image": "https://img.championat.com/news/big/q/x/assistentskij-het-trik-shabanova-v-nhl-mahachev-podpisal-kontrakt-s-raf-glavnoe-k-utru_1797658939781340300.jpg",
+      "publishedAt": "2026-12-19T06:30:05Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745674-v-magnitogorske-otkrylas-akademiya-hokkeya-metallurg.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Металлург Мг",
-        "Владислав Третьяк",
-        "Алексей Морозов",
-        "Виктор Рашников"
-      ],
-      "relatedTeamIds": [
-        "khl:metallurg-mg"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6745646",
-      "slug": "toronto-ne-sobiraetsya-uvolnyat-hillera-na-fone-neudachnyh-rezultatov-tsn",
-      "title": "«Торонто» не собирается увольнять Хиллера на фоне неудачных результатов — TSN",
-      "summary": "Руководство «Торонто Мэйпл Лифс» не рассматривает возможность увольнения главного тренера Джима Хиллера.",
-      "content": "Руководство «Торонто Мэйпл Лифс» не рассматривает возможность увольнения главного тренера Джима Хиллера.",
-      "image": "https://img.championat.com/news/big/m/q/toronto-ne-sobiraetsya-uvolnyat-hillera-na-fone-neudachnyh-rezultatov-tsn_17976045271635234658.jpg",
-      "publishedAt": "2026-12-18T14:35:27Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745646-toronto-ne-sobiraetsya-uvolnyat-hillera-na-fone-neudachnyh-rezultatov-tsn.html",
+      "url": "https://www.championat.com/hockey/news-6746378-19-dekabrya-glavnye-novosti-sporta-futbol-hokkej-nhl-basketbol-nba-ufc-khl.html",
       "tags": [
         "Хоккей",
         "НХЛ",
-        "Торонто Мэйпл Лифс",
-        "Даррен Дрегер",
-        "Крэйг Берюбе",
-        "Джим Хиллер"
+        "Футбол",
+        "Германия",
+        "Баскетбол",
+        "НБА",
+        "Бокс/ММА",
+        "UFC",
+        "Бавария",
+        "Ак Барс",
+        "Лос-Анджелес Лейкерс",
+        "КХЛ",
+        "Боруссия Дортмунд",
+        "Питтсбург Пингвинз",
+        "Нефтехимик",
+        "Бруклин Нетс",
+        "Сан-Антонио Спёрс",
+        "Колорадо Эвеланш",
+        "Каролина Харрикейнз",
+        "Чикаго Буллз",
+        "Миннесота Уайлд",
+        "Евгений Малкин",
+        "Миннесота Тимбервулвз",
+        "Ислам Махачев",
+        "Ванкувер Кэнакс",
+        "Орландо Мэджик",
+        "Анахайм Дакс",
+        "Лука Дончич",
+        "Егор Дёмин",
+        "Вердер",
+        "Виктор Вембаньяма",
+        "Андрей Свечников",
+        "Томас Мюллер",
+        "Бундеслига",
+        "МЛС",
+        "Пётр Кочетков",
+        "Максим Шабанов",
+        "RAF",
+        "Джейлен Саггс"
       ],
       "relatedTeamIds": [
-        "nhl:tor"
+        "khl:ak-bars",
+        "khl:neftekhimik",
+        "nhl:ana",
+        "nhl:car",
+        "nhl:chi",
+        "nhl:col",
+        "nhl:lak",
+        "nhl:min",
+        "nhl:pit",
+        "nhl:van"
       ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6745606",
-      "slug": "mog-sdelat-bolshe-murashov-o-43-sejvah-pri-porazhenii-ot-los-andzhelesa",
-      "title": "«Мог сделать больше». Мурашов — о 43 сейвах при поражении от «Лос-Анджелеса»",
-      "summary": "Российский вратарь «Питтсбург Пингвинз» Сергей Мурашов высказался о поражении в матче регулярного чемпионата НХЛ с «Лос-Анджелес Кингз» (2:3 ОТ).",
-      "content": "Российский вратарь «Питтсбург Пингвинз» Сергей Мурашов высказался о поражении в матче регулярного чемпионата НХЛ с «Лос-Анджелес Кингз» (2:3 ОТ).",
-      "image": "https://img.championat.com/news/big/w/g/mog-sdelat-bolshe-murashov-o-43-sejvah-pri-porazhenii-ot-los-andzhelesa_1797603201388493231.jpg",
-      "publishedAt": "2026-12-18T14:13:26Z",
+      "id": "news-6746380",
+      "slug": "shanhajskie-drakony-spartak-vo-skolko-nachalo-matcha-khl-sezona-2026-2027-gde-smotret-pryamuyu-translyaciyu-19-dekabrya-2026",
+      "title": "«Шанхайские Драконы» — «Спартак»: во сколько начало матча КХЛ, где смотреть трансляцию",
+      "summary": "Сегодня, 19 декабря, в Санкт-Петербурге на стадионе «СКА Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором «Шанхайские Драконы» примут «Спартак».",
+      "content": "Сегодня, 19 декабря, в Санкт-Петербурге на стадионе «СКА Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором «Шанхайские Драконы» примут «Спартак».",
+      "image": "https://img.championat.com/news/big/c/j/shanhajskie-drakony-spartak-vo-skolko-nachalo-matcha-khl-gde-smotret-translyaciyu_1797657765782626779.jpg",
+      "publishedAt": "2026-12-19T06:20:05Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745606-mog-sdelat-bolshe-murashov-o-43-sejvah-pri-porazhenii-ot-los-andzhelesa.html",
+      "url": "https://www.championat.com/hockey/news-6746380-shanhajskie-drakony-spartak-vo-skolko-nachalo-matcha-khl-sezona-2026-2027-gde-smotret-pryamuyu-translyaciyu-19-dekabrya-2026.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Спартак",
+        "Шанхайские Драконы (Куньлунь Ред Стар)"
+      ],
+      "relatedTeamIds": [
+        "khl:kunlun",
+        "khl:ska",
+        "khl:spartak"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746390",
+      "slug": "rezultaty-matchej-nhl-na-19-dekabrya-2026-goda",
+      "title": "Результаты матчей НХЛ на 19 декабря 2026 года",
+      "summary": "Вечером 18 декабря и в ночь на 19 декабря прошли очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
+      "content": "Вечером 18 декабря и в ночь на 19 декабря прошли очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
+      "image": "https://img.championat.com/news/big/c/m/rezultaty-matchej-nhl-na-19-dekabrya-2026-goda_1797659617376819669.jpg",
+      "publishedAt": "2026-12-19T06:10:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746390-rezultaty-matchej-nhl-na-19-dekabrya-2026-goda.html",
       "tags": [
         "Хоккей",
         "НХЛ",
         "Питтсбург Пингвинз",
-        "Лос-Анджелес Кингз",
-        "Сергей Мурашов"
+        "Нью-Йорк Рейнджерс",
+        "Колорадо Эвеланш",
+        "Каролина Харрикейнз",
+        "Монреаль Канадиенс",
+        "Миннесота Уайлд",
+        "Филадельфия Флайерз",
+        "Нью-Йорк Айлендерс",
+        "Чикаго Блэкхоукс",
+        "Вегас Голден Найтс",
+        "Детройт Ред Уингз",
+        "Оттава Сенаторз",
+        "Нэшвилл Предаторз",
+        "Баффало Сэйбрз",
+        "Анахайм Дакс",
+        "Сиэтл Кракен"
       ],
       "relatedTeamIds": [
-        "nhl:lak",
-        "nhl:pit"
+        "nhl:ana",
+        "nhl:buf",
+        "nhl:car",
+        "nhl:chi",
+        "nhl:col",
+        "nhl:det",
+        "nhl:min",
+        "nhl:mtl",
+        "nhl:nsh",
+        "nhl:nyi",
+        "nhl:nyr",
+        "nhl:ott",
+        "nhl:phi",
+        "nhl:pit",
+        "nhl:sea",
+        "nhl:vgk"
       ],
       "relatedPlayerIds": []
     },
     {
-      "id": "news-6745550",
-      "slug": "konechno-zhe-eto-zadevaet-panin-o-finansovyh-problemah-salavata-yulaeva",
-      "title": "«Конечно же, это задевает». Панин — о финансовых проблемах «Салавата Юлаева»",
-      "summary": "Защитник и капитан «Салавата Юлаева» Григорий Панин рассказал, как в команде относятся к финансовым проблемам клуба.",
-      "content": "Защитник и капитан «Салавата Юлаева» Григорий Панин рассказал, как в команде относятся к финансовым проблемам клуба.",
-      "image": "https://img.championat.com/news/big/v/c/konechno-zhe-eto-zadevaet-pa.jpg",
-      "publishedAt": "2026-12-18T13:52:09Z",
+      "id": "news-6746394",
+      "slug": "karlsson-oboshyol-gonchara-po-golam-sredi-zaschitnikov-v-istorii-nhl-sredi-evropejcev",
+      "title": "Карлссон обошёл Гончара по голам среди защитников в истории НХЛ среди европейцев",
+      "summary": "Защитник «Питтсбург Пингвинз» Эрик Карлссон во встрече регулярного чемпионата Национальной хоккейной лиги с «Сиэтл Кракен» оформил дубль и отдал результативную передачу.",
+      "content": "Защитник «Питтсбург Пингвинз» Эрик Карлссон во встрече регулярного чемпионата Национальной хоккейной лиги с «Сиэтл Кракен» оформил дубль и отдал результативную передачу.",
+      "image": "https://img.championat.com/news/big/x/q/karlsson-oboshyol-gonchara-po-golam-sredi-zaschitnikov-v-istorii-nhl-sredi-evropejcev_1797660539444536594.jpg",
+      "publishedAt": "2026-12-19T06:09:12Z",
       "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6745550-konechno-zhe-eto-zadevaet-panin-o-finansovyh-problemah-salavata-yulaeva.html",
+      "url": "https://www.championat.com/hockey/news-6746394-karlsson-oboshyol-gonchara-po-golam-sredi-zaschitnikov-v-istorii-nhl-sredi-evropejcev.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Питтсбург Пингвинз",
+        "Сиэтл Кракен",
+        "Эрик Карлссон",
+        "Сергей Гончар",
+        "Никлас Лидстрём"
+      ],
+      "relatedTeamIds": [
+        "nhl:pit",
+        "nhl:sea"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746368",
+      "slug": "raspisanie-matchej-mhl-na-19-dekabrya-2026-goda",
+      "title": "Расписание матчей МХЛ на 19 декабря 2026 года",
+      "summary": "Сегодня, 19 декабря, пройдут очередные матчи регулярного чемпионата OLIMPBET Молодёжной хоккейной лиги.",
+      "content": "Сегодня, 19 декабря, пройдут очередные матчи регулярного чемпионата OLIMPBET Молодёжной хоккейной лиги.",
+      "image": "assets/images/news_spartak_traktor.jpg",
+      "publishedAt": "2026-12-19T06:00:06Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746368-raspisanie-matchej-mhl-na-19-dekabrya-2026-goda.html",
+      "tags": [
+        "Хоккей",
+        "МХЛ",
+        "МХК Спартак",
+        "МХК Толпар",
+        "МХК Кузнецкие Медведи",
+        "Крылья Советов",
+        "МХК Мамонты Югры",
+        "МХК Динамо-Шинник",
+        "МХК Динамо"
+      ],
+      "relatedTeamIds": [
+        "khl:spartak"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746388",
+      "slug": "vegas-golden-najts-nyu-jork-ajlenders-rezultat-matcha-17-dekabrya-2026-schet-3-4-b-nhl-2026-2027",
+      "title": "«Айлендерс» в овертайме обыграли «Вегас», Илья Сорокин отразил 36 бросков",
+      "summary": "На стадионе «Ти-Мобайл Арена» в Парадайсе прошёл матч регулярного чемпионата Национальной хоккейной лиги, в котором «Вегас Голден Найтс» принимал «Нью-Йорк Айлендерс».",
+      "content": "На стадионе «Ти-Мобайл Арена» в Парадайсе прошёл матч регулярного чемпионата Национальной хоккейной лиги, в котором «Вегас Голден Найтс» принимал «Нью-Йорк Айлендерс».",
+      "image": "https://img.championat.com/news/big/n/f/ajlenders-v-overtajme-obygrali-vegas-ilya-sorokin-otrazil-36-broskov_17976596271424762154.jpg",
+      "publishedAt": "2026-12-19T05:50:49Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746388-vegas-golden-najts-nyu-jork-ajlenders-rezultat-matcha-17-dekabrya-2026-schet-3-4-b-nhl-2026-2027.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Видео",
+        "Нью-Йорк Айлендерс",
+        "Вегас Голден Найтс",
+        "Илья Сорокин"
+      ],
+      "relatedTeamIds": [
+        "nhl:nyi",
+        "nhl:vgk"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746374",
+      "slug": "torpedo-lokomotiv-vo-skolko-nachalo-matcha-khl-sezona-2026-2027-gde-smotret-pryamuyu-translyaciyu-19-dekabrya-2026",
+      "title": "«Торпедо» — «Локомотив»: во сколько начало матча КХЛ, где смотреть трансляцию",
+      "summary": "Сегодня, 19 декабря, в Нижнем Новгороде на стадионе «Волга-Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местное «Торпедо» примет «Локомотив».",
+      "content": "Сегодня, 19 декабря, в Нижнем Новгороде на стадионе «Волга-Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местное «Торпедо» примет «Локомотив».",
+      "image": "https://img.championat.com/news/big/k/k/torpedo-lokomotiv-vo-skolko-nachalo-matcha-khl-gde-smotret-translyaciyu_1797657611532314562.jpg",
+      "publishedAt": "2026-12-19T05:50:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746374-torpedo-lokomotiv-vo-skolko-nachalo-matcha-khl-sezona-2026-2027-gde-smotret-pryamuyu-translyaciyu-19-dekabrya-2026.html",
       "tags": [
         "Хоккей",
         "КХЛ",
-        "Салават Юлаев",
-        "Григорий Панин"
+        "Локомотив",
+        "Торпедо"
       ],
       "relatedTeamIds": [
-        "khl:salavat-yulaev"
+        "khl:lokomotiv",
+        "khl:torpedo"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746366",
+      "slug": "raspisanie-matchej-vhl-na-19-dekabrya-2026-goda",
+      "title": "Расписание матчей ВХЛ на 19 декабря 2026 года",
+      "summary": "Сегодня, 19 декабря, пройдут четыре матча OLIMPBET Чемпионата России — ВХЛ.",
+      "content": "Сегодня, 19 декабря, пройдут четыре матча OLIMPBET Чемпионата России — ВХЛ.",
+      "image": "assets/images/news_spartak_traktor.jpg",
+      "publishedAt": "2026-12-19T05:40:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746366-raspisanie-matchej-vhl-na-19-dekabrya-2026-goda.html",
+      "tags": [
+        "Хоккей",
+        "ВХЛ",
+        "Металлург Нк",
+        "Химик",
+        "Челмет",
+        "Кристалл Саратов",
+        "Звезда",
+        "Омские Крылья",
+        "Горняк",
+        "Калуга"
+      ],
+      "relatedTeamIds": [
+        "khl:metallurg-mg"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6746370",
+      "slug": "avangard-traktor-vo-skolko-nachalo-matcha-khl-sezona-2026-2027-gde-smotret-pryamuyu-translyaciyu-19-dekabrya-2026",
+      "title": "«Авангард» — «Трактор»: во сколько начало матча КХЛ, где смотреть трансляцию",
+      "summary": "Сегодня, 19 декабря, в Омске на стадионе «Джи-Драйв-Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местный «Авангард» примет «Трактор».",
+      "content": "Сегодня, 19 декабря, в Омске на стадионе «Джи-Драйв-Арена» состоится матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местный «Авангард» примет «Трактор».",
+      "image": "https://img.championat.com/news/big/a/k/avangard-traktor-vo-skolko-nachalo-matcha-khl-gde-smotret-translyaciyu_17976574391689039385.jpg",
+      "publishedAt": "2026-12-19T05:30:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6746370-avangard-traktor-vo-skolko-nachalo-matcha-khl-sezona-2026-2027-gde-smotret-pryamuyu-translyaciyu-19-dekabrya-2026.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Авангард",
+        "Трактор"
+      ],
+      "relatedTeamIds": [
+        "khl:avangard",
+        "khl:traktor"
       ],
       "relatedPlayerIds": []
     }
