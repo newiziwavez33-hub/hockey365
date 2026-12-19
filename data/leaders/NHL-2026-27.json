@@ -89,27 +89,27 @@
         "playerId": "nhl:p_8481605",
         "playerName": "Jackson LaCombe",
         "teamId": "nhl:ana",
-        "value": 35
+        "value": 36
       },
       {
-        "playerId": "nhl:p_8477934",
-        "playerName": "Leon Draisaitl",
-        "teamId": "nhl:edm",
-        "value": 33
+        "playerId": "nhl:p_8478483",
+        "playerName": "Mitch Marner",
+        "teamId": "nhl:vgk",
+        "value": 34
       }
     ],
     "gaa": [
-      {
-        "playerId": "nhl:p_8481611",
-        "playerName": "Pyotr Kochetkov",
-        "teamId": "nhl:car",
-        "value": 1.75
-      },
       {
         "playerId": "nhl:p_8476999",
         "playerName": "Linus Ullmark",
         "teamId": "nhl:ott",
         "value": 1.77
+      },
+      {
+        "playerId": "nhl:p_8481611",
+        "playerName": "Pyotr Kochetkov",
+        "teamId": "nhl:car",
+        "value": 1.81
       },
       {
         "playerId": "nhl:p_8479979",
@@ -144,16 +144,16 @@
         "value": 0.923
       },
       {
+        "playerId": "nhl:p_8478009",
+        "playerName": "Ilya Sorokin",
+        "teamId": "nhl:nyi",
+        "value": 0.919
+      },
+      {
         "playerId": "nhl:p_8480981",
         "playerName": "Joel Hofer",
         "teamId": "nhl:stl",
         "value": 0.918
-      },
-      {
-        "playerId": "nhl:p_8478009",
-        "playerName": "Ilya Sorokin",
-        "teamId": "nhl:nyi",
-        "value": 0.917
       },
       {
         "playerId": "nhl:p_8481611",
