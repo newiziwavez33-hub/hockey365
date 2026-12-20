@@ -59,7 +59,7 @@
       "stageId": 407,
       "eventId": 3001663,
       "matchId": "902376",
-      "fetchedAt": "2026-12-20T18:08:55.209425Z"
+      "fetchedAt": "2026-12-20T21:30:15.050451Z"
     }
   },
   {
@@ -122,7 +122,7 @@
       "stageId": 407,
       "eventId": 3001659,
       "matchId": "902375",
-      "fetchedAt": "2026-12-20T18:08:55.209425Z"
+      "fetchedAt": "2026-12-20T21:30:15.050451Z"
     }
   },
   {
@@ -165,7 +165,7 @@
       "url": "https://www.nhl.com/gamecenter/ott-vs-chi/2026/12/20/2026020577",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/ott-vs-chi/2026/12/20/2026020577",
-      "verifiedAt": "2026-12-20T18:08:53.245716Z"
+      "verifiedAt": "2026-12-20T21:30:13.373466Z"
     }
   },
   {
@@ -230,7 +230,7 @@
       "stageId": 407,
       "eventId": 3001655,
       "matchId": "902374",
-      "fetchedAt": "2026-12-20T18:08:55.209425Z"
+      "fetchedAt": "2026-12-20T21:30:15.050451Z"
     }
   },
   {
@@ -241,19 +241,19 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-20T18:00:00Z",
-    "status": "LIVE",
-    "period": 1,
-    "clock": "19:51",
-    "finishedIn": null,
+    "status": "FINISHED",
+    "period": 3,
+    "clock": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:bos",
-      "score": 0,
+      "score": 1,
       "periods": [],
       "shots": null
     },
     "away": {
       "id": "nhl:phi",
-      "score": 0,
+      "score": 4,
       "periods": [],
       "shots": null
     },
@@ -266,15 +266,6 @@
     "lineups": null,
     "stats": null,
     "h2h": [],
-    "source": {
-      "provider": "NHL Web API",
-      "official": true,
-      "endpoints": [
-        "https://api-web.nhle.com/v1/gamecenter/2026020576/boxscore",
-        "https://api-web.nhle.com/v1/gamecenter/2026020576/play-by-play"
-      ],
-      "fetchedAt": "2026-12-20T18:08:53.335801+00:00"
-    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -282,7 +273,7 @@
       "url": "https://www.nhl.com/gamecenter/phi-vs-bos/2026/12/20/2026020576",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/phi-vs-bos/2026/12/20/2026020576",
-      "verifiedAt": "2026-12-20T18:08:53.335872Z"
+      "verifiedAt": "2026-12-20T21:30:13.373654Z"
     }
   },
   {
@@ -325,7 +316,7 @@
       "url": "https://www.nhl.com/gamecenter/tbl-vs-det/2026/12/20/2026020578",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/tbl-vs-det/2026/12/20/2026020578",
-      "verifiedAt": "2026-12-20T18:08:53.336106Z"
+      "verifiedAt": "2026-12-20T21:30:13.373730Z"
     }
   },
   {
@@ -368,7 +359,7 @@
       "url": "https://www.nhl.com/gamecenter/dal-vs-wpg/2026/12/20/2026020580",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/dal-vs-wpg/2026/12/20/2026020580",
-      "verifiedAt": "2026-12-20T18:08:53.336204Z"
+      "verifiedAt": "2026-12-20T21:30:13.373801Z"
     }
   },
   {
@@ -411,7 +402,7 @@
       "url": "https://www.nhl.com/gamecenter/lak-vs-buf/2026/12/20/2026020579",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/lak-vs-buf/2026/12/20/2026020579",
-      "verifiedAt": "2026-12-20T18:08:53.336295Z"
+      "verifiedAt": "2026-12-20T21:30:13.373907Z"
     }
   },
   {
@@ -454,7 +445,7 @@
       "url": "https://www.nhl.com/gamecenter/nsh-vs-njd/2026/12/20/2026020581",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/nsh-vs-njd/2026/12/20/2026020581",
-      "verifiedAt": "2026-12-20T18:08:53.336379Z"
+      "verifiedAt": "2026-12-20T21:30:13.373973Z"
     }
   },
   {
@@ -497,7 +488,7 @@
       "url": "https://www.nhl.com/gamecenter/nyr-vs-nyi/2026/12/20/2026020582",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/nyr-vs-nyi/2026/12/20/2026020582",
-      "verifiedAt": "2026-12-20T18:08:53.336458Z"
+      "verifiedAt": "2026-12-20T21:30:13.374033Z"
     }
   },
   {
@@ -540,7 +531,7 @@
       "url": "https://www.nhl.com/gamecenter/ana-vs-edm/2026/12/20/2026020583",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/ana-vs-edm/2026/12/20/2026020583",
-      "verifiedAt": "2026-12-20T18:08:53.336566Z"
+      "verifiedAt": "2026-12-20T21:30:13.374085Z"
     }
   },
   {
@@ -583,7 +574,7 @@
       "url": "https://www.nhl.com/gamecenter/sea-vs-col/2026/12/20/2026020584",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/sea-vs-col/2026/12/20/2026020584",
-      "verifiedAt": "2026-12-20T18:08:53.336686Z"
+      "verifiedAt": "2026-12-20T21:30:13.374140Z"
     }
   }
 ]
