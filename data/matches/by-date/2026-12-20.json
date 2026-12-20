@@ -7,24 +7,32 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-20T11:00:00Z",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "period": null,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "khl:lada",
       "name": "Лада",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdn/team_pics/105/original/Lada_logo_2026_200x200_NEW.png",
-      "score": null,
-      "periods": [],
+      "score": 2,
+      "periods": [
+        1,
+        1,
+        0
+      ],
       "shots": null
     },
     "away": {
       "id": "khl:neftekhimik",
       "name": "Нефтехимик",
       "logo": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/36/original/neftekhimik_2022__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 3,
+      "periods": [
+        1,
+        1,
+        1
+      ],
       "shots": null
     },
     "arena": null,
@@ -51,7 +59,7 @@
       "stageId": 407,
       "eventId": 3001663,
       "matchId": "902376",
-      "fetchedAt": "2026-12-20T07:55:45.353202Z"
+      "fetchedAt": "2026-12-20T13:58:02.496097Z"
     }
   },
   {
@@ -62,24 +70,32 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-20T11:30:00Z",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "period": null,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "khl:metallurg-mg",
       "name": "Металлург Мг",
       "logo": "https://thumbs.webcaster.pro/rec-2-4.webcaster.pro/fc/sdc/team_pics/30/original/metallurg_mg_2020__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 2,
+      "periods": [
+        1,
+        1,
+        0
+      ],
       "shots": null
     },
     "away": {
       "id": "khl:avtomobilist",
       "name": "Автомобилист",
       "logo": "https://thumbs.webcaster.pro/rec-2-10.webcaster.pro/fc/sdc/team_pics/56/original/avtomobilist__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 6,
+      "periods": [
+        2,
+        3,
+        1
+      ],
       "shots": null
     },
     "arena": null,
@@ -106,7 +122,7 @@
       "stageId": 407,
       "eventId": 3001659,
       "matchId": "902375",
-      "fetchedAt": "2026-12-20T07:55:45.353202Z"
+      "fetchedAt": "2026-12-20T13:58:02.496097Z"
     }
   },
   {
@@ -117,31 +133,111 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-20T13:00:00Z",
-    "status": "SCHEDULED",
-    "period": null,
-    "clock": null,
+    "status": "INTERMISSION",
+    "period": 1,
+    "clock": "15:40",
     "finishedIn": null,
     "home": {
       "id": "nhl:chi",
-      "score": null,
+      "score": 0,
       "periods": [],
-      "shots": null
+      "shots": 6
     },
     "away": {
       "id": "nhl:ott",
-      "score": null,
+      "score": 2,
       "periods": [],
-      "shots": null
+      "shots": 8
     },
     "arena": "PSD Bank Dome",
     "officials": {
       "referees": [],
       "linesmen": []
     },
-    "events": [],
+    "events": [
+      {
+        "type": "GOAL",
+        "period": 1,
+        "time": "05:18",
+        "team": "away",
+        "playerId": "nhl:p_8481606",
+        "playerName": "Jordan Spence",
+        "assists": [
+          "nhl:p_8480208",
+          "nhl:p_8478469"
+        ],
+        "score": "0-1",
+        "order": 86
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "06:57",
+        "team": "home",
+        "playerId": "nhl:p_8482807",
+        "playerName": "Ethan Del Mastro",
+        "minutes": 2,
+        "reason": "cross-checking",
+        "order": 111
+      },
+      {
+        "type": "GOAL",
+        "period": 1,
+        "time": "07:14",
+        "team": "away",
+        "playerId": "nhl:p_8480208",
+        "playerName": "Drake Batherson",
+        "assists": [
+          "nhl:p_8482116",
+          "nhl:p_8482105"
+        ],
+        "score": "0-2",
+        "order": 117
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "10:23",
+        "team": "home",
+        "playerId": "nhl:p_8484783",
+        "playerName": "Artyom Levshunov",
+        "minutes": 2,
+        "reason": "boarding",
+        "order": 168
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "19:35",
+        "team": "away",
+        "playerId": "nhl:p_8481606",
+        "playerName": "Jordan Spence",
+        "minutes": 2,
+        "reason": "interference",
+        "order": 287
+      }
+    ],
     "lineups": null,
-    "stats": null,
+    "stats": {
+      "shots": [
+        6,
+        8
+      ],
+      "shotsOnGoal": [
+        6,
+        8
+      ]
+    },
     "h2h": [],
+    "source": {
+      "provider": "NHL Web API",
+      "official": true,
+      "endpoints": [
+        "https://api-web.nhle.com/v1/gamecenter/2026020577/boxscore",
+        "https://api-web.nhle.com/v1/gamecenter/2026020577/play-by-play"
+      ],
+      "fetchedAt": "2026-12-20T13:58:00.487400+00:00"
+    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -149,7 +245,7 @@
       "url": "https://www.nhl.com/gamecenter/ott-vs-chi/2026/12/20/2026020577",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/ott-vs-chi/2026/12/20/2026020577",
-      "verifiedAt": "2026-12-20T07:55:43.411641Z"
+      "verifiedAt": "2026-12-20T13:58:00.487478Z"
     }
   },
   {
@@ -204,7 +300,7 @@
       "stageId": 407,
       "eventId": 3001655,
       "matchId": "902374",
-      "fetchedAt": "2026-12-20T07:55:45.353202Z"
+      "fetchedAt": "2026-12-20T13:58:02.496097Z"
     }
   },
   {
@@ -247,7 +343,7 @@
       "url": "https://www.nhl.com/gamecenter/phi-vs-bos/2026/12/20/2026020576",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/phi-vs-bos/2026/12/20/2026020576",
-      "verifiedAt": "2026-12-20T07:55:43.411802Z"
+      "verifiedAt": "2026-12-20T13:58:00.487813Z"
     }
   },
   {
@@ -290,7 +386,7 @@
       "url": "https://www.nhl.com/gamecenter/tbl-vs-det/2026/12/20/2026020578",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/tbl-vs-det/2026/12/20/2026020578",
-      "verifiedAt": "2026-12-20T07:55:43.411927Z"
+      "verifiedAt": "2026-12-20T13:58:00.487976Z"
     }
   },
   {
@@ -333,7 +429,7 @@
       "url": "https://www.nhl.com/gamecenter/dal-vs-wpg/2026/12/20/2026020580",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/dal-vs-wpg/2026/12/20/2026020580",
-      "verifiedAt": "2026-12-20T07:55:43.412021Z"
+      "verifiedAt": "2026-12-20T13:58:00.488139Z"
     }
   },
   {
@@ -376,7 +472,7 @@
       "url": "https://www.nhl.com/gamecenter/lak-vs-buf/2026/12/20/2026020579",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/lak-vs-buf/2026/12/20/2026020579",
-      "verifiedAt": "2026-12-20T07:55:43.412113Z"
+      "verifiedAt": "2026-12-20T13:58:00.488291Z"
     }
   },
   {
@@ -419,7 +515,7 @@
       "url": "https://www.nhl.com/gamecenter/nsh-vs-njd/2026/12/20/2026020581",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/nsh-vs-njd/2026/12/20/2026020581",
-      "verifiedAt": "2026-12-20T07:55:43.412203Z"
+      "verifiedAt": "2026-12-20T13:58:00.488452Z"
     }
   },
   {
@@ -462,7 +558,7 @@
       "url": "https://www.nhl.com/gamecenter/nyr-vs-nyi/2026/12/20/2026020582",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/nyr-vs-nyi/2026/12/20/2026020582",
-      "verifiedAt": "2026-12-20T07:55:43.412290Z"
+      "verifiedAt": "2026-12-20T13:58:00.488612Z"
     }
   },
   {
@@ -505,7 +601,7 @@
       "url": "https://www.nhl.com/gamecenter/ana-vs-edm/2026/12/20/2026020583",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/ana-vs-edm/2026/12/20/2026020583",
-      "verifiedAt": "2026-12-20T07:55:43.412380Z"
+      "verifiedAt": "2026-12-20T13:58:00.488800Z"
     }
   },
   {
@@ -548,7 +644,7 @@
       "url": "https://www.nhl.com/gamecenter/sea-vs-col/2026/12/20/2026020584",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/sea-vs-col/2026/12/20/2026020584",
-      "verifiedAt": "2026-12-20T07:55:43.412472Z"
+      "verifiedAt": "2026-12-20T13:58:00.488959Z"
     }
   }
 ]
