@@ -6,31 +6,135 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-20T00:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "INTERMISSION",
+  "period": 2,
+  "clock": "02:03",
   "finishedIn": null,
   "home": {
     "id": "nhl:cbj",
-    "score": null,
+    "score": 1,
     "periods": [],
-    "shots": null
+    "shots": 16
   },
   "away": {
     "id": "nhl:lak",
-    "score": null,
+    "score": 3,
     "periods": [],
-    "shots": null
+    "shots": 25
   },
   "arena": "Nationwide Arena",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "03:28",
+      "team": "away",
+      "playerId": "nhl:p_8482155",
+      "playerName": "Alex Laferriere",
+      "assists": [
+        "nhl:p_8478550",
+        "nhl:p_8477960"
+      ],
+      "score": "0-1",
+      "order": 58
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "09:09",
+      "team": "home",
+      "playerId": "nhl:p_8477497",
+      "playerName": "Sean Monahan",
+      "minutes": 2,
+      "reason": "tripping",
+      "order": 133
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "10:03",
+      "team": "away",
+      "playerId": "nhl:p_8482155",
+      "playerName": "Alex Laferriere",
+      "assists": [
+        "nhl:p_8478550",
+        "nhl:p_8482730"
+      ],
+      "score": "0-2",
+      "order": 141
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "19:57",
+      "team": "home",
+      "playerId": "nhl:p_8483485",
+      "playerName": "Denton Mateychuk",
+      "score": "1-2",
+      "order": 278
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "09:10",
+      "team": "away",
+      "playerId": "nhl:p_8477942",
+      "playerName": "Kevin Fiala",
+      "minutes": 2,
+      "reason": "tripping",
+      "order": 406
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "09:10",
+      "team": "home",
+      "playerId": "nhl:p_8481716",
+      "playerName": "Dmitri Voronkov",
+      "minutes": 10,
+      "reason": "misconduct",
+      "order": 408
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "16:14",
+      "team": "away",
+      "playerId": "nhl:p_8482155",
+      "playerName": "Alex Laferriere",
+      "assists": [
+        "nhl:p_8478550",
+        "nhl:p_8476979"
+      ],
+      "score": "1-3",
+      "order": 482
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      16,
+      25
+    ],
+    "shotsOnGoal": [
+      16,
+      25
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020572/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020572/play-by-play"
+    ],
+    "fetchedAt": "2026-12-20T02:04:47.584207+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +142,6 @@
     "url": "https://www.nhl.com/gamecenter/lak-vs-cbj/2026/12/19/2026020572",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/lak-vs-cbj/2026/12/19/2026020572",
-    "verifiedAt": "2026-12-19T23:26:16.740801Z"
+    "verifiedAt": "2026-12-20T02:04:47.584286Z"
   }
 }
