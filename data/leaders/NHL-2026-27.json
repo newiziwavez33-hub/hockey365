@@ -25,13 +25,13 @@
         "playerId": "nhl:p_8478864",
         "playerName": "Kirill Kaprizov",
         "teamId": "nhl:min",
-        "value": 52
+        "value": 54
       },
       {
         "playerId": "nhl:p_8484801",
         "playerName": "Macklin Celebrini",
         "teamId": "nhl:sjs",
-        "value": 51
+        "value": 52
       }
     ],
     "goals": [
@@ -48,22 +48,22 @@
         "value": 29
       },
       {
+        "playerId": "nhl:p_8478398",
+        "playerName": "Kyle Connor",
+        "teamId": "nhl:wpg",
+        "value": 26
+      },
+      {
         "playerId": "nhl:p_8478402",
         "playerName": "Connor McDavid",
         "teamId": "nhl:edm",
         "value": 25
       },
       {
-        "playerId": "nhl:p_8478398",
-        "playerName": "Kyle Connor",
-        "teamId": "nhl:wpg",
-        "value": 25
-      },
-      {
         "playerId": "nhl:p_8478864",
         "playerName": "Kirill Kaprizov",
         "teamId": "nhl:min",
-        "value": 21
+        "value": 23
       }
     ],
     "assists": [
@@ -83,7 +83,7 @@
         "playerId": "nhl:p_8484801",
         "playerName": "Macklin Celebrini",
         "teamId": "nhl:sjs",
-        "value": 36
+        "value": 37
       },
       {
         "playerId": "nhl:p_8481605",
@@ -115,7 +115,7 @@
         "playerId": "nhl:p_8479979",
         "playerName": "Jake Oettinger",
         "teamId": "nhl:dal",
-        "value": 2.13
+        "value": 2.17
       },
       {
         "playerId": "nhl:p_8476945",
@@ -127,7 +127,7 @@
         "playerId": "nhl:p_8482661",
         "playerName": "Jesper Wallstedt",
         "teamId": "nhl:min",
-        "value": 2.27
+        "value": 2.33
       }
     ],
     "svPct": [
