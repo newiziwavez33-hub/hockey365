@@ -6,24 +6,32 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-21T16:30:00Z",
-  "status": "SCHEDULED",
+  "status": "FINISHED",
   "period": null,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "REG",
   "home": {
     "id": "khl:dragons",
     "name": "Драконы",
     "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdh/team_pics/315/original/Shanghai_Dragons_2026_500x500_NEW_(1).png",
-    "score": null,
-    "periods": [],
+    "score": 2,
+    "periods": [
+      0,
+      0,
+      2
+    ],
     "shots": null
   },
   "away": {
     "id": "khl:sochi",
     "name": "ХК Сочи",
     "logo": "https://thumbs.webcaster.pro/rec-2-13.webcaster.pro/fc/sda/team_pics/113/original/hc_sochi_2024__200x200_new.png",
-    "score": null,
-    "periods": [],
+    "score": 4,
+    "periods": [
+      1,
+      2,
+      1
+    ],
     "shots": null
   },
   "arena": null,
@@ -50,6 +58,6 @@
     "stageId": 407,
     "eventId": 3001667,
     "matchId": "902377",
-    "fetchedAt": "2026-12-21T15:28:02.725747Z"
+    "fetchedAt": "2026-12-21T22:41:44.840455Z"
   }
 }
