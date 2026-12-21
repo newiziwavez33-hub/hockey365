@@ -19,7 +19,7 @@
       "g": 8,
       "a": 31,
       "pts": 39,
-      "plusMinus": 8,
+      "plusMinus": 7,
       "pim": 4,
       "shots": 100
     }
@@ -29,6 +29,6 @@
     "provider": "NHL Web API",
     "official": true,
     "endpoint": "https://api-web.nhle.com/v1/player/8480069/landing",
-    "fetchedAt": "2026-12-21T06:15:07.517713+00:00"
+    "fetchedAt": "2026-12-21T15:28:02.453214+00:00"
   }
 }
