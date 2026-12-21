@@ -6,31 +6,72 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-21T00:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "LIVE",
+  "period": 1,
+  "clock": "04:12",
   "finishedIn": null,
   "home": {
     "id": "nhl:edm",
-    "score": null,
+    "score": 0,
     "periods": [],
-    "shots": null
+    "shots": 2
   },
   "away": {
     "id": "nhl:ana",
-    "score": null,
+    "score": 0,
     "periods": [],
-    "shots": null
+    "shots": 10
   },
   "arena": "Rogers Place",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "03:48",
+      "team": "away",
+      "playerId": "nhl:p_8481538",
+      "playerName": "Judd Caulfield",
+      "minutes": 2,
+      "reason": "interference",
+      "order": 72
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "13:51",
+      "team": "home",
+      "playerId": "nhl:p_8482703",
+      "playerName": "Colton Dach",
+      "minutes": 2,
+      "reason": "cross-checking",
+      "order": 200
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      2,
+      10
+    ],
+    "shotsOnGoal": [
+      2,
+      10
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020583/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020583/play-by-play"
+    ],
+    "fetchedAt": "2026-12-21T00:37:31.020825+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +79,6 @@
     "url": "https://www.nhl.com/gamecenter/ana-vs-edm/2026/12/20/2026020583",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/ana-vs-edm/2026/12/20/2026020583",
-    "verifiedAt": "2026-12-20T21:30:13.374085Z"
+    "verifiedAt": "2026-12-21T00:37:31.020864Z"
   }
 }

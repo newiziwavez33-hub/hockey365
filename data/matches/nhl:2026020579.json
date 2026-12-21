@@ -6,31 +6,114 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-20T23:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "LIVE",
+  "period": 2,
+  "clock": "03:09",
   "finishedIn": null,
   "home": {
     "id": "nhl:buf",
-    "score": null,
+    "score": 2,
     "periods": [],
-    "shots": null
+    "shots": 19
   },
   "away": {
     "id": "nhl:lak",
-    "score": null,
+    "score": 1,
     "periods": [],
-    "shots": null
+    "shots": 18
   },
   "arena": "KeyBank Center",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "03:43",
+      "team": "home",
+      "playerId": "nhl:p_8482659",
+      "playerName": "Josh Doan",
+      "assists": [
+        "nhl:p_8484145",
+        "nhl:p_8482073"
+      ],
+      "score": "1-0",
+      "order": 62
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "06:19",
+      "team": "home",
+      "playerId": "nhl:p_8480839",
+      "playerName": "Rasmus Dahlin",
+      "minutes": 2,
+      "reason": "holding",
+      "order": 104
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "08:17",
+      "team": "away",
+      "playerId": "nhl:p_8475692",
+      "playerName": "Mats Zuccarello",
+      "assists": [
+        "nhl:p_8475287",
+        "nhl:p_8476979"
+      ],
+      "score": "1-1",
+      "order": 126
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "12:45",
+      "team": "home",
+      "playerId": "nhl:p_8480839",
+      "playerName": "Rasmus Dahlin",
+      "assists": [
+        "nhl:p_8482671",
+        "nhl:p_8482097"
+      ],
+      "score": "2-1",
+      "order": 446
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "13:16",
+      "team": "home",
+      "playerId": "nhl:p_8480064",
+      "playerName": "Josh Norris",
+      "minutes": 2,
+      "reason": "hooking",
+      "order": 451
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      19,
+      18
+    ],
+    "shotsOnGoal": [
+      19,
+      18
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020579/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020579/play-by-play"
+    ],
+    "fetchedAt": "2026-12-21T00:37:30.771468+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +121,6 @@
     "url": "https://www.nhl.com/gamecenter/lak-vs-buf/2026/12/20/2026020579",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/lak-vs-buf/2026/12/20/2026020579",
-    "verifiedAt": "2026-12-20T21:30:13.373907Z"
+    "verifiedAt": "2026-12-21T00:37:30.771521Z"
   }
 }
