@@ -59,7 +59,7 @@
       "stageId": 407,
       "eventId": 3001663,
       "matchId": "902376",
-      "fetchedAt": "2026-12-21T00:37:32.244690Z"
+      "fetchedAt": "2026-12-21T06:15:07.785510Z"
     }
   },
   {
@@ -122,7 +122,7 @@
       "stageId": 407,
       "eventId": 3001659,
       "matchId": "902375",
-      "fetchedAt": "2026-12-21T00:37:32.244690Z"
+      "fetchedAt": "2026-12-21T06:15:07.785510Z"
     }
   },
   {
@@ -165,7 +165,7 @@
       "url": "https://www.nhl.com/gamecenter/ott-vs-chi/2026/12/20/2026020577",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/ott-vs-chi/2026/12/20/2026020577",
-      "verifiedAt": "2026-12-21T00:37:30.519651Z"
+      "verifiedAt": "2026-12-21T06:15:05.524057Z"
     }
   },
   {
@@ -230,7 +230,7 @@
       "stageId": 407,
       "eventId": 3001655,
       "matchId": "902374",
-      "fetchedAt": "2026-12-21T00:37:32.244690Z"
+      "fetchedAt": "2026-12-21T06:15:07.785510Z"
     }
   },
   {
@@ -273,7 +273,7 @@
       "url": "https://www.nhl.com/gamecenter/phi-vs-bos/2026/12/20/2026020576",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/phi-vs-bos/2026/12/20/2026020576",
-      "verifiedAt": "2026-12-21T00:37:30.519827Z"
+      "verifiedAt": "2026-12-21T06:15:05.524214Z"
     }
   },
   {
@@ -284,201 +284,31 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-20T22:00:00Z",
-    "status": "LIVE",
+    "status": "FINISHED",
     "period": 3,
-    "clock": "02:05",
-    "finishedIn": null,
+    "clock": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:det",
-      "score": 3,
+      "score": 4,
       "periods": [],
-      "shots": 27
+      "shots": null
     },
     "away": {
       "id": "nhl:tbl",
       "score": 1,
       "periods": [],
-      "shots": 22
+      "shots": null
     },
     "arena": "Little Caesars Arena",
     "officials": {
       "referees": [],
       "linesmen": []
     },
-    "events": [
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "09:41",
-        "team": "home",
-        "playerId": "nhl:p_8477429",
-        "playerName": "Andrew Copp",
-        "minutes": 2,
-        "reason": "high-sticking",
-        "order": 161
-      },
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "13:11",
-        "team": "away",
-        "playerId": "nhl:p_8479705",
-        "playerName": "Jeffrey Viel",
-        "minutes": 2,
-        "reason": "roughing",
-        "order": 210
-      },
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "15:05",
-        "team": "away",
-        "playerId": "nhl:p_8481719",
-        "playerName": "Max Crozier",
-        "minutes": 2,
-        "reason": "roughing",
-        "order": 225
-      },
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "15:05",
-        "team": "home",
-        "playerId": "nhl:p_8483464",
-        "playerName": "Marco Kasper",
-        "minutes": 2,
-        "reason": "slashing",
-        "order": 227
-      },
-      {
-        "type": "GOAL",
-        "period": 2,
-        "time": "09:41",
-        "team": "away",
-        "playerId": "nhl:p_8476453",
-        "playerName": "Nikita Kucherov",
-        "score": "0-1",
-        "order": 426
-      },
-      {
-        "type": "PENALTY",
-        "period": 2,
-        "time": "10:50",
-        "team": "away",
-        "playerId": "nhl:p_8480426",
-        "playerName": "Charle-Edouard D'Astous",
-        "minutes": 2,
-        "reason": "roughing",
-        "order": 435
-      },
-      {
-        "type": "PENALTY",
-        "period": 2,
-        "time": "10:50",
-        "team": "home",
-        "playerId": "nhl:p_8478434",
-        "playerName": "Keegan Kolesar",
-        "minutes": 2,
-        "reason": "roughing",
-        "order": 437
-      },
-      {
-        "type": "PENALTY",
-        "period": 2,
-        "time": "10:50",
-        "team": "away",
-        "playerId": "nhl:p_8480426",
-        "playerName": "Charle-Edouard D'Astous",
-        "minutes": 2,
-        "reason": "roughing",
-        "order": 439
-      },
-      {
-        "type": "GOAL",
-        "period": 2,
-        "time": "11:42",
-        "team": "home",
-        "playerId": "nhl:p_8475753",
-        "playerName": "Justin Faulk",
-        "assists": [
-          "nhl:p_8477429",
-          "nhl:p_8481523"
-        ],
-        "score": "1-1",
-        "order": 450
-      },
-      {
-        "type": "GOAL",
-        "period": 2,
-        "time": "16:37",
-        "team": "home",
-        "playerId": "nhl:p_8482762",
-        "playerName": "Simon Edvinsson",
-        "assists": [
-          "nhl:p_8481542",
-          "nhl:p_8482078"
-        ],
-        "score": "2-1",
-        "order": 511
-      },
-      {
-        "type": "PENALTY",
-        "period": 3,
-        "time": "00:55",
-        "team": "home",
-        "playerId": "nhl:p_8475753",
-        "playerName": "Justin Faulk",
-        "minutes": 2,
-        "reason": "holding",
-        "order": 567
-      },
-      {
-        "type": "PENALTY",
-        "period": 3,
-        "time": "12:36",
-        "team": "away",
-        "playerId": "nhl:p_8476878",
-        "playerName": "Zemgus Girgensons",
-        "minutes": 2,
-        "reason": "hooking",
-        "order": 732
-      },
-      {
-        "type": "GOAL",
-        "period": 3,
-        "time": "13:46",
-        "team": "home",
-        "playerId": "nhl:p_8477456",
-        "playerName": "J.T. Compher",
-        "assists": [
-          "nhl:p_8481523",
-          "nhl:p_8475753"
-        ],
-        "score": "3-1",
-        "order": 742
-      }
-    ],
+    "events": [],
     "lineups": null,
-    "stats": {
-      "shots": [
-        27,
-        22
-      ],
-      "shotsOnGoal": [
-        27,
-        22
-      ]
-    },
+    "stats": null,
     "h2h": [],
-    "source": {
-      "provider": "NHL Web API",
-      "official": true,
-      "endpoints": [
-        "https://api-web.nhle.com/v1/gamecenter/2026020578/boxscore",
-        "https://api-web.nhle.com/v1/gamecenter/2026020578/play-by-play"
-      ],
-      "fetchedAt": "2026-12-21T00:37:30.609385+00:00"
-    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -486,7 +316,7 @@
       "url": "https://www.nhl.com/gamecenter/tbl-vs-det/2026/12/20/2026020578",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/tbl-vs-det/2026/12/20/2026020578",
-      "verifiedAt": "2026-12-21T00:37:30.609463Z"
+      "verifiedAt": "2026-12-21T06:15:05.524298Z"
     }
   },
   {
@@ -497,223 +327,31 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-20T22:00:00Z",
-    "status": "LIVE",
+    "status": "FINISHED",
     "period": 3,
-    "clock": "01:14",
-    "finishedIn": null,
+    "clock": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:wpg",
-      "score": 2,
+      "score": 3,
       "periods": [],
-      "shots": 25
+      "shots": null
     },
     "away": {
       "id": "nhl:dal",
       "score": 5,
       "periods": [],
-      "shots": 37
+      "shots": null
     },
     "arena": "Canada Life Centre",
     "officials": {
       "referees": [],
       "linesmen": []
     },
-    "events": [
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "05:09",
-        "team": "away",
-        "playerId": "nhl:p_8474102",
-        "playerName": "David Perron",
-        "minutes": 2,
-        "reason": "high-sticking",
-        "order": 87
-      },
-      {
-        "type": "GOAL",
-        "period": 1,
-        "time": "09:54",
-        "team": "away",
-        "playerId": "nhl:p_8473994",
-        "playerName": "Jamie Benn",
-        "assists": [
-          "nhl:p_8481581",
-          "nhl:p_8478476"
-        ],
-        "score": "0-1",
-        "order": 144
-      },
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "11:13",
-        "team": "home",
-        "playerId": "nhl:p_8477504",
-        "playerName": "Josh Morrissey",
-        "minutes": 2,
-        "reason": "hooking",
-        "order": 162
-      },
-      {
-        "type": "GOAL",
-        "period": 1,
-        "time": "14:15",
-        "team": "away",
-        "playerId": "nhl:p_8479351",
-        "playerName": "Sam Steel",
-        "assists": [
-          "nhl:p_8480878",
-          "nhl:p_8476278"
-        ],
-        "score": "0-2",
-        "order": 190
-      },
-      {
-        "type": "PENALTY",
-        "period": 2,
-        "time": "10:31",
-        "team": "home",
-        "playerId": "nhl:p_8480145",
-        "playerName": "Neal Pionk",
-        "minutes": 2,
-        "reason": "slashing",
-        "order": 398
-      },
-      {
-        "type": "GOAL",
-        "period": 2,
-        "time": "13:25",
-        "team": "away",
-        "playerId": "nhl:p_8476278",
-        "playerName": "Colin Blackwell",
-        "assists": [
-          "nhl:p_8480878",
-          "nhl:p_8480840"
-        ],
-        "score": "0-3",
-        "order": 435
-      },
-      {
-        "type": "PENALTY",
-        "period": 2,
-        "time": "14:22",
-        "team": "home",
-        "playerId": "nhl:p_8481043",
-        "playerName": "Cole Koepke",
-        "minutes": 2,
-        "reason": "tripping",
-        "order": 447
-      },
-      {
-        "type": "PENALTY",
-        "period": 2,
-        "time": "17:18",
-        "team": "away",
-        "playerId": "nhl:p_8481581",
-        "playerName": "Thomas Harley",
-        "minutes": 2,
-        "reason": "tripping",
-        "order": 480
-      },
-      {
-        "type": "GOAL",
-        "period": 2,
-        "time": "17:31",
-        "team": "home",
-        "playerId": "nhl:p_8482149",
-        "playerName": "Cole Perfetti",
-        "assists": [
-          "nhl:p_8478398",
-          "nhl:p_8476460"
-        ],
-        "score": "1-3",
-        "order": 486
-      },
-      {
-        "type": "PENALTY",
-        "period": 3,
-        "time": "04:39",
-        "team": "home",
-        "playerId": "nhl:p_8478398",
-        "playerName": "Kyle Connor",
-        "minutes": 2,
-        "reason": "cross-checking",
-        "order": 579
-      },
-      {
-        "type": "GOAL",
-        "period": 3,
-        "time": "04:46",
-        "team": "away",
-        "playerId": "nhl:p_8473994",
-        "playerName": "Jamie Benn",
-        "assists": [
-          "nhl:p_8482740",
-          "nhl:p_8480027"
-        ],
-        "score": "1-4",
-        "order": 584
-      },
-      {
-        "type": "GOAL",
-        "period": 3,
-        "time": "05:47",
-        "team": "home",
-        "playerId": "nhl:p_8486025",
-        "playerName": "Viggo Björck",
-        "assists": [
-          "nhl:p_8480289"
-        ],
-        "score": "2-4",
-        "order": 596
-      },
-      {
-        "type": "PENALTY",
-        "period": 3,
-        "time": "11:11",
-        "team": "away",
-        "playerId": "nhl:p_8482740",
-        "playerName": "Wyatt Johnston",
-        "minutes": 2,
-        "reason": "holding",
-        "order": 662
-      },
-      {
-        "type": "GOAL",
-        "period": 3,
-        "time": "18:08",
-        "team": "away",
-        "playerId": "nhl:p_8482740",
-        "playerName": "Wyatt Johnston",
-        "assists": [
-          "nhl:p_8473994"
-        ],
-        "score": "2-5",
-        "order": 761
-      }
-    ],
+    "events": [],
     "lineups": null,
-    "stats": {
-      "shots": [
-        25,
-        37
-      ],
-      "shotsOnGoal": [
-        25,
-        37
-      ]
-    },
+    "stats": null,
     "h2h": [],
-    "source": {
-      "provider": "NHL Web API",
-      "official": true,
-      "endpoints": [
-        "https://api-web.nhle.com/v1/gamecenter/2026020580/boxscore",
-        "https://api-web.nhle.com/v1/gamecenter/2026020580/play-by-play"
-      ],
-      "fetchedAt": "2026-12-21T00:37:30.692730+00:00"
-    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -721,7 +359,7 @@
       "url": "https://www.nhl.com/gamecenter/dal-vs-wpg/2026/12/20/2026020580",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/dal-vs-wpg/2026/12/20/2026020580",
-      "verifiedAt": "2026-12-21T00:37:30.692807Z"
+      "verifiedAt": "2026-12-21T06:15:05.524363Z"
     }
   },
   {
@@ -732,114 +370,31 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-20T23:00:00Z",
-    "status": "LIVE",
-    "period": 2,
-    "clock": "03:09",
-    "finishedIn": null,
+    "status": "FINISHED",
+    "period": 3,
+    "clock": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:buf",
-      "score": 2,
+      "score": 5,
       "periods": [],
-      "shots": 19
+      "shots": null
     },
     "away": {
       "id": "nhl:lak",
-      "score": 1,
+      "score": 2,
       "periods": [],
-      "shots": 18
+      "shots": null
     },
     "arena": "KeyBank Center",
     "officials": {
       "referees": [],
       "linesmen": []
     },
-    "events": [
-      {
-        "type": "GOAL",
-        "period": 1,
-        "time": "03:43",
-        "team": "home",
-        "playerId": "nhl:p_8482659",
-        "playerName": "Josh Doan",
-        "assists": [
-          "nhl:p_8484145",
-          "nhl:p_8482073"
-        ],
-        "score": "1-0",
-        "order": 62
-      },
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "06:19",
-        "team": "home",
-        "playerId": "nhl:p_8480839",
-        "playerName": "Rasmus Dahlin",
-        "minutes": 2,
-        "reason": "holding",
-        "order": 104
-      },
-      {
-        "type": "GOAL",
-        "period": 1,
-        "time": "08:17",
-        "team": "away",
-        "playerId": "nhl:p_8475692",
-        "playerName": "Mats Zuccarello",
-        "assists": [
-          "nhl:p_8475287",
-          "nhl:p_8476979"
-        ],
-        "score": "1-1",
-        "order": 126
-      },
-      {
-        "type": "GOAL",
-        "period": 2,
-        "time": "12:45",
-        "team": "home",
-        "playerId": "nhl:p_8480839",
-        "playerName": "Rasmus Dahlin",
-        "assists": [
-          "nhl:p_8482671",
-          "nhl:p_8482097"
-        ],
-        "score": "2-1",
-        "order": 446
-      },
-      {
-        "type": "PENALTY",
-        "period": 2,
-        "time": "13:16",
-        "team": "home",
-        "playerId": "nhl:p_8480064",
-        "playerName": "Josh Norris",
-        "minutes": 2,
-        "reason": "hooking",
-        "order": 451
-      }
-    ],
+    "events": [],
     "lineups": null,
-    "stats": {
-      "shots": [
-        19,
-        18
-      ],
-      "shotsOnGoal": [
-        19,
-        18
-      ]
-    },
+    "stats": null,
     "h2h": [],
-    "source": {
-      "provider": "NHL Web API",
-      "official": true,
-      "endpoints": [
-        "https://api-web.nhle.com/v1/gamecenter/2026020579/boxscore",
-        "https://api-web.nhle.com/v1/gamecenter/2026020579/play-by-play"
-      ],
-      "fetchedAt": "2026-12-21T00:37:30.771468+00:00"
-    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -847,7 +402,7 @@
       "url": "https://www.nhl.com/gamecenter/lak-vs-buf/2026/12/20/2026020579",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/lak-vs-buf/2026/12/20/2026020579",
-      "verifiedAt": "2026-12-21T00:37:30.771521Z"
+      "verifiedAt": "2026-12-21T06:15:05.524428Z"
     }
   },
   {
@@ -858,75 +413,31 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-21T00:00:00Z",
-    "status": "LIVE",
-    "period": 1,
-    "clock": "04:05",
-    "finishedIn": null,
+    "status": "FINISHED",
+    "period": 3,
+    "clock": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:njd",
-      "score": 1,
+      "score": 2,
       "periods": [],
-      "shots": 4
+      "shots": null
     },
     "away": {
       "id": "nhl:nsh",
-      "score": 0,
+      "score": 3,
       "periods": [],
-      "shots": 6
+      "shots": null
     },
     "arena": "Prudential Center",
     "officials": {
       "referees": [],
       "linesmen": []
     },
-    "events": [
-      {
-        "type": "GOAL",
-        "period": 1,
-        "time": "04:10",
-        "team": "home",
-        "playerId": "nhl:p_8478414",
-        "playerName": "Timo Meier",
-        "assists": [
-          "nhl:p_8481559",
-          "nhl:p_8480990"
-        ],
-        "score": "1-0",
-        "order": 66
-      },
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "15:55",
-        "team": "home",
-        "playerId": "nhl:p_8480990",
-        "playerName": "Declan Chisholm",
-        "minutes": 2,
-        "reason": "minor",
-        "order": 203
-      }
-    ],
+    "events": [],
     "lineups": null,
-    "stats": {
-      "shots": [
-        4,
-        6
-      ],
-      "shotsOnGoal": [
-        4,
-        6
-      ]
-    },
+    "stats": null,
     "h2h": [],
-    "source": {
-      "provider": "NHL Web API",
-      "official": true,
-      "endpoints": [
-        "https://api-web.nhle.com/v1/gamecenter/2026020581/boxscore",
-        "https://api-web.nhle.com/v1/gamecenter/2026020581/play-by-play"
-      ],
-      "fetchedAt": "2026-12-21T00:37:30.849674+00:00"
-    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -934,7 +445,7 @@
       "url": "https://www.nhl.com/gamecenter/nsh-vs-njd/2026/12/20/2026020581",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/nsh-vs-njd/2026/12/20/2026020581",
-      "verifiedAt": "2026-12-21T00:37:30.849709Z"
+      "verifiedAt": "2026-12-21T06:15:05.524485Z"
     }
   },
   {
@@ -945,75 +456,31 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-21T00:00:00Z",
-    "status": "LIVE",
-    "period": 1,
-    "clock": "04:51",
-    "finishedIn": null,
+    "status": "FINISHED",
+    "period": 4,
+    "clock": null,
+    "finishedIn": "OT",
     "home": {
       "id": "nhl:nyi",
-      "score": 0,
+      "score": 4,
       "periods": [],
-      "shots": 8
+      "shots": null
     },
     "away": {
       "id": "nhl:nyr",
-      "score": 1,
+      "score": 3,
       "periods": [],
-      "shots": 6
+      "shots": null
     },
     "arena": "UBS Arena",
     "officials": {
       "referees": [],
       "linesmen": []
     },
-    "events": [
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "01:13",
-        "team": "away",
-        "playerId": "nhl:p_8477969",
-        "playerName": "Marcus Pettersson",
-        "minutes": 2,
-        "reason": "delaying-game-puck-over-glass",
-        "order": 29
-      },
-      {
-        "type": "GOAL",
-        "period": 1,
-        "time": "04:11",
-        "team": "away",
-        "playerId": "nhl:p_8484210",
-        "playerName": "Gabe Perreault",
-        "assists": [
-          "nhl:p_8477969",
-          "nhl:p_8482666"
-        ],
-        "score": "0-1",
-        "order": 75
-      }
-    ],
+    "events": [],
     "lineups": null,
-    "stats": {
-      "shots": [
-        8,
-        6
-      ],
-      "shotsOnGoal": [
-        8,
-        6
-      ]
-    },
+    "stats": null,
     "h2h": [],
-    "source": {
-      "provider": "NHL Web API",
-      "official": true,
-      "endpoints": [
-        "https://api-web.nhle.com/v1/gamecenter/2026020582/boxscore",
-        "https://api-web.nhle.com/v1/gamecenter/2026020582/play-by-play"
-      ],
-      "fetchedAt": "2026-12-21T00:37:30.942207+00:00"
-    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -1021,7 +488,7 @@
       "url": "https://www.nhl.com/gamecenter/nyr-vs-nyi/2026/12/20/2026020582",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/nyr-vs-nyi/2026/12/20/2026020582",
-      "verifiedAt": "2026-12-21T00:37:30.942245Z"
+      "verifiedAt": "2026-12-21T06:15:05.524544Z"
     }
   },
   {
@@ -1032,72 +499,31 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-21T00:00:00Z",
-    "status": "LIVE",
-    "period": 1,
-    "clock": "04:12",
-    "finishedIn": null,
+    "status": "FINISHED",
+    "period": 3,
+    "clock": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:edm",
-      "score": 0,
+      "score": 3,
       "periods": [],
-      "shots": 2
+      "shots": null
     },
     "away": {
       "id": "nhl:ana",
-      "score": 0,
+      "score": 2,
       "periods": [],
-      "shots": 10
+      "shots": null
     },
     "arena": "Rogers Place",
     "officials": {
       "referees": [],
       "linesmen": []
     },
-    "events": [
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "03:48",
-        "team": "away",
-        "playerId": "nhl:p_8481538",
-        "playerName": "Judd Caulfield",
-        "minutes": 2,
-        "reason": "interference",
-        "order": 72
-      },
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "13:51",
-        "team": "home",
-        "playerId": "nhl:p_8482703",
-        "playerName": "Colton Dach",
-        "minutes": 2,
-        "reason": "cross-checking",
-        "order": 200
-      }
-    ],
+    "events": [],
     "lineups": null,
-    "stats": {
-      "shots": [
-        2,
-        10
-      ],
-      "shotsOnGoal": [
-        2,
-        10
-      ]
-    },
+    "stats": null,
     "h2h": [],
-    "source": {
-      "provider": "NHL Web API",
-      "official": true,
-      "endpoints": [
-        "https://api-web.nhle.com/v1/gamecenter/2026020583/boxscore",
-        "https://api-web.nhle.com/v1/gamecenter/2026020583/play-by-play"
-      ],
-      "fetchedAt": "2026-12-21T00:37:31.020825+00:00"
-    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -1105,7 +531,7 @@
       "url": "https://www.nhl.com/gamecenter/ana-vs-edm/2026/12/20/2026020583",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/ana-vs-edm/2026/12/20/2026020583",
-      "verifiedAt": "2026-12-21T00:37:31.020864Z"
+      "verifiedAt": "2026-12-21T06:15:05.524599Z"
     }
   },
   {
@@ -1116,19 +542,19 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-21T01:00:00Z",
-    "status": "SCHEDULED",
-    "period": null,
+    "status": "FINISHED",
+    "period": 4,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "OT",
     "home": {
       "id": "nhl:col",
-      "score": null,
+      "score": 5,
       "periods": [],
       "shots": null
     },
     "away": {
       "id": "nhl:sea",
-      "score": null,
+      "score": 4,
       "periods": [],
       "shots": null
     },
@@ -1148,7 +574,7 @@
       "url": "https://www.nhl.com/gamecenter/sea-vs-col/2026/12/20/2026020584",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/sea-vs-col/2026/12/20/2026020584",
-      "verifiedAt": "2026-12-21T00:37:31.021008Z"
+      "verifiedAt": "2026-12-21T06:15:05.524655Z"
     }
   }
 ]
