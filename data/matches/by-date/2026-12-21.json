@@ -59,7 +59,7 @@
       "stageId": 407,
       "eventId": 3001671,
       "matchId": "902378",
-      "fetchedAt": "2026-12-21T22:41:44.840455Z"
+      "fetchedAt": "2026-12-22T10:39:55.517847Z"
     }
   },
   {
@@ -122,7 +122,7 @@
       "stageId": 407,
       "eventId": 3001675,
       "matchId": "902379",
-      "fetchedAt": "2026-12-21T22:41:44.840455Z"
+      "fetchedAt": "2026-12-22T10:39:55.517847Z"
     }
   },
   {
@@ -185,7 +185,7 @@
       "stageId": 407,
       "eventId": 3001667,
       "matchId": "902377",
-      "fetchedAt": "2026-12-21T22:41:44.840455Z"
+      "fetchedAt": "2026-12-22T10:39:55.517847Z"
     }
   },
   {
@@ -228,7 +228,7 @@
       "url": "https://www.nhl.com/gamecenter/wsh-vs-tor/2026/12/21/2026020585",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/wsh-vs-tor/2026/12/21/2026020585",
-      "verifiedAt": "2026-12-22T03:30:19.045479Z"
+      "verifiedAt": "2026-12-22T10:39:54.146331Z"
     }
   },
   {
@@ -271,7 +271,7 @@
       "url": "https://www.nhl.com/gamecenter/stl-vs-fla/2026/12/21/2026020586",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/stl-vs-fla/2026/12/21/2026020586",
-      "verifiedAt": "2026-12-22T03:30:19.045697Z"
+      "verifiedAt": "2026-12-22T10:39:54.146687Z"
     }
   },
   {
@@ -314,7 +314,7 @@
       "url": "https://www.nhl.com/gamecenter/cbj-vs-phi/2026/12/21/2026020587",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/cbj-vs-phi/2026/12/21/2026020587",
-      "verifiedAt": "2026-12-22T03:30:19.045892Z"
+      "verifiedAt": "2026-12-22T10:39:54.146949Z"
     }
   },
   {
@@ -325,118 +325,31 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-22T02:00:00Z",
-    "status": "LIVE",
-    "period": 2,
-    "clock": "07:08",
-    "finishedIn": null,
+    "status": "FINISHED",
+    "period": 3,
+    "clock": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:van",
-      "score": 2,
+      "score": 5,
       "periods": [],
-      "shots": 14
+      "shots": null
     },
     "away": {
       "id": "nhl:uta",
-      "score": 0,
+      "score": 1,
       "periods": [],
-      "shots": 15
+      "shots": null
     },
     "arena": "Rogers Arena",
     "officials": {
       "referees": [],
       "linesmen": []
     },
-    "events": [
-      {
-        "type": "GOAL",
-        "period": 1,
-        "time": "07:52",
-        "team": "home",
-        "playerId": "nhl:p_8484901",
-        "playerName": "Jacob Quillan",
-        "score": "1-0",
-        "order": 105
-      },
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "20:00",
-        "team": "away",
-        "playerId": "nhl:p_8478507",
-        "playerName": "John Marino",
-        "minutes": 2,
-        "reason": "slashing",
-        "order": 270
-      },
-      {
-        "type": "PENALTY",
-        "period": 1,
-        "time": "20:00",
-        "team": "home",
-        "playerId": "nhl:p_8481024",
-        "playerName": "Linus Karlsson",
-        "minutes": 2,
-        "reason": "embellishment",
-        "order": 272
-      },
-      {
-        "type": "PENALTY",
-        "period": 2,
-        "time": "03:04",
-        "team": "home",
-        "playerId": "nhl:p_8481133",
-        "playerName": "Cole Reinhardt",
-        "minutes": 2,
-        "reason": "high-sticking",
-        "order": 325
-      },
-      {
-        "type": "GOAL",
-        "period": 2,
-        "time": "05:46",
-        "team": "home",
-        "playerId": "nhl:p_8478444",
-        "playerName": "Brock Boeser",
-        "assists": [
-          "nhl:p_8484240",
-          "nhl:p_8483499"
-        ],
-        "score": "2-0",
-        "order": 353
-      },
-      {
-        "type": "PENALTY",
-        "period": 2,
-        "time": "11:43",
-        "team": "home",
-        "playerId": "nhl:p_8479425",
-        "playerName": "Filip Hronek",
-        "minutes": 2,
-        "reason": "holding",
-        "order": 429
-      }
-    ],
+    "events": [],
     "lineups": null,
-    "stats": {
-      "shots": [
-        14,
-        15
-      ],
-      "shotsOnGoal": [
-        14,
-        15
-      ]
-    },
+    "stats": null,
     "h2h": [],
-    "source": {
-      "provider": "NHL Web API",
-      "official": true,
-      "endpoints": [
-        "https://api-web.nhle.com/v1/gamecenter/2026020588/boxscore",
-        "https://api-web.nhle.com/v1/gamecenter/2026020588/play-by-play"
-      ],
-      "fetchedAt": "2026-12-22T03:30:19.127441+00:00"
-    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -444,7 +357,7 @@
       "url": "https://www.nhl.com/gamecenter/uta-vs-van/2026/12/21/2026020588",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/uta-vs-van/2026/12/21/2026020588",
-      "verifiedAt": "2026-12-22T03:30:19.127529Z"
+      "verifiedAt": "2026-12-22T10:39:54.147068Z"
     }
   },
   {
@@ -455,92 +368,31 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-22T03:00:00Z",
-    "status": "LIVE",
-    "period": 1,
-    "clock": "05:31",
-    "finishedIn": null,
+    "status": "FINISHED",
+    "period": 3,
+    "clock": null,
+    "finishedIn": "REG",
     "home": {
       "id": "nhl:vgk",
-      "score": 3,
+      "score": 4,
       "periods": [],
-      "shots": 12
+      "shots": null
     },
     "away": {
       "id": "nhl:car",
-      "score": 0,
+      "score": 1,
       "periods": [],
-      "shots": 10
+      "shots": null
     },
     "arena": "T-Mobile Arena",
     "officials": {
       "referees": [],
       "linesmen": []
     },
-    "events": [
-      {
-        "type": "GOAL",
-        "period": 1,
-        "time": "02:06",
-        "team": "home",
-        "playerId": "nhl:p_8478483",
-        "playerName": "Mitch Marner",
-        "assists": [
-          "nhl:p_8484803",
-          "nhl:p_8476448"
-        ],
-        "score": "1-0",
-        "order": 44
-      },
-      {
-        "type": "GOAL",
-        "period": 1,
-        "time": "07:59",
-        "team": "home",
-        "playerId": "nhl:p_8475913",
-        "playerName": "Mark Stone",
-        "assists": [
-          "nhl:p_8477964",
-          "nhl:p_8478403"
-        ],
-        "score": "2-0",
-        "order": 132
-      },
-      {
-        "type": "GOAL",
-        "period": 1,
-        "time": "09:53",
-        "team": "home",
-        "playerId": "nhl:p_8483890",
-        "playerName": "Braeden Bowman",
-        "assists": [
-          "nhl:p_8481534",
-          "nhl:p_8475343"
-        ],
-        "score": "3-0",
-        "order": 154
-      }
-    ],
+    "events": [],
     "lineups": null,
-    "stats": {
-      "shots": [
-        12,
-        10
-      ],
-      "shotsOnGoal": [
-        12,
-        10
-      ]
-    },
+    "stats": null,
     "h2h": [],
-    "source": {
-      "provider": "NHL Web API",
-      "official": true,
-      "endpoints": [
-        "https://api-web.nhle.com/v1/gamecenter/2026020589/boxscore",
-        "https://api-web.nhle.com/v1/gamecenter/2026020589/play-by-play"
-      ],
-      "fetchedAt": "2026-12-22T03:30:19.227122+00:00"
-    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -548,7 +400,7 @@
       "url": "https://www.nhl.com/gamecenter/car-vs-vgk/2026/12/21/2026020589",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/car-vs-vgk/2026/12/21/2026020589",
-      "verifiedAt": "2026-12-22T03:30:19.227192Z"
+      "verifiedAt": "2026-12-22T10:39:54.147154Z"
     }
   }
 ]
