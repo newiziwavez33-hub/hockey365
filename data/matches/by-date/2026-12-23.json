@@ -7,24 +7,34 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-23T12:30:00Z",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "period": null,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "OT",
     "home": {
       "id": "khl:sibir",
       "name": "Сибирь",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/24/original/sibir_rus__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 2,
+      "periods": [
+        0,
+        1,
+        0,
+        1
+      ],
       "shots": null
     },
     "away": {
       "id": "khl:admiral",
       "name": "Адмирал",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdg/team_pics/61/original/admiral_2024_200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 1,
+      "periods": [
+        0,
+        0,
+        1,
+        0
+      ],
       "shots": null
     },
     "arena": null,
@@ -51,7 +61,7 @@
       "stageId": 407,
       "eventId": 3001691,
       "matchId": "902383",
-      "fetchedAt": "2026-12-23T09:06:10.951557Z"
+      "fetchedAt": "2026-12-23T16:29:42.063078Z"
     }
   },
   {
@@ -62,24 +72,32 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-23T14:00:00Z",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "period": null,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "khl:metallurg-mg",
       "name": "Металлург Мг",
       "logo": "https://thumbs.webcaster.pro/rec-2-4.webcaster.pro/fc/sdc/team_pics/30/original/metallurg_mg_2020__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 4,
+      "periods": [
+        1,
+        1,
+        2
+      ],
       "shots": null
     },
     "away": {
       "id": "khl:traktor",
       "name": "Трактор",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdb/team_pics/28/original/traktor_2020__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 6,
+      "periods": [
+        3,
+        0,
+        3
+      ],
       "shots": null
     },
     "arena": null,
@@ -106,7 +124,7 @@
       "stageId": 407,
       "eventId": 3001699,
       "matchId": "902385",
-      "fetchedAt": "2026-12-23T09:06:10.951557Z"
+      "fetchedAt": "2026-12-23T16:29:42.063078Z"
     }
   },
   {
@@ -117,24 +135,32 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-23T14:00:00Z",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "period": null,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "khl:barys",
       "name": "Барыс",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/46/original/barys_2022_head_only__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 0,
+      "periods": [
+        0,
+        0,
+        0
+      ],
       "shots": null
     },
     "away": {
       "id": "khl:ak-bars",
       "name": "Ак Барс",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/40/original/ak_bars_2022__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 2,
+      "periods": [
+        0,
+        1,
+        1
+      ],
       "shots": null
     },
     "arena": null,
@@ -161,7 +187,7 @@
       "stageId": 407,
       "eventId": 3001707,
       "matchId": "902387",
-      "fetchedAt": "2026-12-23T09:06:10.951557Z"
+      "fetchedAt": "2026-12-23T16:29:42.063078Z"
     }
   },
   {
@@ -172,24 +198,28 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-23T16:00:00Z",
-    "status": "SCHEDULED",
-    "period": null,
+    "status": "LIVE",
+    "period": 1,
     "clock": null,
     "finishedIn": null,
     "home": {
       "id": "khl:severstal",
       "name": "Северсталь",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/42/original/severstal_2021__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 0,
+      "periods": [
+        0
+      ],
       "shots": null
     },
     "away": {
       "id": "khl:avangard",
       "name": "Авангард",
       "logo": "https://thumbs.webcaster.pro/rec-2-2.webcaster.pro/fc/sdh/team_pics/10/original/Avangard_2026_500x500_NEW.png",
-      "score": null,
-      "periods": [],
+      "score": 0,
+      "periods": [
+        0
+      ],
       "shots": null
     },
     "arena": null,
@@ -216,7 +246,7 @@
       "stageId": 407,
       "eventId": 3001711,
       "matchId": "902388",
-      "fetchedAt": "2026-12-23T09:06:10.951557Z"
+      "fetchedAt": "2026-12-23T16:29:42.063078Z"
     }
   },
   {
@@ -227,24 +257,28 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-23T16:10:00Z",
-    "status": "SCHEDULED",
-    "period": null,
+    "status": "LIVE",
+    "period": 1,
     "clock": null,
     "finishedIn": null,
     "home": {
       "id": "khl:dynamo-mns",
       "name": "Динамо Мн",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 2,
+      "periods": [
+        2
+      ],
       "shots": null
     },
     "away": {
       "id": "khl:sochi",
       "name": "ХК Сочи",
       "logo": "https://thumbs.webcaster.pro/rec-2-13.webcaster.pro/fc/sda/team_pics/113/original/hc_sochi_2024__200x200_new.png",
-      "score": null,
-      "periods": [],
+      "score": 0,
+      "periods": [
+        0
+      ],
       "shots": null
     },
     "arena": null,
@@ -271,7 +305,7 @@
       "stageId": 407,
       "eventId": 3001703,
       "matchId": "902386",
-      "fetchedAt": "2026-12-23T09:06:10.951557Z"
+      "fetchedAt": "2026-12-23T16:29:42.063078Z"
     }
   },
   {
@@ -324,7 +358,7 @@
       "stageId": 407,
       "eventId": 3001695,
       "matchId": "902384",
-      "fetchedAt": "2026-12-23T09:06:10.951557Z"
+      "fetchedAt": "2026-12-23T16:29:42.063078Z"
     }
   }
 ]
