@@ -6,110 +6,31 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-23T01:00:00Z",
-  "status": "INTERMISSION",
-  "period": 2,
-  "clock": "15:05",
-  "finishedIn": null,
+  "status": "FINISHED",
+  "period": 5,
+  "clock": null,
+  "finishedIn": "SO",
   "home": {
     "id": "nhl:nsh",
-    "score": 1,
+    "score": 2,
     "periods": [],
-    "shots": 18
+    "shots": null
   },
   "away": {
     "id": "nhl:wpg",
-    "score": 2,
+    "score": 3,
     "periods": [],
-    "shots": 31
+    "shots": null
   },
   "arena": "Bridgestone Arena",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [
-    {
-      "type": "PENALTY",
-      "period": 1,
-      "time": "03:08",
-      "team": "home",
-      "playerId": "nhl:p_8481726",
-      "playerName": "Adam Edstrom",
-      "minutes": 2,
-      "reason": "high-sticking",
-      "order": 56
-    },
-    {
-      "type": "GOAL",
-      "period": 1,
-      "time": "03:55",
-      "team": "away",
-      "playerId": "nhl:p_8478398",
-      "playerName": "Kyle Connor",
-      "assists": [
-        "nhl:p_8477504",
-        "nhl:p_8476460"
-      ],
-      "score": "0-1",
-      "order": 64
-    },
-    {
-      "type": "PENALTY",
-      "period": 1,
-      "time": "18:22",
-      "team": "away",
-      "playerId": "nhl:p_8477938",
-      "playerName": "Haydn Fleury",
-      "minutes": 2,
-      "reason": "interference",
-      "order": 248
-    },
-    {
-      "type": "GOAL",
-      "period": 2,
-      "time": "18:32",
-      "team": "away",
-      "playerId": "nhl:p_8480289",
-      "playerName": "Morgan Barron",
-      "assists": [
-        "nhl:p_8480014",
-        "nhl:p_8482149"
-      ],
-      "score": "0-2",
-      "order": 504
-    },
-    {
-      "type": "GOAL",
-      "period": 2,
-      "time": "19:31",
-      "team": "home",
-      "playerId": "nhl:p_8475158",
-      "playerName": "Ryan O'Reilly",
-      "score": "1-2",
-      "order": 516
-    }
-  ],
+  "events": [],
   "lineups": null,
-  "stats": {
-    "shots": [
-      18,
-      31
-    ],
-    "shotsOnGoal": [
-      18,
-      31
-    ]
-  },
+  "stats": null,
   "h2h": [],
-  "source": {
-    "provider": "NHL Web API",
-    "official": true,
-    "endpoints": [
-      "https://api-web.nhle.com/v1/gamecenter/2026020596/boxscore",
-      "https://api-web.nhle.com/v1/gamecenter/2026020596/play-by-play"
-    ],
-    "fetchedAt": "2026-12-23T02:41:30.005900+00:00"
-  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -117,6 +38,6 @@
     "url": "https://www.nhl.com/gamecenter/wpg-vs-nsh/2026/12/22/2026020596",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/wpg-vs-nsh/2026/12/22/2026020596",
-    "verifiedAt": "2026-12-23T02:41:30.005991Z"
+    "verifiedAt": "2026-12-23T09:06:09.299448Z"
   }
 }

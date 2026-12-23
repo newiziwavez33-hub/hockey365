@@ -25,13 +25,13 @@
         "playerId": "nhl:p_8478864",
         "playerName": "Kirill Kaprizov",
         "teamId": "nhl:min",
-        "value": 54
+        "value": 55
       },
       {
         "playerId": "nhl:p_8484801",
         "playerName": "Macklin Celebrini",
         "teamId": "nhl:sjs",
-        "value": 52
+        "value": 54
       }
     ],
     "goals": [
@@ -45,18 +45,18 @@
         "playerId": "nhl:p_8483445",
         "playerName": "Cutter Gauthier",
         "teamId": "nhl:ana",
-        "value": 29
-      },
-      {
-        "playerId": "nhl:p_8478402",
-        "playerName": "Connor McDavid",
-        "teamId": "nhl:edm",
-        "value": 26
+        "value": 31
       },
       {
         "playerId": "nhl:p_8478398",
         "playerName": "Kyle Connor",
         "teamId": "nhl:wpg",
+        "value": 27
+      },
+      {
+        "playerId": "nhl:p_8478402",
+        "playerName": "Connor McDavid",
+        "teamId": "nhl:edm",
         "value": 26
       },
       {
@@ -83,7 +83,7 @@
         "playerId": "nhl:p_8484801",
         "playerName": "Macklin Celebrini",
         "teamId": "nhl:sjs",
-        "value": 37
+        "value": 38
       },
       {
         "playerId": "nhl:p_8481605",
@@ -115,19 +115,19 @@
         "playerId": "nhl:p_8479979",
         "playerName": "Jake Oettinger",
         "teamId": "nhl:dal",
-        "value": 2.17
+        "value": 2.16
       },
       {
         "playerId": "nhl:p_8476945",
         "playerName": "Connor Hellebuyck",
         "teamId": "nhl:njd",
-        "value": 2.28
+        "value": 2.33
       },
       {
-        "playerId": "nhl:p_8482661",
-        "playerName": "Jesper Wallstedt",
-        "teamId": "nhl:min",
-        "value": 2.33
+        "playerId": "nhl:p_8480981",
+        "playerName": "Joel Hofer",
+        "teamId": "nhl:stl",
+        "value": 2.35
       }
     ],
     "svPct": [
@@ -136,6 +136,12 @@
         "playerName": "Linus Ullmark",
         "teamId": "nhl:ott",
         "value": 0.928
+      },
+      {
+        "playerId": "nhl:p_8480981",
+        "playerName": "Joel Hofer",
+        "teamId": "nhl:stl",
+        "value": 0.92
       },
       {
         "playerId": "nhl:p_8480022",
@@ -147,12 +153,6 @@
         "playerId": "nhl:p_8478009",
         "playerName": "Ilya Sorokin",
         "teamId": "nhl:nyi",
-        "value": 0.918
-      },
-      {
-        "playerId": "nhl:p_8480981",
-        "playerName": "Joel Hofer",
-        "teamId": "nhl:stl",
         "value": 0.918
       },
       {
