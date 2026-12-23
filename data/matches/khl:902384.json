@@ -6,22 +6,32 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-23T16:30:00Z",
-  "status": "SCHEDULED",
+  "status": "FINISHED",
   "period": null,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "OT",
   "home": {
     "id": "khl:neftekhimik",
     "name": "Нефтехимик",
-    "score": null,
-    "periods": [],
+    "score": 2,
+    "periods": [
+      1,
+      0,
+      0,
+      1
+    ],
     "shots": null
   },
   "away": {
     "id": "khl:salavat-yulaev",
     "name": "Салават Юлаев",
-    "score": null,
-    "periods": [],
+    "score": 1,
+    "periods": [
+      0,
+      0,
+      1,
+      0
+    ],
     "shots": null
   },
   "arena": null,
@@ -48,6 +58,6 @@
     "stageId": 407,
     "eventId": 3001695,
     "matchId": "902384",
-    "fetchedAt": "2026-12-23T16:29:42.063078Z"
+    "fetchedAt": "2026-12-23T21:27:16.119822Z"
   }
 }
