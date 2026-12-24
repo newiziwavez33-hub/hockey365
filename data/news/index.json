@@ -1,6 +1,79 @@
 {
   "news": [
     {
+      "id": "news-6752398",
+      "slug": "insajder-nhl-podelilsya-informaciej-o-buduschem-kucherova-v-tampe",
+      "title": "Инсайдер НХЛ поделился информацией о будущем Кучерова в «Тампе»",
+      "summary": "Большинство генеральных менеджеров клубов НХЛ полагают, что российский нападающий «Тампа-Бэй Лайтнинг» Никита Кучеров проверит рынок свободных агентов предстоящим летом.",
+      "content": "Большинство генеральных менеджеров клубов НХЛ полагают, что российский нападающий «Тампа-Бэй Лайтнинг» Никита Кучеров проверит рынок свободных агентов предстоящим летом.",
+      "image": "https://img.championat.com/news/big/v/i/insajder-nhl-podelilsya-informaciej-o-buduschem-kucherova-v-tampe_179807519932928585.jpg",
+      "publishedAt": "2026-12-24T01:20:00Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6752398-insajder-nhl-podelilsya-informaciej-o-buduschem-kucherova-v-tampe.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Тампа-Бэй Лайтнинг",
+        "Никита Кучеров"
+      ],
+      "relatedTeamIds": [
+        "nhl:tbl"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8476453"
+      ]
+    },
+    {
+      "id": "news-6752376",
+      "slug": "vladelec-karoliny-iz-nhl-povzdoril-s-vladelcem-indiany-na-zasedanii-nba",
+      "title": "Владелец «Каролины» из НХЛ повздорил с владельцем «Индианы» на заседании НБА",
+      "summary": "Между владельцем «Портленд Трэйл Блэйзерс» Томом Дандоном и владельцем «Индианы Пэйсерс» Хербом Саймоном произошла перепалка на заседании совета управляющих НБА.",
+      "content": "Между владельцем «Портленд Трэйл Блэйзерс» Томом Дандоном и владельцем «Индианы Пэйсерс» Хербом Саймоном произошла перепалка на заседании совета управляющих НБА.",
+      "image": "https://img.championat.com/news/big/v/c/vladelec-karoliny-iz-nhl-povzdoril-s-vladelcem-indiany-na-zasedanii-nba_17980694662141050716.jpg",
+      "publishedAt": "2026-12-23T23:44:27Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/basketball/news-6752376-vladelec-karoliny-iz-nhl-povzdoril-s-vladelcem-indiany-na-zasedanii-nba.html",
+      "tags": [
+        "Баскетбол",
+        "НБА",
+        "Хоккей",
+        "НХЛ",
+        "Каролина Харрикейнз",
+        "Портленд Трэйл Блэйзерс",
+        "Индиана Пэйсерс",
+        "Том Дандон"
+      ],
+      "relatedTeamIds": [
+        "nhl:car"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6752352",
+      "slug": "forvard-toronto-ob-ovechkine-prosto-neveroyatnyj-chelovek",
+      "title": "Форвард «Торонто» — об Овечкине: просто невероятный человек",
+      "summary": "Нападающий «Торонто Мэйпл Лифс» Брэндон Дьюхейм высказался о форварде «Вашингтон Кэпиталз» Александре Овечкине.",
+      "content": "Нападающий «Торонто Мэйпл Лифс» Брэндон Дьюхейм высказался о форварде «Вашингтон Кэпиталз» Александре Овечкине.",
+      "image": "https://img.championat.com/news/big/b/i/forvard-toronto-ob-ovechkine-prosto-neveroyatnyj-chelovek_17980652931044523814.jpg",
+      "publishedAt": "2026-12-23T22:34:54Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6752352-forvard-toronto-ob-ovechkine-prosto-neveroyatnyj-chelovek.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Вашингтон Кэпиталз",
+        "Александр Овечкин",
+        "Торонто Мэйпл Лифс"
+      ],
+      "relatedTeamIds": [
+        "nhl:tor",
+        "nhl:wsh"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8471214"
+      ]
+    },
+    {
       "id": "news-6752276",
       "slug": "rezultaty-matchej-mhl-na-23-dekabrya-2026-goda",
       "title": "Результаты матчей МХЛ на 23 декабря 2026 года",
@@ -696,68 +769,6 @@
       "relatedTeamIds": [
         "khl:dynamo-msk"
       ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6751938",
-      "slug": "sibir-admiral-rezultat-matcha-23-dekabrya-2026-goda-schet-2-1-ot-regulyarnyj-chempionat-khl-2026-2027",
-      "title": "«Сибирь» дома нанесла «Адмиралу» четвёртое поражение кряду",
-      "summary": "Сегодня, 23 декабря, в Новосибирске на стадионе «Сибирь-Арена» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местная «Сибирь» принимала «Адмирал» из Владивостока.",
-      "content": "Сегодня, 23 декабря, в Новосибирске на стадионе «Сибирь-Арена» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором местная «Сибирь» принимала «Адмирал» из Владивостока.",
-      "image": "https://img.championat.com/news/big/m/l/sibir-doma-nanesla-admiralu-chetvyortoe-porazhenie-kryadu_17980364821788166471.jpg",
-      "publishedAt": "2026-12-23T14:53:58Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6751938-sibir-admiral-rezultat-matcha-23-dekabrya-2026-goda-schet-2-1-ot-regulyarnyj-chempionat-khl-2026-2027.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Видео",
-        "Сибирь",
-        "Адмирал"
-      ],
-      "relatedTeamIds": [
-        "khl:admiral",
-        "khl:sibir"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6751962",
-      "slug": "u-nego-ochen-tyazhyolaya-igrovaya-sistema-sushinskij-o-stile-raboty-andreya-razina",
-      "title": "«У него очень тяжёлая игровая система». Сушинский — о стиле работы Андрея Разина",
-      "summary": "Чемпион мира Максим Сушинский высказался о стиле работы главного тренера СКА Андрея Разина.",
-      "content": "Чемпион мира Максим Сушинский высказался о стиле работы главного тренера СКА Андрея Разина.",
-      "image": "https://img.championat.com/news/big/a/v/u-nego-ochen-tyazhyolaya-igrovaya-sistema-sushinskij-o-stile-raboty-andreya-razina_1798036767477670596.jpg",
-      "publishedAt": "2026-12-23T14:39:35Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6751962-u-nego-ochen-tyazhyolaya-igrovaya-sistema-sushinskij-o-stile-raboty-andreya-razina.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "СКА",
-        "Андрей Разин",
-        "Максим Сушинский"
-      ],
-      "relatedTeamIds": [
-        "khl:ska"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6751914",
-      "slug": "khl-zapustila-hokkejnye-kvizy-ko-dnyu-hokkeya",
-      "title": "КХЛ запустила хоккейные квизы ко Дню хоккея",
-      "summary": "22 декабря, в День хоккея, Континентальная хоккейная лига и образовательная платформа Сферум запустили серию из четырёх квизов для школьников и студентов колледжей.",
-      "content": "22 декабря, в День хоккея, Континентальная хоккейная лига и образовательная платформа Сферум запустили серию из четырёх квизов для школьников и студентов колледжей.",
-      "image": "https://img.championat.com/news/big/j/y/khl-zapustila-hokkejnye-kvizy-ko-dnyu-hokkeya_1798035047140068061.jpg",
-      "publishedAt": "2026-12-23T14:15:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6751914-khl-zapustila-hokkejnye-kvizy-ko-dnyu-hokkeya.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ"
-      ],
-      "relatedTeamIds": [],
       "relatedPlayerIds": []
     }
   ]
