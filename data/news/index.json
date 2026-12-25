@@ -1,11 +1,197 @@
 {
   "news": [
     {
+      "id": "news-6754762",
+      "slug": "rezultaty-matchej-mhl-na-25-dekabrya-2026-goda",
+      "title": "Результаты матчей МХЛ на 25 декабря 2026 года",
+      "summary": "Сегодня, 25 декабря, прошли два матча OLIMPBET Молодёжной хоккейной лиги.",
+      "content": "Сегодня, 25 декабря, прошли два матча OLIMPBET Молодёжной хоккейной лиги.",
+      "image": "assets/images/hero_banner.jpg",
+      "publishedAt": "2026-12-25T20:56:00Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6754762-rezultaty-matchej-mhl-na-25-dekabrya-2026-goda.html",
+      "tags": [
+        "Хоккей",
+        "МХЛ",
+        "МХК Толпар",
+        "МХК Алмаз",
+        "МХК Динамо-Шинник"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6754756",
+      "slug": "rezultaty-matchej-vhl-na-25-dekabrya-2026-goda",
+      "title": "Результаты матчей ВХЛ на 25 декабря 2026 года",
+      "summary": "Сегодня, 25 декабря, состоялись восемь матчей OLIMPBET Чемпионата России — ВХЛ.",
+      "content": "Сегодня, 25 декабря, состоялись восемь матчей OLIMPBET Чемпионата России — ВХЛ.",
+      "image": "assets/images/news_ska_lokomotiv.jpg",
+      "publishedAt": "2026-12-25T20:53:25Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6754756-rezultaty-matchej-vhl-na-25-dekabrya-2026-goda.html",
+      "tags": [
+        "Хоккей",
+        "ВХЛ",
+        "Рубин",
+        "Сокол Красноярск",
+        "Дизель",
+        "Челмет",
+        "Буран",
+        "Южный Урал Орск",
+        "Рязань",
+        "Зауралье",
+        "Динамо Санкт-Петербург",
+        "Звезда",
+        "АКМ",
+        "Норильск",
+        "Магнитка",
+        "Тамбов",
+        "СКА-ВМФ",
+        "Калуга"
+      ],
+      "relatedTeamIds": [
+        "khl:metallurg-mg",
+        "khl:ska"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6754752",
+      "slug": "rezultaty-matchej-khl-na-25-dekabrya-2026-goda",
+      "title": "Результаты матчей КХЛ на 25 декабря 2026 года",
+      "summary": "Сегодня, 25 декабря, состоялись четыре матча регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027.",
+      "content": "Сегодня, 25 декабря, состоялись четыре матча регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027.",
+      "image": "assets/images/news_spartak_traktor.jpg",
+      "publishedAt": "2026-12-25T20:45:26Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6754752-rezultaty-matchej-khl-na-25-dekabrya-2026-goda.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Авангард",
+        "Ак Барс",
+        "Металлург Мг",
+        "Трактор",
+        "Барыс",
+        "Нефтехимик",
+        "Амур",
+        "Адмирал"
+      ],
+      "relatedTeamIds": [
+        "khl:admiral",
+        "khl:ak-bars",
+        "khl:amur",
+        "khl:avangard",
+        "khl:barys",
+        "khl:metallurg-mg",
+        "khl:neftekhimik",
+        "khl:traktor"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6754730",
+      "slug": "nam-segodnya-bylo-tyazhelovato-grishin-o-porazhenii-neftehimika-ot-ak-barsa",
+      "title": "«Нам сегодня было тяжеловато». Гришин — о поражении «Нефтехимика» от «Ак Барса»",
+      "summary": "Главный тренер «Нефтехимика» Игорь Гришин прокомментировал домашнее поражение от «Ак Барса» со счётом 2:6.",
+      "content": "Главный тренер «Нефтехимика» Игорь Гришин прокомментировал домашнее поражение от «Ак Барса» со счётом 2:6.",
+      "image": "https://img.championat.com/news/big/e/i/nam-segodnya-bylo-tyazhelova.jpg",
+      "publishedAt": "2026-12-25T20:44:19Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6754730-nam-segodnya-bylo-tyazhelovato-grishin-o-porazhenii-neftehimika-ot-ak-barsa.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Ак Барс",
+        "Нефтехимик",
+        "Игорь Гришин",
+        "Семён Кошелев",
+        "Митчелл Миллер",
+        "Максим Федотов",
+        "Тимоти Ловелл"
+      ],
+      "relatedTeamIds": [
+        "khl:ak-bars",
+        "khl:neftekhimik"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6754718",
+      "slug": "napadayuschij-ak-barsa-brovkin-vyskazalsya-o-pobede-nad-neftehimikom",
+      "title": "Нападающий «Ак Барса» Бровкин высказался о победе над «Нефтехимиком»",
+      "summary": "Нападающий «Ак Барса» Артур Бровкин поделился эмоциями после победы над «Нефтехимиком» со счётом 6:2.",
+      "content": "Нападающий «Ак Барса» Артур Бровкин поделился эмоциями после победы над «Нефтехимиком» со счётом 6:2.",
+      "image": "assets/images/news_spartak_traktor.jpg",
+      "publishedAt": "2026-12-25T20:34:19Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6754718-napadayuschij-ak-barsa-brovkin-vyskazalsya-o-pobede-nad-neftehimikom.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Ак Барс",
+        "Нефтехимик"
+      ],
+      "relatedTeamIds": [
+        "khl:ak-bars",
+        "khl:neftekhimik"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6754702",
+      "slug": "tri-rossiyanina-voshli-v-top-10-drafta-nhl-2027-po-versii-the-hockey-news",
+      "title": "Три россиянина вошли в топ-10 драфта НХЛ — 2027 по версии The Hockey News",
+      "summary": "The Hockey News представил, как может выглядеть лотерея драфта НХЛ — 2027, исходя из тех данных, которые известны перед молодёжным чемпионатом мира 2027 года.",
+      "content": "The Hockey News представил, как может выглядеть лотерея драфта НХЛ — 2027, исходя из тех данных, которые известны перед молодёжным чемпионатом мира 2027 года.",
+      "image": "https://img.championat.com/news/big/i/g/tri-rossiyanina-voshli-v-top-10-drafta-nhl-2027-po-versii-the-hockey-news_17982300121909855577.jpg",
+      "publishedAt": "2026-12-25T20:16:48Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6754702-tri-rossiyanina-voshli-v-top-10-drafta-nhl-2027-po-versii-the-hockey-news.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "ЦСКА",
+        "Локомотив",
+        "Торпедо",
+        "Питтсбург Пингвинз",
+        "Торонто Мэйпл Лифс",
+        "Филадельфия Флайерз",
+        "Чикаго Блэкхоукс",
+        "Ванкувер Кэнакс",
+        "Сан-Хосе Шаркс",
+        "Детройт Ред Уингз",
+        "Лос-Анджелес Кингз",
+        "Калгари Флэймз",
+        "Анахайм Дакс",
+        "Назар Привалов",
+        "Андрей Пустовой",
+        "Лэндон Дюпон"
+      ],
+      "relatedTeamIds": [
+        "khl:cska",
+        "khl:lokomotiv",
+        "khl:torpedo",
+        "nhl:ana",
+        "nhl:cgy",
+        "nhl:chi",
+        "nhl:det",
+        "nhl:lak",
+        "nhl:phi",
+        "nhl:pit",
+        "nhl:sjs",
+        "nhl:tor",
+        "nhl:van"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
       "id": "news-6754628",
       "slug": "nadeyus-ego-prodolzhat-razygryvat-v-dalnejshem-igrok-avtomobilista-o-kubke-pervyh",
       "title": "«Надеюсь, его продолжат разыгрывать в дальнейшем». Игрок «Автомобилиста» — о Кубке Первых",
-      "summary": "Нападающий «Автомобилиста» Кайл Олсон высказался о Кубке Первых — первом сезонном турнире в истории КХЛ, посвященном 80-летию отечественного хоккея.",
-      "content": "Нападающий «Автомобилиста» Кайл Олсон высказался о Кубке Первых — первом сезонном турнире в истории КХЛ, посвященном 80-летию отечественного хоккея.",
+      "summary": "Нападающий «Автомобилиста» Кайл Олсон высказался о Кубке Первых — первом сезонном турнире в истории КХЛ, посвящённом 80-летию отечественного хоккея.",
+      "content": "Нападающий «Автомобилиста» Кайл Олсон высказался о Кубке Первых — первом сезонном турнире в истории КХЛ, посвящённом 80-летию отечественного хоккея.",
       "image": "https://img.championat.com/news/big/d/m/nadeyus-ego-prodolzhat-razygryvat-v-dalnejshem-igrok-avtomobilista-o-kubke-pervyh_17982258271950529258.jpg",
       "publishedAt": "2026-12-25T20:00:05Z",
       "source": "Чемпионат • Хоккей",
@@ -576,147 +762,6 @@
       "relatedTeamIds": [
         "khl:kunlun",
         "khl:sochi"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6754246",
-      "slug": "yaroslav-culygin-odna-iz-moih-zavetnyh-mecht-stat-legendoj-salavata-yulaeva",
-      "title": "Ярослав Цулыгин: одно из моих заветных мечтаний — стать легендой «Салавата Юлаева»",
-      "summary": "Защитник «Салавата Юлаева» Ярослав Цулыгин заявил, что хочет стать легендой уфимского клуба.",
-      "content": "Защитник «Салавата Юлаева» Ярослав Цулыгин заявил, что хочет стать легендой уфимского клуба.",
-      "image": "https://img.championat.com/news/big/s/n/yaroslav-culygin-odno-iz-moih-zavetnyh-mechtanij-stat-legendoj-salavata-yulaeva_17982062151546524646.jpg",
-      "publishedAt": "2026-12-25T13:41:56Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6754246-yaroslav-culygin-odna-iz-moih-zavetnyh-mecht-stat-legendoj-salavata-yulaeva.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Салават Юлаев",
-        "Ярослав Цулыгин"
-      ],
-      "relatedTeamIds": [
-        "khl:salavat-yulaev"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6754222",
-      "slug": "eto-byla-kakaya-to-provokaciya-forvard-spartaka-lukyancev-o-drake-s-dinamo",
-      "title": "«Это была какая‑то провокация». Форвард «Спартака» Лукьянцев — о драке с «Динамо»",
-      "summary": "Нападающий «Спартака» Сергей Лукьянцев высказался о массовой драке после завершения матча регулярного чемпионата Фонбет КХЛ с московским «Динамо» (1:2).",
-      "content": "Нападающий «Спартака» Сергей Лукьянцев высказался о массовой драке после завершения матча регулярного чемпионата Фонбет КХЛ с московским «Динамо» (1:2).",
-      "image": "https://img.championat.com/news/big/v/y/eto-byla-kakaya-to-provokaci.jpg",
-      "publishedAt": "2026-12-25T13:21:32Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6754222-eto-byla-kakaya-to-provokaciya-forvard-spartaka-lukyancev-o-drake-s-dinamo.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Динамо Москва",
-        "Спартак",
-        "Драки"
-      ],
-      "relatedTeamIds": [
-        "khl:dynamo-msk",
-        "khl:spartak"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6753712",
-      "slug": "neftehimik-ak-bars-onlajn-translyaciya-matcha-khl-sezona-2026-2027-nachnetsya-v-19-00-msk",
-      "title": "«Нефтехимик» — «Ак Барс»: онлайн-трансляция матча КХЛ начнётся в 19:00 мск",
-      "summary": "Сегодня, 25 декабря, в Нижнекамске состоится матч 19-го сезона Фонбет Континентальной хоккейной лиги между местным «Нефтехимиком» и «Ак Барсом».",
-      "content": "Сегодня, 25 декабря, в Нижнекамске состоится матч 19-го сезона Фонбет Континентальной хоккейной лиги между местным «Нефтехимиком» и «Ак Барсом».",
-      "image": "https://img.championat.com/news/big/p/g/neftehimik-ak-bars-onlajn-translyaciya-matcha-khl-nachnyotsya-v-19-00-msk_1798176843130193809.jpg",
-      "publishedAt": "2026-12-25T13:00:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6753712-neftehimik-ak-bars-onlajn-translyaciya-matcha-khl-sezona-2026-2027-nachnetsya-v-19-00-msk.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Ак Барс",
-        "Нефтехимик"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:neftekhimik"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6754162",
-      "slug": "mozhet-na-dva-tri-matcha-stepashin-o-tom-stoit-li-ovechkinu-vozvraschatsya-v-dinamo",
-      "title": "«Может, на два‑три матча». Степашин — о том, стоит ли Овечкину возвращаться в «Динамо»",
-      "summary": "Член попечительского совета общества «Динамо» Сергей Степашин ответил на вопрос, вернётся ли нападающий «Вашингтон Кэпиталз» Александр Овечкин в состав московского клуба.",
-      "content": "Член попечительского совета общества «Динамо» Сергей Степашин ответил на вопрос, вернётся ли нападающий «Вашингтон Кэпиталз» Александр Овечкин в состав московского клуба.",
-      "image": "https://img.championat.com/news/big/m/w/mozhet-na-dva-tri-matcha-stepashin-o-tom-stoit-li-ovechkinu-vozvraschatsya-v-dinamo_17982012051207792375.jpg",
-      "publishedAt": "2026-12-25T12:50:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6754162-mozhet-na-dva-tri-matcha-stepashin-o-tom-stoit-li-ovechkinu-vozvraschatsya-v-dinamo.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "НХЛ",
-        "Динамо Москва",
-        "Вашингтон Кэпиталз",
-        "Александр Овечкин",
-        "Матч ТВ",
-        "Сергей Степашин",
-        "Последний сезон Овечкина в НХЛ"
-      ],
-      "relatedTeamIds": [
-        "khl:dynamo-msk",
-        "nhl:wsh"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8471214"
-      ]
-    },
-    {
-      "id": "news-6754158",
-      "slug": "po-otnosheniyu-voprosov-net-vidimo-ne-hvataet-masterstva-bratash-o-porazhenii-admirala",
-      "title": "«По отношению вопросов нет — видимо, не хватает мастерства». Браташ о поражении «Адмирала»",
-      "summary": "Главный тренер «Адмирала» Олег Браташ прокомментировал поражение от «Амура» (1:2) в дальневосточном дерби КХЛ.",
-      "content": "Главный тренер «Адмирала» Олег Браташ прокомментировал поражение от «Амура» (1:2) в дальневосточном дерби КХЛ.",
-      "image": "https://img.championat.com/news/big/m/q/po-otnosheniyu-voprosov-net-.jpg",
-      "publishedAt": "2026-12-25T12:36:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6754158-po-otnosheniyu-voprosov-net-vidimo-ne-hvataet-masterstva-bratash-o-porazhenii-admirala.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Амур",
-        "Адмирал",
-        "Олег Браташ"
-      ],
-      "relatedTeamIds": [
-        "khl:admiral",
-        "khl:amur"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6754148",
-      "slug": "glavnyj-trener-amura-andrievskij-ocenil-pobednuyu-vstrechu-s-admiralom",
-      "title": "Главный тренер «Амура» Андриевский оценил победную встречу с «Адмиралом»",
-      "summary": "Главный тренер «Амура» Александр Андриевский прокомментировал победный матч с «Адмиралом» (2:1).",
-      "content": "Главный тренер «Амура» Александр Андриевский прокомментировал победный матч с «Адмиралом» (2:1).",
-      "image": "https://img.championat.com/news/big/f/i/glavnyj-trener-amura-andriev.jpg",
-      "publishedAt": "2026-12-25T12:25:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6754148-glavnyj-trener-amura-andrievskij-ocenil-pobednuyu-vstrechu-s-admiralom.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Амур",
-        "Адмирал",
-        "Александр Андриевский"
-      ],
-      "relatedTeamIds": [
-        "khl:admiral",
-        "khl:amur"
       ],
       "relatedPlayerIds": []
     }
