@@ -51,7 +51,7 @@
       "stageId": 407,
       "eventId": 3001747,
       "matchId": "902397",
-      "fetchedAt": "2026-12-26T20:20:20.745318Z"
+      "fetchedAt": "2026-12-26T23:46:19.414933Z"
     }
   },
   {
@@ -114,7 +114,7 @@
       "stageId": 407,
       "eventId": 3001743,
       "matchId": "902396",
-      "fetchedAt": "2026-12-26T20:20:20.745318Z"
+      "fetchedAt": "2026-12-26T23:46:19.414933Z"
     }
   },
   {
@@ -177,7 +177,7 @@
       "stageId": 407,
       "eventId": 3001755,
       "matchId": "902399",
-      "fetchedAt": "2026-12-26T20:20:20.745318Z"
+      "fetchedAt": "2026-12-26T23:46:19.414933Z"
     }
   },
   {
@@ -240,7 +240,7 @@
       "stageId": 407,
       "eventId": 3001751,
       "matchId": "902398",
-      "fetchedAt": "2026-12-26T20:20:20.745318Z"
+      "fetchedAt": "2026-12-26T23:46:19.414933Z"
     }
   },
   {
@@ -251,31 +251,185 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-26T23:00:00Z",
-    "status": "SCHEDULED",
-    "period": null,
-    "clock": null,
+    "status": "LIVE",
+    "period": 1,
+    "clock": "00:39",
     "finishedIn": null,
     "home": {
       "id": "nhl:fla",
-      "score": null,
+      "score": 1,
       "periods": [],
-      "shots": null
+      "shots": 14
     },
     "away": {
       "id": "nhl:tbl",
-      "score": null,
+      "score": 0,
       "periods": [],
-      "shots": null
+      "shots": 5
     },
     "arena": "Amerant Bank Arena",
     "officials": {
       "referees": [],
       "linesmen": []
     },
-    "events": [],
+    "events": [
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "02:20",
+        "team": "home",
+        "playerId": "nhl:p_8478859",
+        "playerName": "Niko Mikkola",
+        "minutes": 2,
+        "reason": "slashing",
+        "order": 44
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "02:53",
+        "team": "home",
+        "playerId": "nhl:p_8477493",
+        "playerName": "Aleksander Barkov",
+        "minutes": 2,
+        "reason": "tripping",
+        "order": 52
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "08:37",
+        "team": "away",
+        "playerId": "nhl:p_8474151",
+        "playerName": "Ryan McDonagh",
+        "minutes": 2,
+        "reason": "hooking",
+        "order": 132
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "11:29",
+        "team": "away",
+        "playerId": "nhl:p_8476878",
+        "playerName": "Zemgus Girgensons",
+        "minutes": 2,
+        "reason": "interference",
+        "order": 168
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "11:29",
+        "team": "away",
+        "playerId": "nhl:p_8479705",
+        "playerName": "Jeffrey Viel",
+        "minutes": 5,
+        "reason": "fighting",
+        "order": 170
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "11:29",
+        "team": "home",
+        "playerId": "nhl:p_8484304",
+        "playerName": "Uvis Balinskis",
+        "minutes": 5,
+        "reason": "fighting",
+        "order": 172
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "11:29",
+        "team": "home",
+        "playerId": "nhl:p_8474189",
+        "playerName": "Lars Eller",
+        "minutes": 5,
+        "reason": "fighting",
+        "order": 174
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "11:29",
+        "team": "away",
+        "playerId": "nhl:p_8484770",
+        "playerName": "Sam O'Reilly",
+        "minutes": 5,
+        "reason": "fighting",
+        "order": 176
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "17:05",
+        "team": "away",
+        "playerId": "nhl:p_8474151",
+        "playerName": "Ryan McDonagh",
+        "minutes": 2,
+        "reason": "delaying-game-puck-over-glass",
+        "order": 256
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "17:05",
+        "team": "home",
+        "playerId": "nhl:p_8478147",
+        "playerName": "Bokondji Imama",
+        "minutes": 10,
+        "reason": "game-misconduct",
+        "order": 258
+      },
+      {
+        "type": "GOAL",
+        "period": 1,
+        "time": "18:18",
+        "team": "home",
+        "playerId": "nhl:p_8477933",
+        "playerName": "Sam Reinhart",
+        "assists": [
+          "nhl:p_8479314",
+          "nhl:p_8477495"
+        ],
+        "score": "1-0",
+        "order": 267
+      },
+      {
+        "type": "PENALTY",
+        "period": 1,
+        "time": "18:47",
+        "team": "away",
+        "playerId": "nhl:p_8478010",
+        "playerName": "Brayden Point",
+        "minutes": 2,
+        "reason": "hooking",
+        "order": 275
+      }
+    ],
     "lineups": null,
-    "stats": null,
+    "stats": {
+      "shots": [
+        14,
+        5
+      ],
+      "shotsOnGoal": [
+        14,
+        5
+      ]
+    },
     "h2h": [],
+    "source": {
+      "provider": "NHL Web API",
+      "official": true,
+      "endpoints": [
+        "https://api-web.nhle.com/v1/gamecenter/2026020601/boxscore",
+        "https://api-web.nhle.com/v1/gamecenter/2026020601/play-by-play"
+      ],
+      "fetchedAt": "2026-12-26T23:46:17.451041+00:00"
+    },
     "broadcast": {
       "type": "external",
       "verified": true,
@@ -283,7 +437,7 @@
       "url": "https://www.nhl.com/gamecenter/tbl-vs-fla/2026/12/26/2026020601",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/tbl-vs-fla/2026/12/26/2026020601",
-      "verifiedAt": "2026-12-26T20:20:18.633291Z"
+      "verifiedAt": "2026-12-26T23:46:17.451105Z"
     }
   },
   {
@@ -326,7 +480,7 @@
       "url": "https://www.nhl.com/gamecenter/nyi-vs-bos/2026/12/26/2026020602",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/nyi-vs-bos/2026/12/26/2026020602",
-      "verifiedAt": "2026-12-26T20:20:18.633505Z"
+      "verifiedAt": "2026-12-26T23:46:17.451403Z"
     }
   },
   {
@@ -369,7 +523,7 @@
       "url": "https://www.nhl.com/gamecenter/njd-vs-buf/2026/12/26/2026020603",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/njd-vs-buf/2026/12/26/2026020603",
-      "verifiedAt": "2026-12-26T20:20:18.633598Z"
+      "verifiedAt": "2026-12-26T23:46:17.451505Z"
     }
   },
   {
@@ -412,7 +566,7 @@
       "url": "https://www.nhl.com/gamecenter/tor-vs-mtl/2026/12/26/2026020604",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/tor-vs-mtl/2026/12/26/2026020604",
-      "verifiedAt": "2026-12-26T20:20:18.633666Z"
+      "verifiedAt": "2026-12-26T23:46:17.451616Z"
     }
   },
   {
@@ -455,7 +609,7 @@
       "url": "https://www.nhl.com/gamecenter/pit-vs-car/2026/12/26/2026020606",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/pit-vs-car/2026/12/26/2026020606",
-      "verifiedAt": "2026-12-26T20:20:18.633728Z"
+      "verifiedAt": "2026-12-26T23:46:17.451707Z"
     }
   },
   {
@@ -498,7 +652,7 @@
       "url": "https://www.nhl.com/gamecenter/det-vs-nsh/2026/12/26/2026020607",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/det-vs-nsh/2026/12/26/2026020607",
-      "verifiedAt": "2026-12-26T20:20:18.633786Z"
+      "verifiedAt": "2026-12-26T23:46:17.451818Z"
     }
   },
   {
@@ -541,7 +695,7 @@
       "url": "https://www.nhl.com/gamecenter/wpg-vs-min/2026/12/26/2026020608",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/wpg-vs-min/2026/12/26/2026020608",
-      "verifiedAt": "2026-12-26T20:20:18.633842Z"
+      "verifiedAt": "2026-12-26T23:46:17.451904Z"
     }
   },
   {
@@ -584,7 +738,7 @@
       "url": "https://www.nhl.com/gamecenter/cbj-vs-wsh/2026/12/26/2026020605",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/cbj-vs-wsh/2026/12/26/2026020605",
-      "verifiedAt": "2026-12-26T20:20:18.633898Z"
+      "verifiedAt": "2026-12-26T23:46:17.451996Z"
     }
   },
   {
@@ -627,7 +781,7 @@
       "url": "https://www.nhl.com/gamecenter/van-vs-cgy/2026/12/26/2026020609",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/van-vs-cgy/2026/12/26/2026020609",
-      "verifiedAt": "2026-12-26T20:20:18.633974Z"
+      "verifiedAt": "2026-12-26T23:46:17.452085Z"
     }
   },
   {
@@ -670,7 +824,7 @@
       "url": "https://www.nhl.com/gamecenter/uta-vs-lak/2026/12/26/2026020610",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/uta-vs-lak/2026/12/26/2026020610",
-      "verifiedAt": "2026-12-26T20:20:18.634049Z"
+      "verifiedAt": "2026-12-26T23:46:17.452179Z"
     }
   },
   {
@@ -713,7 +867,7 @@
       "url": "https://www.nhl.com/gamecenter/vgk-vs-sjs/2026/12/26/2026020611",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/vgk-vs-sjs/2026/12/26/2026020611",
-      "verifiedAt": "2026-12-26T20:20:18.634106Z"
+      "verifiedAt": "2026-12-26T23:46:17.452262Z"
     }
   }
 ]
