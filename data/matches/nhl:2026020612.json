@@ -6,31 +6,116 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-27T20:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "INTERMISSION",
+  "period": 1,
+  "clock": "07:55",
   "finishedIn": null,
   "home": {
     "id": "nhl:chi",
-    "score": null,
+    "score": 0,
     "periods": [],
-    "shots": null
+    "shots": 7
   },
   "away": {
     "id": "nhl:phi",
-    "score": null,
+    "score": 0,
     "periods": [],
-    "shots": null
+    "shots": 7
   },
   "arena": "United Center",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "04:35",
+      "team": "away",
+      "playerId": "nhl:p_8477989",
+      "playerName": "Christian Dvorak",
+      "minutes": 2,
+      "reason": "cross-checking",
+      "order": 71
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "04:35",
+      "team": "home",
+      "playerId": "nhl:p_8484783",
+      "playerName": "Artyom Levshunov",
+      "minutes": 2,
+      "reason": "roughing",
+      "order": 73
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "04:35",
+      "team": "away",
+      "playerId": "nhl:p_8477948",
+      "playerName": "Travis Sanheim",
+      "minutes": 2,
+      "reason": "roughing",
+      "order": 75
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "12:32",
+      "team": "home",
+      "playerId": "nhl:p_8484390",
+      "playerName": "Roman Kantserov",
+      "minutes": 2,
+      "reason": "holding",
+      "order": 185
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "14:41",
+      "team": "away",
+      "playerId": "nhl:p_8478439",
+      "playerName": "Travis Konecny",
+      "minutes": 2,
+      "reason": "unsportsmanlike-conduct",
+      "order": 206
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "14:41",
+      "team": "home",
+      "playerId": "nhl:p_8482062",
+      "playerName": "Cole Smith",
+      "minutes": 2,
+      "reason": "unsportsmanlike-conduct",
+      "order": 208
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      7,
+      7
+    ],
+    "shotsOnGoal": [
+      7,
+      7
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020612/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020612/play-by-play"
+    ],
+    "fetchedAt": "2026-12-27T20:55:31.476114+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +123,6 @@
     "url": "https://www.nhl.com/gamecenter/phi-vs-chi/2026/12/27/2026020612",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/phi-vs-chi/2026/12/27/2026020612",
-    "verifiedAt": "2026-12-27T16:31:33.420561Z"
+    "verifiedAt": "2026-12-27T20:55:31.476180Z"
   }
 }
