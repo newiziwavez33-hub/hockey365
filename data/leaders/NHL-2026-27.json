@@ -16,22 +16,22 @@
         "value": 68
       },
       {
+        "playerId": "nhl:p_8478864",
+        "playerName": "Kirill Kaprizov",
+        "teamId": "nhl:min",
+        "value": 56
+      },
+      {
         "playerId": "nhl:p_8480803",
         "playerName": "Evan Bouchard",
         "teamId": "nhl:edm",
         "value": 56
       },
       {
-        "playerId": "nhl:p_8478864",
-        "playerName": "Kirill Kaprizov",
-        "teamId": "nhl:min",
-        "value": 55
-      },
-      {
         "playerId": "nhl:p_8484801",
         "playerName": "Macklin Celebrini",
         "teamId": "nhl:sjs",
-        "value": 54
+        "value": 55
       }
     ],
     "goals": [
@@ -83,7 +83,7 @@
         "playerId": "nhl:p_8484801",
         "playerName": "Macklin Celebrini",
         "teamId": "nhl:sjs",
-        "value": 38
+        "value": 39
       },
       {
         "playerId": "nhl:p_8479314",
@@ -118,16 +118,16 @@
         "value": 2.16
       },
       {
+        "playerId": "nhl:p_8480022",
+        "playerName": "Michael DiPietro",
+        "teamId": "nhl:bos",
+        "value": 2.34
+      },
+      {
         "playerId": "nhl:p_8480981",
         "playerName": "Joel Hofer",
         "teamId": "nhl:stl",
         "value": 2.35
-      },
-      {
-        "playerId": "nhl:p_8480022",
-        "playerName": "Michael DiPietro",
-        "teamId": "nhl:bos",
-        "value": 2.37
       }
     ],
     "svPct": [
@@ -138,15 +138,15 @@
         "value": 0.928
       },
       {
-        "playerId": "nhl:p_8480981",
-        "playerName": "Joel Hofer",
-        "teamId": "nhl:stl",
-        "value": 0.92
-      },
-      {
         "playerId": "nhl:p_8480022",
         "playerName": "Michael DiPietro",
         "teamId": "nhl:bos",
+        "value": 0.92
+      },
+      {
+        "playerId": "nhl:p_8480981",
+        "playerName": "Joel Hofer",
+        "teamId": "nhl:stl",
         "value": 0.92
       },
       {
@@ -159,7 +159,7 @@
         "playerId": "nhl:p_8481611",
         "playerName": "Pyotr Kochetkov",
         "teamId": "nhl:car",
-        "value": 0.913
+        "value": 0.912
       }
     ]
   }
