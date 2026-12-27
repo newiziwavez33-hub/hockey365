@@ -7,24 +7,32 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-27T11:00:00Z",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "period": null,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "khl:traktor",
       "name": "Трактор",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdb/team_pics/28/original/traktor_2020__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 4,
+      "periods": [
+        1,
+        2,
+        1
+      ],
       "shots": null
     },
     "away": {
       "id": "khl:neftekhimik",
       "name": "Нефтехимик",
       "logo": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/36/original/neftekhimik_2022__200x200.png",
-      "score": null,
-      "periods": [],
+      "score": 1,
+      "periods": [
+        0,
+        1,
+        0
+      ],
       "shots": null
     },
     "arena": null,
@@ -51,7 +59,7 @@
       "stageId": 407,
       "eventId": 3001759,
       "matchId": "902400",
-      "fetchedAt": "2026-12-27T09:32:30.066327Z"
+      "fetchedAt": "2026-12-27T16:31:34.806015Z"
     }
   },
   {
@@ -62,15 +70,15 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-27T11:00:00Z",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "period": null,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "SO",
     "home": {
       "id": "khl:avangard",
       "name": "Авангард",
       "logo": "https://thumbs.webcaster.pro/rec-2-2.webcaster.pro/fc/sdh/team_pics/10/original/Avangard_2026_500x500_NEW.png",
-      "score": null,
+      "score": 2,
       "periods": [],
       "shots": null
     },
@@ -78,7 +86,7 @@
       "id": "khl:dynamo-msk",
       "name": "Динамо М",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdi/team_pics/8/original/dynamo_msk_2019__200x200.png",
-      "score": null,
+      "score": 1,
       "periods": [],
       "shots": null
     },
@@ -106,7 +114,7 @@
       "stageId": 407,
       "eventId": 3001767,
       "matchId": "902402",
-      "fetchedAt": "2026-12-27T09:32:30.066327Z"
+      "fetchedAt": "2026-12-27T16:31:34.806015Z"
     }
   },
   {
@@ -117,24 +125,32 @@
     "round": null,
     "seriesGame": null,
     "utcDate": "2026-12-27T14:00:00Z",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "period": null,
     "clock": null,
-    "finishedIn": null,
+    "finishedIn": "REG",
     "home": {
       "id": "khl:ska",
       "name": "СКА",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdd/team_pics/44/original/SKA_logo_2025_RU_200x200_NEW.png",
-      "score": null,
-      "periods": [],
+      "score": 3,
+      "periods": [
+        2,
+        0,
+        1
+      ],
       "shots": null
     },
     "away": {
       "id": "khl:dragons",
       "name": "Драконы",
       "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdh/team_pics/315/original/Shanghai_Dragons_2026_500x500_NEW_(1).png",
-      "score": null,
-      "periods": [],
+      "score": 2,
+      "periods": [
+        1,
+        0,
+        1
+      ],
       "shots": null
     },
     "arena": null,
@@ -161,7 +177,7 @@
       "stageId": 407,
       "eventId": 3001763,
       "matchId": "902401",
-      "fetchedAt": "2026-12-27T09:32:30.066327Z"
+      "fetchedAt": "2026-12-27T16:31:34.806015Z"
     }
   },
   {
@@ -204,7 +220,7 @@
       "url": "https://www.nhl.com/gamecenter/phi-vs-chi/2026/12/27/2026020612",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/phi-vs-chi/2026/12/27/2026020612",
-      "verifiedAt": "2026-12-27T09:32:29.145876Z"
+      "verifiedAt": "2026-12-27T16:31:33.420561Z"
     }
   },
   {
@@ -247,7 +263,7 @@
       "url": "https://www.nhl.com/gamecenter/nyr-vs-stl/2026/12/27/2026020614",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/nyr-vs-stl/2026/12/27/2026020614",
-      "verifiedAt": "2026-12-27T09:32:29.146058Z"
+      "verifiedAt": "2026-12-27T16:31:33.420703Z"
     }
   },
   {
@@ -290,7 +306,7 @@
       "url": "https://www.nhl.com/gamecenter/edm-vs-cbj/2026/12/27/2026020613",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/edm-vs-cbj/2026/12/27/2026020613",
-      "verifiedAt": "2026-12-27T09:32:29.146250Z"
+      "verifiedAt": "2026-12-27T16:31:33.420836Z"
     }
   },
   {
@@ -333,7 +349,7 @@
       "url": "https://www.nhl.com/gamecenter/dal-vs-mtl/2026/12/27/2026020615",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/dal-vs-mtl/2026/12/27/2026020615",
-      "verifiedAt": "2026-12-27T09:32:29.146442Z"
+      "verifiedAt": "2026-12-27T16:31:33.420997Z"
     }
   },
   {
@@ -376,7 +392,7 @@
       "url": "https://www.nhl.com/gamecenter/bos-vs-njd/2026/12/27/2026020616",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/bos-vs-njd/2026/12/27/2026020616",
-      "verifiedAt": "2026-12-27T09:32:29.146596Z"
+      "verifiedAt": "2026-12-27T16:31:33.421138Z"
     }
   },
   {
@@ -419,7 +435,7 @@
       "url": "https://www.nhl.com/gamecenter/ott-vs-nyi/2026/12/27/2026020617",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/ott-vs-nyi/2026/12/27/2026020617",
-      "verifiedAt": "2026-12-27T09:32:29.146761Z"
+      "verifiedAt": "2026-12-27T16:31:33.421269Z"
     }
   },
   {
@@ -462,7 +478,7 @@
       "url": "https://www.nhl.com/gamecenter/col-vs-ana/2026/12/27/2026020618",
       "sourceName": "NHL.com Gamecenter",
       "sourceUrl": "https://www.nhl.com/gamecenter/col-vs-ana/2026/12/27/2026020618",
-      "verifiedAt": "2026-12-27T09:32:29.146917Z"
+      "verifiedAt": "2026-12-27T16:31:33.421403Z"
     }
   }
 ]
