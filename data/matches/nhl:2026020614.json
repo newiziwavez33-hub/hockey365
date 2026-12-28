@@ -6,31 +6,138 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-27T22:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "LIVE",
+  "period": 3,
+  "clock": "09:16",
   "finishedIn": null,
   "home": {
     "id": "nhl:stl",
-    "score": null,
+    "score": 2,
     "periods": [],
-    "shots": null
+    "shots": 23
   },
   "away": {
     "id": "nhl:nyr",
-    "score": null,
+    "score": 3,
     "periods": [],
-    "shots": null
+    "shots": 18
   },
   "arena": "Enterprise Center",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "10:08",
+      "team": "away",
+      "playerId": "nhl:p_8482666",
+      "playerName": "Scott Morrow",
+      "score": "0-1",
+      "order": 155
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "14:57",
+      "team": "away",
+      "playerId": "nhl:p_8481604",
+      "playerName": "Pavel Dorofeyev",
+      "assists": [
+        "nhl:p_8481789",
+        "nhl:p_8476468"
+      ],
+      "score": "0-2",
+      "order": 230
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "04:04",
+      "team": "home",
+      "playerId": "nhl:p_8483463",
+      "playerName": "Aleksanteri Kaskimaki",
+      "assists": [
+        "nhl:p_8477402",
+        "nhl:p_8482077"
+      ],
+      "score": "1-2",
+      "order": 352
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "10:52",
+      "team": "away",
+      "playerId": "nhl:p_8482109",
+      "playerName": "Alexis Lafrenière",
+      "assists": [
+        "nhl:p_8479323",
+        "nhl:p_8476459"
+      ],
+      "score": "1-3",
+      "order": 436
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "18:07",
+      "team": "away",
+      "playerId": "nhl:p_8479323",
+      "playerName": "Adam Fox",
+      "minutes": 2,
+      "reason": "roughing",
+      "order": 527
+    },
+    {
+      "type": "PENALTY",
+      "period": 3,
+      "time": "04:58",
+      "team": "home",
+      "playerId": "nhl:p_8481580",
+      "playerName": "Connor McMichael",
+      "minutes": 2,
+      "reason": "tripping",
+      "order": 622
+    },
+    {
+      "type": "GOAL",
+      "period": 3,
+      "time": "08:56",
+      "team": "home",
+      "playerId": "nhl:p_8480459",
+      "playerName": "Pius Suter",
+      "assists": [
+        "nhl:p_8480281",
+        "nhl:p_8482077"
+      ],
+      "score": "2-3",
+      "order": 670
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      23,
+      18
+    ],
+    "shotsOnGoal": [
+      23,
+      18
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020614/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020614/play-by-play"
+    ],
+    "fetchedAt": "2026-12-28T00:26:56.952298+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +145,6 @@
     "url": "https://www.nhl.com/gamecenter/nyr-vs-stl/2026/12/27/2026020614",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/nyr-vs-stl/2026/12/27/2026020614",
-    "verifiedAt": "2026-12-27T20:55:31.476482Z"
+    "verifiedAt": "2026-12-28T00:26:56.952395Z"
   }
 }

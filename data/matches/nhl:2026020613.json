@@ -6,31 +6,122 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-27T23:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "LIVE",
+  "period": 2,
+  "clock": "04:52",
   "finishedIn": null,
   "home": {
     "id": "nhl:cbj",
-    "score": null,
+    "score": 1,
     "periods": [],
-    "shots": null
+    "shots": 15
   },
   "away": {
     "id": "nhl:edm",
-    "score": null,
+    "score": 1,
     "periods": [],
-    "shots": null
+    "shots": 16
   },
   "arena": "Nationwide Arena",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "00:26",
+      "team": "away",
+      "playerId": "nhl:p_8481617",
+      "playerName": "Vasily Podkolzin",
+      "assists": [
+        "nhl:p_8478402",
+        "nhl:p_8477934"
+      ],
+      "score": "0-1",
+      "order": 12
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "07:07",
+      "team": "away",
+      "playerId": "nhl:p_8478013",
+      "playerName": "Jake Walman",
+      "minutes": 2,
+      "reason": "interference",
+      "order": 96
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "17:17",
+      "team": "away",
+      "playerId": "nhl:p_8476454",
+      "playerName": "Ryan Nugent-Hopkins",
+      "minutes": 2,
+      "reason": "high-sticking",
+      "order": 229
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "18:01",
+      "team": "home",
+      "playerId": "nhl:p_8482720",
+      "playerName": "Matthew Knies",
+      "assists": [
+        "nhl:p_8483432",
+        "nhl:p_8475745"
+      ],
+      "score": "1-1",
+      "order": 241
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "13:34",
+      "team": "away",
+      "playerId": "nhl:p_8478472",
+      "playerName": "Mathieu Joseph",
+      "minutes": 2,
+      "reason": "roughing",
+      "order": 436
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "13:34",
+      "team": "home",
+      "playerId": "nhl:p_8479371",
+      "playerName": "Dante Fabbro",
+      "minutes": 2,
+      "reason": "roughing",
+      "order": 438
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      15,
+      16
+    ],
+    "shotsOnGoal": [
+      15,
+      16
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020613/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020613/play-by-play"
+    ],
+    "fetchedAt": "2026-12-28T00:26:57.016564+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +129,6 @@
     "url": "https://www.nhl.com/gamecenter/edm-vs-cbj/2026/12/27/2026020613",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/edm-vs-cbj/2026/12/27/2026020613",
-    "verifiedAt": "2026-12-27T20:55:31.476668Z"
+    "verifiedAt": "2026-12-28T00:26:57.016642Z"
   }
 }
