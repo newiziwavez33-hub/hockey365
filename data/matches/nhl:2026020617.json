@@ -6,64 +6,31 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-28T00:00:00Z",
-  "status": "LIVE",
-  "period": 1,
-  "clock": "11:16",
-  "finishedIn": null,
+  "status": "FINISHED",
+  "period": 3,
+  "clock": null,
+  "finishedIn": "REG",
   "home": {
     "id": "nhl:nyi",
-    "score": 0,
+    "score": 2,
     "periods": [],
-    "shots": 4
+    "shots": null
   },
   "away": {
     "id": "nhl:ott",
     "score": 1,
     "periods": [],
-    "shots": 8
+    "shots": null
   },
   "arena": "UBS Arena",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [
-    {
-      "type": "GOAL",
-      "period": 1,
-      "time": "06:35",
-      "team": "away",
-      "playerId": "nhl:p_8477444",
-      "playerName": "Andre Burakovsky",
-      "assists": [
-        "nhl:p_8481596",
-        "nhl:p_8480208"
-      ],
-      "score": "0-1",
-      "order": 96
-    }
-  ],
+  "events": [],
   "lineups": null,
-  "stats": {
-    "shots": [
-      4,
-      8
-    ],
-    "shotsOnGoal": [
-      4,
-      8
-    ]
-  },
+  "stats": null,
   "h2h": [],
-  "source": {
-    "provider": "NHL Web API",
-    "official": true,
-    "endpoints": [
-      "https://api-web.nhle.com/v1/gamecenter/2026020617/boxscore",
-      "https://api-web.nhle.com/v1/gamecenter/2026020617/play-by-play"
-    ],
-    "fetchedAt": "2026-12-28T00:26:57.249106+00:00"
-  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -71,6 +38,6 @@
     "url": "https://www.nhl.com/gamecenter/ott-vs-nyi/2026/12/27/2026020617",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/ott-vs-nyi/2026/12/27/2026020617",
-    "verifiedAt": "2026-12-28T00:26:57.249160Z"
+    "verifiedAt": "2026-12-28T07:10:25.973440Z"
   }
 }

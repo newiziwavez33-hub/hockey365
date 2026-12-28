@@ -6,74 +6,31 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-28T00:00:00Z",
-  "status": "LIVE",
-  "period": 1,
-  "clock": "08:42",
-  "finishedIn": null,
+  "status": "FINISHED",
+  "period": 3,
+  "clock": null,
+  "finishedIn": "REG",
   "home": {
     "id": "nhl:njd",
-    "score": 0,
+    "score": 1,
     "periods": [],
-    "shots": 7
+    "shots": null
   },
   "away": {
     "id": "nhl:bos",
-    "score": 1,
+    "score": 4,
     "periods": [],
-    "shots": 5
+    "shots": null
   },
   "arena": "Prudential Center",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [
-    {
-      "type": "GOAL",
-      "period": 1,
-      "time": "03:50",
-      "team": "away",
-      "playerId": "nhl:p_8483489",
-      "playerName": "Fraser Minten",
-      "assists": [
-        "nhl:p_8485395"
-      ],
-      "score": "0-1",
-      "order": 56
-    },
-    {
-      "type": "PENALTY",
-      "period": 1,
-      "time": "09:02",
-      "team": "away",
-      "playerId": "nhl:p_8481219",
-      "playerName": "Jonathan Aspirot",
-      "minutes": 2,
-      "reason": "interference",
-      "order": 116
-    }
-  ],
+  "events": [],
   "lineups": null,
-  "stats": {
-    "shots": [
-      7,
-      5
-    ],
-    "shotsOnGoal": [
-      7,
-      5
-    ]
-  },
+  "stats": null,
   "h2h": [],
-  "source": {
-    "provider": "NHL Web API",
-    "official": true,
-    "endpoints": [
-      "https://api-web.nhle.com/v1/gamecenter/2026020616/boxscore",
-      "https://api-web.nhle.com/v1/gamecenter/2026020616/play-by-play"
-    ],
-    "fetchedAt": "2026-12-28T00:26:57.175881+00:00"
-  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -81,6 +38,6 @@
     "url": "https://www.nhl.com/gamecenter/bos-vs-njd/2026/12/27/2026020616",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/bos-vs-njd/2026/12/27/2026020616",
-    "verifiedAt": "2026-12-28T00:26:57.175942Z"
+    "verifiedAt": "2026-12-28T07:10:25.973380Z"
   }
 }
