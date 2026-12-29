@@ -6,28 +6,24 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-29T16:30:00Z",
-  "status": "LIVE",
-  "period": 1,
+  "status": "FINISHED",
+  "period": null,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "SO",
   "home": {
     "id": "khl:cska",
     "name": "ЦСКА",
     "logo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/16/original/cska_2016_rus__200x200.png",
-    "score": 0,
-    "periods": [
-      0
-    ],
+    "score": 1,
+    "periods": [],
     "shots": null
   },
   "away": {
     "id": "khl:spartak",
     "name": "Спартак",
     "logo": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/18/original/spartak_2015__200x200.png",
-    "score": 0,
-    "periods": [
-      0
-    ],
+    "score": 2,
+    "periods": [],
     "shots": null
   },
   "arena": null,
@@ -54,6 +50,6 @@
     "stageId": 407,
     "eventId": 3001807,
     "matchId": "902412",
-    "fetchedAt": "2026-12-29T16:38:55.409882Z"
+    "fetchedAt": "2026-12-29T22:24:07.857131Z"
   }
 }
