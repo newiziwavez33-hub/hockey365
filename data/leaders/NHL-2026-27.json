@@ -7,13 +7,19 @@
         "playerId": "nhl:p_8478402",
         "playerName": "Connor McDavid",
         "teamId": "nhl:edm",
-        "value": 85
+        "value": 87
       },
       {
         "playerId": "nhl:p_8477934",
         "playerName": "Leon Draisaitl",
         "teamId": "nhl:edm",
-        "value": 71
+        "value": 73
+      },
+      {
+        "playerId": "nhl:p_8480803",
+        "playerName": "Evan Bouchard",
+        "teamId": "nhl:edm",
+        "value": 59
       },
       {
         "playerId": "nhl:p_8478864",
@@ -22,16 +28,10 @@
         "value": 58
       },
       {
-        "playerId": "nhl:p_8480803",
-        "playerName": "Evan Bouchard",
-        "teamId": "nhl:edm",
-        "value": 57
-      },
-      {
         "playerId": "nhl:p_8484801",
         "playerName": "Macklin Celebrini",
         "teamId": "nhl:sjs",
-        "value": 55
+        "value": 57
       }
     ],
     "goals": [
@@ -51,7 +51,7 @@
         "playerId": "nhl:p_8478402",
         "playerName": "Connor McDavid",
         "teamId": "nhl:edm",
-        "value": 27
+        "value": 28
       },
       {
         "playerId": "nhl:p_8478398",
@@ -60,10 +60,10 @@
         "value": 27
       },
       {
-        "playerId": "nhl:p_8478864",
-        "playerName": "Kirill Kaprizov",
-        "teamId": "nhl:min",
-        "value": 23
+        "playerId": "nhl:p_8479420",
+        "playerName": "Tage Thompson",
+        "teamId": "nhl:buf",
+        "value": 24
       }
     ],
     "assists": [
@@ -71,25 +71,25 @@
         "playerId": "nhl:p_8478402",
         "playerName": "Connor McDavid",
         "teamId": "nhl:edm",
-        "value": 58
+        "value": 59
       },
       {
         "playerId": "nhl:p_8480803",
         "playerName": "Evan Bouchard",
         "teamId": "nhl:edm",
-        "value": 43
+        "value": 44
       },
       {
         "playerId": "nhl:p_8477934",
         "playerName": "Leon Draisaitl",
         "teamId": "nhl:edm",
-        "value": 39
+        "value": 41
       },
       {
         "playerId": "nhl:p_8484801",
         "playerName": "Macklin Celebrini",
         "teamId": "nhl:sjs",
-        "value": 39
+        "value": 40
       },
       {
         "playerId": "nhl:p_8479314",
@@ -109,7 +109,7 @@
         "playerId": "nhl:p_8481611",
         "playerName": "Pyotr Kochetkov",
         "teamId": "nhl:car",
-        "value": 1.81
+        "value": 1.82
       },
       {
         "playerId": "nhl:p_8479979",
@@ -159,7 +159,7 @@
         "playerId": "nhl:p_8481611",
         "playerName": "Pyotr Kochetkov",
         "teamId": "nhl:car",
-        "value": 0.912
+        "value": 0.911
       }
     ]
   }
