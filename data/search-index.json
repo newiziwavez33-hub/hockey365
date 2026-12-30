@@ -33,165 +33,21 @@
   },
   {
     "type": "team",
-    "id": "nhl:chi",
-    "title": "Чикаго Блэкхокс",
-    "subtitle": "Западная • Chicago",
-    "logo": "/assets/logos/teams/chi.svg",
-    "url": "/team/?id=nhl:chi",
-    "tokens": "чикаго блэкхокс chicago blackhawks chi chicago chikago blekkhoks"
+    "id": "khl:kunlun",
+    "title": "Куньлунь РС",
+    "subtitle": "Запад • Пекин / Мытищи",
+    "logo": "/assets/logos/teams/kunlun.png",
+    "url": "/team/?id=khl:kunlun",
+    "tokens": "куньлунь рс kunlun red star крс пекин / мытищи kunlun rs"
   },
   {
     "type": "team",
-    "id": "khl:severstal",
-    "title": "Северсталь",
-    "subtitle": "Запад • Череповец",
-    "logo": "/assets/logos/teams/severstal.png",
-    "url": "/team/?id=khl:severstal",
-    "tokens": "северсталь severstal cherepovets сев череповец severstal"
-  },
-  {
-    "type": "team",
-    "id": "nhl:nyi",
-    "title": "Нью-Йорк Айлендерс",
-    "subtitle": "Восточная • NY Islanders",
-    "logo": "/assets/logos/teams/nyi.svg",
-    "url": "/team/?id=nhl:nyi",
-    "tokens": "нью-йорк айлендерс new york islanders nyi ny islanders nyu-york aylenders"
-  },
-  {
-    "type": "team",
-    "id": "nhl:col",
-    "title": "Колорадо Эвеланш",
-    "subtitle": "Западная • Colorado",
-    "logo": "/assets/logos/teams/col.svg",
-    "url": "/team/?id=nhl:col",
-    "tokens": "колорадо эвеланш colorado avalanche col colorado kolorado evelansh"
-  },
-  {
-    "type": "team",
-    "id": "nhl:lak",
-    "title": "Лос-Анджелес Кингз",
-    "subtitle": "Западная • Los Angeles",
-    "logo": "/assets/logos/teams/lak.svg",
-    "url": "/team/?id=nhl:lak",
-    "tokens": "лос-анджелес кингз los angeles kings lak los angeles los-andzheles kingz"
-  },
-  {
-    "type": "team",
-    "id": "nhl:mtl",
-    "title": "Монреаль Канадиенс",
-    "subtitle": "Восточная • Montréal",
-    "logo": "/assets/logos/teams/mtl.svg",
-    "url": "/team/?id=nhl:mtl",
-    "tokens": "монреаль канадиенс montréal canadiens mtl montréal monreal kanadiens"
-  },
-  {
-    "type": "team",
-    "id": "nhl:uta",
-    "title": "Юта Хоккей Клаб",
-    "subtitle": "Западная • Utah",
-    "logo": "/assets/logos/teams/uta.svg",
-    "url": "/team/?id=nhl:uta",
-    "tokens": "юта хоккей клаб utah mammoth uta utah yuta khokkey klab"
-  },
-  {
-    "type": "team",
-    "id": "nhl:car",
-    "title": "Каролина Харрикейнз",
-    "subtitle": "Восточная • Carolina",
-    "logo": "/assets/logos/teams/car.svg",
-    "url": "/team/?id=nhl:car",
-    "tokens": "каролина харрикейнз carolina hurricanes car carolina karolina kharrikeynz"
-  },
-  {
-    "type": "team",
-    "id": "nhl:njd",
-    "title": "Нью-Джерси Девилз",
-    "subtitle": "Восточная • New Jersey",
-    "logo": "/assets/logos/teams/njd.svg",
-    "url": "/team/?id=nhl:njd",
-    "tokens": "нью-джерси девилз new jersey devils njd new jersey nyu-dzhersi devilz"
-  },
-  {
-    "type": "team",
-    "id": "nhl:dal",
-    "title": "Даллас Старз",
-    "subtitle": "Западная • Dallas",
-    "logo": "/assets/logos/teams/dal.svg",
-    "url": "/team/?id=nhl:dal",
-    "tokens": "даллас старз dallas stars dal dallas dallas starz"
-  },
-  {
-    "type": "team",
-    "id": "khl:ak-bars",
-    "title": "Ак Барс",
-    "subtitle": "Восток • Казань",
-    "logo": "/assets/logos/teams/ak-bars.png",
-    "url": "/team/?id=khl:ak-bars",
-    "tokens": "ак барс ak bars kazan акб казань ak bars"
-  },
-  {
-    "type": "team",
-    "id": "khl:barys",
-    "title": "Барыс",
-    "subtitle": "Восток • Астана",
-    "logo": "/assets/logos/teams/barys.png",
-    "url": "/team/?id=khl:barys",
-    "tokens": "барыс barys astana бар астана barys"
-  },
-  {
-    "type": "team",
-    "id": "khl:avangard",
-    "title": "Авангард",
-    "subtitle": "Восток • Омск",
-    "logo": "/assets/logos/teams/avangard.png",
-    "url": "/team/?id=khl:avangard",
-    "tokens": "авангард avangard omsk авг омск avangard"
-  },
-  {
-    "type": "team",
-    "id": "khl:lada",
-    "title": "Лада",
-    "subtitle": "Восток • Тольятти",
-    "logo": "/assets/logos/teams/lada.png",
-    "url": "/team/?id=khl:lada",
-    "tokens": "лада lada togliatti лад тольятти lada"
-  },
-  {
-    "type": "team",
-    "id": "khl:sochi",
-    "title": "ХК Сочи",
-    "subtitle": "Запад • Сочи",
-    "logo": "/assets/logos/teams/sochi.png",
-    "url": "/team/?id=khl:sochi",
-    "tokens": "хк сочи hc sochi соч сочи khk sochi"
-  },
-  {
-    "type": "team",
-    "id": "khl:dynamo-msk",
-    "title": "Динамо М",
-    "subtitle": "Запад • Москва",
-    "logo": "/assets/logos/teams/dynamo-msk.png",
-    "url": "/team/?id=khl:dynamo-msk",
-    "tokens": "динамо м dynamo moscow дин москва dinamo m"
-  },
-  {
-    "type": "team",
-    "id": "nhl:min",
-    "title": "Миннесота Уайлд",
-    "subtitle": "Западная • Minnesota",
-    "logo": "/assets/logos/teams/min.svg",
-    "url": "/team/?id=nhl:min",
-    "tokens": "миннесота уайлд minnesota wild min minnesota minnesota uayld"
-  },
-  {
-    "type": "team",
-    "id": "nhl:ott",
-    "title": "Оттава Сенаторз",
-    "subtitle": "Восточная • Ottawa",
-    "logo": "/assets/logos/teams/ott.svg",
-    "url": "/team/?id=nhl:ott",
-    "tokens": "оттава сенаторз ottawa senators ott ottawa ottava senatorz"
+    "id": "khl:salavat-yulaev",
+    "title": "Салават Юлаев",
+    "subtitle": "Восток • Уфа",
+    "logo": "/assets/logos/teams/salavat-yulaev.png",
+    "url": "/team/?id=khl:salavat-yulaev",
+    "tokens": "салават юлаев salavat yulaev ufa сюл уфа salavat yulaev"
   },
   {
     "type": "team",
@@ -204,75 +60,30 @@
   },
   {
     "type": "team",
-    "id": "khl:metallurg-mg",
-    "title": "Металлург Мг",
-    "subtitle": "Восток • Магнитогорск",
-    "logo": "/assets/logos/teams/metallurg-mg.png",
-    "url": "/team/?id=khl:metallurg-mg",
-    "tokens": "металлург мг metallurg magnitogorsk ммг магнитогорск metallurg mg"
+    "id": "nhl:nyr",
+    "title": "Нью-Йорк Рейнджерс",
+    "subtitle": "Восточная • NY Rangers",
+    "logo": "/assets/logos/teams/nyr.svg",
+    "url": "/team/?id=nhl:nyr",
+    "tokens": "нью-йорк рейнджерс new york rangers nyr ny rangers nyu-york reyndzhers"
   },
   {
     "type": "team",
-    "id": "khl:vityaz",
-    "title": "Витязь",
-    "subtitle": "Запад • Балашиха",
-    "logo": "/assets/logos/teams/vityaz.png",
-    "url": "/team/?id=khl:vityaz",
-    "tokens": "витязь vityaz balashikha вит балашиха vityaz"
+    "id": "khl:amur",
+    "title": "Амур",
+    "subtitle": "Восток • Хабаровск",
+    "logo": "/assets/logos/teams/amur.png",
+    "url": "/team/?id=khl:amur",
+    "tokens": "амур amur khabarovsk аму хабаровск amur"
   },
   {
     "type": "team",
-    "id": "khl:traktor",
-    "title": "Трактор",
-    "subtitle": "Восток • Челябинск",
-    "logo": "/assets/logos/teams/traktor.png",
-    "url": "/team/?id=khl:traktor",
-    "tokens": "трактор traktor chelyabinsk трк челябинск traktor"
-  },
-  {
-    "type": "team",
-    "id": "nhl:phi",
-    "title": "Филадельфия Флайерз",
-    "subtitle": "Восточная • Philadelphia",
-    "logo": "/assets/logos/teams/phi.svg",
-    "url": "/team/?id=nhl:phi",
-    "tokens": "филадельфия флайерз philadelphia flyers phi philadelphia filadelfiya flayerz"
-  },
-  {
-    "type": "team",
-    "id": "nhl:tor",
-    "title": "Торонто Мейпл Лифс",
-    "subtitle": "Восточная • Toronto",
-    "logo": "/assets/logos/teams/tor.svg",
-    "url": "/team/?id=nhl:tor",
-    "tokens": "торонто мейпл лифс toronto maple leafs tor toronto toronto meypl lifs"
-  },
-  {
-    "type": "team",
-    "id": "nhl:cgy",
-    "title": "Калгари Флэймз",
-    "subtitle": "Западная • Calgary",
-    "logo": "/assets/logos/teams/cgy.svg",
-    "url": "/team/?id=nhl:cgy",
-    "tokens": "калгари флэймз calgary flames cgy calgary kalgari fleymz"
-  },
-  {
-    "type": "team",
-    "id": "nhl:det",
-    "title": "Детройт Ред Уингз",
-    "subtitle": "Восточная • Detroit",
-    "logo": "/assets/logos/teams/det.svg",
-    "url": "/team/?id=nhl:det",
-    "tokens": "детройт ред уингз detroit red wings det detroit detroyt red uingz"
-  },
-  {
-    "type": "team",
-    "id": "nhl:edm",
-    "title": "Эдмонтон Ойлерз",
-    "subtitle": "Западная • Edmonton",
-    "logo": "/assets/logos/teams/edm.svg",
-    "url": "/team/?id=nhl:edm",
-    "tokens": "эдмонтон ойлерз edmonton oilers edm edmonton edmonton oylerz"
+    "id": "nhl:wsh",
+    "title": "Вашингтон Кэпиталз",
+    "subtitle": "Восточная • Washington",
+    "logo": "/assets/logos/teams/wsh.svg",
+    "url": "/team/?id=nhl:wsh",
+    "tokens": "вашингтон кэпиталз washington capitals wsh washington vashington kepitalz"
   },
   {
     "type": "team",
@@ -294,93 +105,21 @@
   },
   {
     "type": "team",
-    "id": "nhl:stl",
-    "title": "Сент-Луис Блюз",
-    "subtitle": "Западная • St. Louis",
-    "logo": "/assets/logos/teams/stl.svg",
-    "url": "/team/?id=nhl:stl",
-    "tokens": "сент-луис блюз st. louis blues stl st. louis sent-luis blyuz"
+    "id": "nhl:cbj",
+    "title": "Коламбус Блю Джекетс",
+    "subtitle": "Восточная • Columbus",
+    "logo": "/assets/logos/teams/cbj.svg",
+    "url": "/team/?id=nhl:cbj",
+    "tokens": "коламбус блю джекетс columbus blue jackets cbj columbus kolambus blyu dzhekets"
   },
   {
     "type": "team",
-    "id": "khl:spartak",
-    "title": "Спартак",
-    "subtitle": "Запад • Москва",
-    "logo": "/assets/logos/teams/spartak.png",
-    "url": "/team/?id=khl:spartak",
-    "tokens": "спартак spartak moscow спа москва spartak"
-  },
-  {
-    "type": "team",
-    "id": "khl:neftekhimik",
-    "title": "Нефтехимик",
-    "subtitle": "Восток • Нижнекамск",
-    "logo": "/assets/logos/teams/neftekhimik.png",
-    "url": "/team/?id=khl:neftekhimik",
-    "tokens": "нефтехимик neftekhimik nizhnekamsk нхк нижнекамск neftekhimik"
-  },
-  {
-    "type": "team",
-    "id": "khl:amur",
-    "title": "Амур",
-    "subtitle": "Восток • Хабаровск",
-    "logo": "/assets/logos/teams/amur.png",
-    "url": "/team/?id=khl:amur",
-    "tokens": "амур amur khabarovsk аму хабаровск amur"
-  },
-  {
-    "type": "team",
-    "id": "khl:ska",
-    "title": "СКА",
-    "subtitle": "Запад • Санкт-Петербург",
-    "logo": "/assets/logos/teams/ska.png",
-    "url": "/team/?id=khl:ska",
-    "tokens": "ска ska saint petersburg ска санкт-петербург ska"
-  },
-  {
-    "type": "team",
-    "id": "nhl:nsh",
-    "title": "Нэшвилл Предаторз",
-    "subtitle": "Западная • Nashville",
-    "logo": "/assets/logos/teams/nsh.svg",
-    "url": "/team/?id=nhl:nsh",
-    "tokens": "нэшвилл предаторз nashville predators nsh nashville neshvill predatorz"
-  },
-  {
-    "type": "team",
-    "id": "khl:lokomotiv",
-    "title": "Локомотив",
-    "subtitle": "Запад • Ярославль",
-    "logo": "/assets/logos/teams/lokomotiv.png",
-    "url": "/team/?id=khl:lokomotiv",
-    "tokens": "локомотив lokomotiv yaroslavl лок ярославль lokomotiv"
-  },
-  {
-    "type": "team",
-    "id": "nhl:wsh",
-    "title": "Вашингтон Кэпиталз",
-    "subtitle": "Восточная • Washington",
-    "logo": "/assets/logos/teams/wsh.svg",
-    "url": "/team/?id=nhl:wsh",
-    "tokens": "вашингтон кэпиталз washington capitals wsh washington vashington kepitalz"
-  },
-  {
-    "type": "team",
-    "id": "nhl:vgk",
-    "title": "Вегас Голден Найтс",
-    "subtitle": "Западная • Vegas",
-    "logo": "/assets/logos/teams/vgk.svg",
-    "url": "/team/?id=nhl:vgk",
-    "tokens": "вегас голден найтс vegas golden knights vgk vegas vegas golden nayts"
-  },
-  {
-    "type": "team",
-    "id": "nhl:bos",
-    "title": "Бостон Брюинз",
-    "subtitle": "Восточная • Boston",
-    "logo": "/assets/logos/teams/bos.svg",
-    "url": "/team/?id=nhl:bos",
-    "tokens": "бостон брюинз boston bruins bos boston boston bryuinz"
+    "id": "khl:vityaz",
+    "title": "Витязь",
+    "subtitle": "Запад • Балашиха",
+    "logo": "/assets/logos/teams/vityaz.png",
+    "url": "/team/?id=khl:vityaz",
+    "tokens": "витязь vityaz balashikha вит балашиха vityaz"
   },
   {
     "type": "team",
@@ -393,102 +132,30 @@
   },
   {
     "type": "team",
-    "id": "khl:dynamo-mns",
-    "title": "Динамо Мн",
-    "subtitle": "Запад • Минск",
-    "logo": "/assets/logos/teams/dynamo-mns.png",
-    "url": "/team/?id=khl:dynamo-mns",
-    "tokens": "динамо мн dinamo minsk мнс минск dinamo mn"
+    "id": "nhl:cgy",
+    "title": "Калгари Флэймз",
+    "subtitle": "Западная • Calgary",
+    "logo": "/assets/logos/teams/cgy.svg",
+    "url": "/team/?id=nhl:cgy",
+    "tokens": "калгари флэймз calgary flames cgy calgary kalgari fleymz"
   },
   {
     "type": "team",
-    "id": "nhl:nyr",
-    "title": "Нью-Йорк Рейнджерс",
-    "subtitle": "Восточная • NY Rangers",
-    "logo": "/assets/logos/teams/nyr.svg",
-    "url": "/team/?id=nhl:nyr",
-    "tokens": "нью-йорк рейнджерс new york rangers nyr ny rangers nyu-york reyndzhers"
+    "id": "khl:lada",
+    "title": "Лада",
+    "subtitle": "Восток • Тольятти",
+    "logo": "/assets/logos/teams/lada.png",
+    "url": "/team/?id=khl:lada",
+    "tokens": "лада lada togliatti лад тольятти lada"
   },
   {
     "type": "team",
-    "id": "khl:sibir",
-    "title": "Сибирь",
-    "subtitle": "Восток • Новосибирск",
-    "logo": "/assets/logos/teams/sibir.png",
-    "url": "/team/?id=khl:sibir",
-    "tokens": "сибирь sibir novosibirsk сиб новосибирск sibir"
-  },
-  {
-    "type": "team",
-    "id": "khl:torpedo",
-    "title": "Торпедо",
-    "subtitle": "Запад • Нижний Новгород",
-    "logo": "/assets/logos/teams/torpedo.png",
-    "url": "/team/?id=khl:torpedo",
-    "tokens": "торпедо torpedo nizhny novgorod тор нижний новгород torpedo"
-  },
-  {
-    "type": "team",
-    "id": "nhl:ana",
-    "title": "Анахайм Дакс",
-    "subtitle": "Западная • Anaheim",
-    "logo": "/assets/logos/teams/ana.svg",
-    "url": "/team/?id=nhl:ana",
-    "tokens": "анахайм дакс anaheim ducks ana anaheim anakhaym daks"
-  },
-  {
-    "type": "team",
-    "id": "nhl:van",
-    "title": "Ванкувер Кэнакс",
-    "subtitle": "Западная • Vancouver",
-    "logo": "/assets/logos/teams/van.svg",
-    "url": "/team/?id=nhl:van",
-    "tokens": "ванкувер кэнакс vancouver canucks van vancouver vankuver kenaks"
-  },
-  {
-    "type": "team",
-    "id": "khl:admiral",
-    "title": "Адмирал",
-    "subtitle": "Восток • Владивосток",
-    "logo": "/assets/logos/teams/admiral.png",
-    "url": "/team/?id=khl:admiral",
-    "tokens": "адмирал admiral vladivostok адм владивосток admiral"
-  },
-  {
-    "type": "team",
-    "id": "khl:salavat-yulaev",
-    "title": "Салават Юлаев",
-    "subtitle": "Восток • Уфа",
-    "logo": "/assets/logos/teams/salavat-yulaev.png",
-    "url": "/team/?id=khl:salavat-yulaev",
-    "tokens": "салават юлаев salavat yulaev ufa сюл уфа salavat yulaev"
-  },
-  {
-    "type": "team",
-    "id": "nhl:cbj",
-    "title": "Коламбус Блю Джекетс",
-    "subtitle": "Восточная • Columbus",
-    "logo": "/assets/logos/teams/cbj.svg",
-    "url": "/team/?id=nhl:cbj",
-    "tokens": "коламбус блю джекетс columbus blue jackets cbj columbus kolambus blyu dzhekets"
-  },
-  {
-    "type": "team",
-    "id": "nhl:wpg",
-    "title": "Виннипег Джетс",
-    "subtitle": "Западная • Winnipeg",
-    "logo": "/assets/logos/teams/wpg.svg",
-    "url": "/team/?id=nhl:wpg",
-    "tokens": "виннипег джетс winnipeg jets wpg winnipeg vinnipeg dzhets"
-  },
-  {
-    "type": "team",
-    "id": "nhl:pit",
-    "title": "Питтсбург Пингвинз",
-    "subtitle": "Восточная • Pittsburgh",
-    "logo": "/assets/logos/teams/pit.svg",
-    "url": "/team/?id=nhl:pit",
-    "tokens": "питтсбург пингвинз pittsburgh penguins pit pittsburgh pittsburg pingvinz"
+    "id": "khl:barys",
+    "title": "Барыс",
+    "subtitle": "Восток • Астана",
+    "logo": "/assets/logos/teams/barys.png",
+    "url": "/team/?id=khl:barys",
+    "tokens": "барыс barys astana бар астана barys"
   },
   {
     "type": "team",
@@ -501,21 +168,30 @@
   },
   {
     "type": "team",
-    "id": "nhl:fla",
-    "title": "Флорида Пантерз",
-    "subtitle": "Восточная • Florida",
-    "logo": "/assets/logos/teams/fla.svg",
-    "url": "/team/?id=nhl:fla",
-    "tokens": "флорида пантерз florida panthers fla florida florida panterz"
+    "id": "nhl:nyi",
+    "title": "Нью-Йорк Айлендерс",
+    "subtitle": "Восточная • NY Islanders",
+    "logo": "/assets/logos/teams/nyi.svg",
+    "url": "/team/?id=nhl:nyi",
+    "tokens": "нью-йорк айлендерс new york islanders nyi ny islanders nyu-york aylenders"
   },
   {
     "type": "team",
-    "id": "khl:kunlun",
-    "title": "Куньлунь РС",
-    "subtitle": "Запад • Пекин / Мытищи",
-    "logo": "/assets/logos/teams/kunlun.png",
-    "url": "/team/?id=khl:kunlun",
-    "tokens": "куньлунь рс kunlun red star крс пекин / мытищи kunlun rs"
+    "id": "nhl:tor",
+    "title": "Торонто Мейпл Лифс",
+    "subtitle": "Восточная • Toronto",
+    "logo": "/assets/logos/teams/tor.svg",
+    "url": "/team/?id=nhl:tor",
+    "tokens": "торонто мейпл лифс toronto maple leafs tor toronto toronto meypl lifs"
+  },
+  {
+    "type": "team",
+    "id": "nhl:nsh",
+    "title": "Нэшвилл Предаторз",
+    "subtitle": "Западная • Nashville",
+    "logo": "/assets/logos/teams/nsh.svg",
+    "url": "/team/?id=nhl:nsh",
+    "tokens": "нэшвилл предаторз nashville predators nsh nashville neshvill predatorz"
   },
   {
     "type": "team",
@@ -527,20 +203,328 @@
     "tokens": "автомобилист avtomobilist yekaterinburg авт екатеринбург avtomobilist"
   },
   {
-    "type": "player",
-    "id": "khl:p_isaev",
-    "title": "Даниил Исаев",
-    "subtitle": "#92 • Позиция: G",
-    "url": "/player/?id=khl:p_isaev",
-    "tokens": "даниил исаев daniil isayev g daniil isaev"
+    "type": "team",
+    "id": "khl:traktor",
+    "title": "Трактор",
+    "subtitle": "Восток • Челябинск",
+    "logo": "/assets/logos/teams/traktor.png",
+    "url": "/team/?id=khl:traktor",
+    "tokens": "трактор traktor chelyabinsk трк челябинск traktor"
   },
   {
-    "type": "player",
-    "id": "nhl:p_8477492",
-    "title": "Nathan MacKinnon",
-    "subtitle": "#29 • Позиция: C",
-    "url": "/player/?id=nhl:p_8477492",
-    "tokens": "nathan mackinnon nathan mackinnon c nathan mackinnon"
+    "type": "team",
+    "id": "nhl:vgk",
+    "title": "Вегас Голден Найтс",
+    "subtitle": "Западная • Vegas",
+    "logo": "/assets/logos/teams/vgk.svg",
+    "url": "/team/?id=nhl:vgk",
+    "tokens": "вегас голден найтс vegas golden knights vgk vegas vegas golden nayts"
+  },
+  {
+    "type": "team",
+    "id": "khl:neftekhimik",
+    "title": "Нефтехимик",
+    "subtitle": "Восток • Нижнекамск",
+    "logo": "/assets/logos/teams/neftekhimik.png",
+    "url": "/team/?id=khl:neftekhimik",
+    "tokens": "нефтехимик neftekhimik nizhnekamsk нхк нижнекамск neftekhimik"
+  },
+  {
+    "type": "team",
+    "id": "nhl:fla",
+    "title": "Флорида Пантерз",
+    "subtitle": "Восточная • Florida",
+    "logo": "/assets/logos/teams/fla.svg",
+    "url": "/team/?id=nhl:fla",
+    "tokens": "флорида пантерз florida panthers fla florida florida panterz"
+  },
+  {
+    "type": "team",
+    "id": "khl:avangard",
+    "title": "Авангард",
+    "subtitle": "Восток • Омск",
+    "logo": "/assets/logos/teams/avangard.png",
+    "url": "/team/?id=khl:avangard",
+    "tokens": "авангард avangard omsk авг омск avangard"
+  },
+  {
+    "type": "team",
+    "id": "nhl:phi",
+    "title": "Филадельфия Флайерз",
+    "subtitle": "Восточная • Philadelphia",
+    "logo": "/assets/logos/teams/phi.svg",
+    "url": "/team/?id=nhl:phi",
+    "tokens": "филадельфия флайерз philadelphia flyers phi philadelphia filadelfiya flayerz"
+  },
+  {
+    "type": "team",
+    "id": "khl:sochi",
+    "title": "ХК Сочи",
+    "subtitle": "Запад • Сочи",
+    "logo": "/assets/logos/teams/sochi.png",
+    "url": "/team/?id=khl:sochi",
+    "tokens": "хк сочи hc sochi соч сочи khk sochi"
+  },
+  {
+    "type": "team",
+    "id": "nhl:col",
+    "title": "Колорадо Эвеланш",
+    "subtitle": "Западная • Colorado",
+    "logo": "/assets/logos/teams/col.svg",
+    "url": "/team/?id=nhl:col",
+    "tokens": "колорадо эвеланш colorado avalanche col colorado kolorado evelansh"
+  },
+  {
+    "type": "team",
+    "id": "nhl:uta",
+    "title": "Юта Хоккей Клаб",
+    "subtitle": "Западная • Utah",
+    "logo": "/assets/logos/teams/uta.svg",
+    "url": "/team/?id=nhl:uta",
+    "tokens": "юта хоккей клаб utah mammoth uta utah yuta khokkey klab"
+  },
+  {
+    "type": "team",
+    "id": "khl:dynamo-mns",
+    "title": "Динамо Мн",
+    "subtitle": "Запад • Минск",
+    "logo": "/assets/logos/teams/dynamo-mns.png",
+    "url": "/team/?id=khl:dynamo-mns",
+    "tokens": "динамо мн dinamo minsk мнс минск dinamo mn"
+  },
+  {
+    "type": "team",
+    "id": "nhl:min",
+    "title": "Миннесота Уайлд",
+    "subtitle": "Западная • Minnesota",
+    "logo": "/assets/logos/teams/min.svg",
+    "url": "/team/?id=nhl:min",
+    "tokens": "миннесота уайлд minnesota wild min minnesota minnesota uayld"
+  },
+  {
+    "type": "team",
+    "id": "khl:ak-bars",
+    "title": "Ак Барс",
+    "subtitle": "Восток • Казань",
+    "logo": "/assets/logos/teams/ak-bars.png",
+    "url": "/team/?id=khl:ak-bars",
+    "tokens": "ак барс ak bars kazan акб казань ak bars"
+  },
+  {
+    "type": "team",
+    "id": "khl:ska",
+    "title": "СКА",
+    "subtitle": "Запад • Санкт-Петербург",
+    "logo": "/assets/logos/teams/ska.png",
+    "url": "/team/?id=khl:ska",
+    "tokens": "ска ska saint petersburg ска санкт-петербург ska"
+  },
+  {
+    "type": "team",
+    "id": "khl:lokomotiv",
+    "title": "Локомотив",
+    "subtitle": "Запад • Ярославль",
+    "logo": "/assets/logos/teams/lokomotiv.png",
+    "url": "/team/?id=khl:lokomotiv",
+    "tokens": "локомотив lokomotiv yaroslavl лок ярославль lokomotiv"
+  },
+  {
+    "type": "team",
+    "id": "nhl:stl",
+    "title": "Сент-Луис Блюз",
+    "subtitle": "Западная • St. Louis",
+    "logo": "/assets/logos/teams/stl.svg",
+    "url": "/team/?id=nhl:stl",
+    "tokens": "сент-луис блюз st. louis blues stl st. louis sent-luis blyuz"
+  },
+  {
+    "type": "team",
+    "id": "nhl:chi",
+    "title": "Чикаго Блэкхокс",
+    "subtitle": "Западная • Chicago",
+    "logo": "/assets/logos/teams/chi.svg",
+    "url": "/team/?id=nhl:chi",
+    "tokens": "чикаго блэкхокс chicago blackhawks chi chicago chikago blekkhoks"
+  },
+  {
+    "type": "team",
+    "id": "khl:spartak",
+    "title": "Спартак",
+    "subtitle": "Запад • Москва",
+    "logo": "/assets/logos/teams/spartak.png",
+    "url": "/team/?id=khl:spartak",
+    "tokens": "спартак spartak moscow спа москва spartak"
+  },
+  {
+    "type": "team",
+    "id": "khl:severstal",
+    "title": "Северсталь",
+    "subtitle": "Запад • Череповец",
+    "logo": "/assets/logos/teams/severstal.png",
+    "url": "/team/?id=khl:severstal",
+    "tokens": "северсталь severstal cherepovets сев череповец severstal"
+  },
+  {
+    "type": "team",
+    "id": "nhl:edm",
+    "title": "Эдмонтон Ойлерз",
+    "subtitle": "Западная • Edmonton",
+    "logo": "/assets/logos/teams/edm.svg",
+    "url": "/team/?id=nhl:edm",
+    "tokens": "эдмонтон ойлерз edmonton oilers edm edmonton edmonton oylerz"
+  },
+  {
+    "type": "team",
+    "id": "khl:torpedo",
+    "title": "Торпедо",
+    "subtitle": "Запад • Нижний Новгород",
+    "logo": "/assets/logos/teams/torpedo.png",
+    "url": "/team/?id=khl:torpedo",
+    "tokens": "торпедо torpedo nizhny novgorod тор нижний новгород torpedo"
+  },
+  {
+    "type": "team",
+    "id": "nhl:lak",
+    "title": "Лос-Анджелес Кингз",
+    "subtitle": "Западная • Los Angeles",
+    "logo": "/assets/logos/teams/lak.svg",
+    "url": "/team/?id=nhl:lak",
+    "tokens": "лос-анджелес кингз los angeles kings lak los angeles los-andzheles kingz"
+  },
+  {
+    "type": "team",
+    "id": "nhl:wpg",
+    "title": "Виннипег Джетс",
+    "subtitle": "Западная • Winnipeg",
+    "logo": "/assets/logos/teams/wpg.svg",
+    "url": "/team/?id=nhl:wpg",
+    "tokens": "виннипег джетс winnipeg jets wpg winnipeg vinnipeg dzhets"
+  },
+  {
+    "type": "team",
+    "id": "khl:dynamo-msk",
+    "title": "Динамо М",
+    "subtitle": "Запад • Москва",
+    "logo": "/assets/logos/teams/dynamo-msk.png",
+    "url": "/team/?id=khl:dynamo-msk",
+    "tokens": "динамо м dynamo moscow дин москва dinamo m"
+  },
+  {
+    "type": "team",
+    "id": "khl:sibir",
+    "title": "Сибирь",
+    "subtitle": "Восток • Новосибирск",
+    "logo": "/assets/logos/teams/sibir.png",
+    "url": "/team/?id=khl:sibir",
+    "tokens": "сибирь sibir novosibirsk сиб новосибирск sibir"
+  },
+  {
+    "type": "team",
+    "id": "nhl:det",
+    "title": "Детройт Ред Уингз",
+    "subtitle": "Восточная • Detroit",
+    "logo": "/assets/logos/teams/det.svg",
+    "url": "/team/?id=nhl:det",
+    "tokens": "детройт ред уингз detroit red wings det detroit detroyt red uingz"
+  },
+  {
+    "type": "team",
+    "id": "nhl:van",
+    "title": "Ванкувер Кэнакс",
+    "subtitle": "Западная • Vancouver",
+    "logo": "/assets/logos/teams/van.svg",
+    "url": "/team/?id=nhl:van",
+    "tokens": "ванкувер кэнакс vancouver canucks van vancouver vankuver kenaks"
+  },
+  {
+    "type": "team",
+    "id": "nhl:mtl",
+    "title": "Монреаль Канадиенс",
+    "subtitle": "Восточная • Montréal",
+    "logo": "/assets/logos/teams/mtl.svg",
+    "url": "/team/?id=nhl:mtl",
+    "tokens": "монреаль канадиенс montréal canadiens mtl montréal monreal kanadiens"
+  },
+  {
+    "type": "team",
+    "id": "nhl:dal",
+    "title": "Даллас Старз",
+    "subtitle": "Западная • Dallas",
+    "logo": "/assets/logos/teams/dal.svg",
+    "url": "/team/?id=nhl:dal",
+    "tokens": "даллас старз dallas stars dal dallas dallas starz"
+  },
+  {
+    "type": "team",
+    "id": "nhl:njd",
+    "title": "Нью-Джерси Девилз",
+    "subtitle": "Восточная • New Jersey",
+    "logo": "/assets/logos/teams/njd.svg",
+    "url": "/team/?id=nhl:njd",
+    "tokens": "нью-джерси девилз new jersey devils njd new jersey nyu-dzhersi devilz"
+  },
+  {
+    "type": "team",
+    "id": "nhl:car",
+    "title": "Каролина Харрикейнз",
+    "subtitle": "Восточная • Carolina",
+    "logo": "/assets/logos/teams/car.svg",
+    "url": "/team/?id=nhl:car",
+    "tokens": "каролина харрикейнз carolina hurricanes car carolina karolina kharrikeynz"
+  },
+  {
+    "type": "team",
+    "id": "khl:admiral",
+    "title": "Адмирал",
+    "subtitle": "Восток • Владивосток",
+    "logo": "/assets/logos/teams/admiral.png",
+    "url": "/team/?id=khl:admiral",
+    "tokens": "адмирал admiral vladivostok адм владивосток admiral"
+  },
+  {
+    "type": "team",
+    "id": "nhl:ott",
+    "title": "Оттава Сенаторз",
+    "subtitle": "Восточная • Ottawa",
+    "logo": "/assets/logos/teams/ott.svg",
+    "url": "/team/?id=nhl:ott",
+    "tokens": "оттава сенаторз ottawa senators ott ottawa ottava senatorz"
+  },
+  {
+    "type": "team",
+    "id": "nhl:ana",
+    "title": "Анахайм Дакс",
+    "subtitle": "Западная • Anaheim",
+    "logo": "/assets/logos/teams/ana.svg",
+    "url": "/team/?id=nhl:ana",
+    "tokens": "анахайм дакс anaheim ducks ana anaheim anakhaym daks"
+  },
+  {
+    "type": "team",
+    "id": "nhl:bos",
+    "title": "Бостон Брюинз",
+    "subtitle": "Восточная • Boston",
+    "logo": "/assets/logos/teams/bos.svg",
+    "url": "/team/?id=nhl:bos",
+    "tokens": "бостон брюинз boston bruins bos boston boston bryuinz"
+  },
+  {
+    "type": "team",
+    "id": "khl:metallurg-mg",
+    "title": "Металлург Мг",
+    "subtitle": "Восток • Магнитогорск",
+    "logo": "/assets/logos/teams/metallurg-mg.png",
+    "url": "/team/?id=khl:metallurg-mg",
+    "tokens": "металлург мг metallurg magnitogorsk ммг магнитогорск metallurg mg"
+  },
+  {
+    "type": "team",
+    "id": "nhl:pit",
+    "title": "Питтсбург Пингвинз",
+    "subtitle": "Восточная • Pittsburgh",
+    "logo": "/assets/logos/teams/pit.svg",
+    "url": "/team/?id=nhl:pit",
+    "tokens": "питтсбург пингвинз pittsburgh penguins pit pittsburgh pittsburg pingvinz"
   },
   {
     "type": "player",
@@ -552,19 +536,11 @@
   },
   {
     "type": "player",
-    "id": "nhl:p_8478402",
-    "title": "Connor McDavid",
-    "subtitle": "#97 • Позиция: C",
-    "url": "/player/?id=nhl:p_8478402",
-    "tokens": "connor mcdavid connor mcdavid c connor mcdavid"
-  },
-  {
-    "type": "player",
-    "id": "nhl:p_8480069",
-    "title": "Cale Makar",
-    "subtitle": "#8 • Позиция: D",
-    "url": "/player/?id=nhl:p_8480069",
-    "tokens": "cale makar cale makar d cale makar"
+    "id": "khl:p_goldobin",
+    "title": "Николай Голдобин",
+    "subtitle": "#87 • Позиция: RW",
+    "url": "/player/?id=khl:p_goldobin",
+    "tokens": "николай голдобин nikolai goldobin rw nikolay goldobin"
   },
   {
     "type": "player",
@@ -584,35 +560,19 @@
   },
   {
     "type": "player",
-    "id": "khl:p_gusev",
-    "title": "Никита Гусев",
-    "subtitle": "#97 • Позиция: LW",
-    "url": "/player/?id=khl:p_gusev",
-    "tokens": "никита гусев nikita gusev lw nikita gusev"
+    "id": "nhl:p_8478048",
+    "title": "Igor Shesterkin",
+    "subtitle": "#31 • Позиция: G",
+    "url": "/player/?id=nhl:p_8478048",
+    "tokens": "igor shesterkin igor shesterkin g igor shesterkin"
   },
   {
     "type": "player",
-    "id": "khl:p_radulov",
-    "title": "Александр Радулов",
-    "subtitle": "#47 • Позиция: RW",
-    "url": "/player/?id=khl:p_radulov",
-    "tokens": "александр радулов alexander radulov rw aleksandr radulov"
-  },
-  {
-    "type": "player",
-    "id": "nhl:p_8479318",
-    "title": "Auston Matthews",
-    "subtitle": "#34 • Позиция: C",
-    "url": "/player/?id=nhl:p_8479318",
-    "tokens": "auston matthews auston matthews c auston matthews"
-  },
-  {
-    "type": "player",
-    "id": "khl:p_goldobin",
-    "title": "Николай Голдобин",
-    "subtitle": "#87 • Позиция: RW",
-    "url": "/player/?id=khl:p_goldobin",
-    "tokens": "николай голдобин nikolai goldobin rw nikolay goldobin"
+    "id": "nhl:p_8477492",
+    "title": "Nathan MacKinnon",
+    "subtitle": "#29 • Позиция: C",
+    "url": "/player/?id=nhl:p_8477492",
+    "tokens": "nathan mackinnon nathan mackinnon c nathan mackinnon"
   },
   {
     "type": "player",
@@ -624,11 +584,211 @@
   },
   {
     "type": "player",
-    "id": "nhl:p_8478048",
-    "title": "Igor Shesterkin",
-    "subtitle": "#31 • Позиция: G",
-    "url": "/player/?id=nhl:p_8478048",
-    "tokens": "igor shesterkin igor shesterkin g igor shesterkin"
+    "id": "khl:p_isaev",
+    "title": "Даниил Исаев",
+    "subtitle": "#92 • Позиция: G",
+    "url": "/player/?id=khl:p_isaev",
+    "tokens": "даниил исаев daniil isayev g daniil isaev"
+  },
+  {
+    "type": "player",
+    "id": "khl:p_gusev",
+    "title": "Никита Гусев",
+    "subtitle": "#97 • Позиция: LW",
+    "url": "/player/?id=khl:p_gusev",
+    "tokens": "никита гусев nikita gusev lw nikita gusev"
+  },
+  {
+    "type": "player",
+    "id": "nhl:p_8480069",
+    "title": "Cale Makar",
+    "subtitle": "#8 • Позиция: D",
+    "url": "/player/?id=nhl:p_8480069",
+    "tokens": "cale makar cale makar d cale makar"
+  },
+  {
+    "type": "player",
+    "id": "nhl:p_8479318",
+    "title": "Auston Matthews",
+    "subtitle": "#34 • Позиция: C",
+    "url": "/player/?id=nhl:p_8479318",
+    "tokens": "auston matthews auston matthews c auston matthews"
+  },
+  {
+    "type": "player",
+    "id": "nhl:p_8478402",
+    "title": "Connor McDavid",
+    "subtitle": "#97 • Позиция: C",
+    "url": "/player/?id=nhl:p_8478402",
+    "tokens": "connor mcdavid connor mcdavid c connor mcdavid"
+  },
+  {
+    "type": "player",
+    "id": "khl:p_radulov",
+    "title": "Александр Радулов",
+    "subtitle": "#47 • Позиция: RW",
+    "url": "/player/?id=khl:p_radulov",
+    "tokens": "александр радулов alexander radulov rw aleksandr radulov"
+  },
+  {
+    "type": "news",
+    "id": "news-6760892",
+    "title": "Инсайдер НХЛ Фридман назвал причину конфликта между Кучеровым и тренером «Тампы»",
+    "subtitle": "Инсайдер Эллиотт Фридман предположил, с чем связано отстранение российского напа...",
+    "url": "/news/?id=news-6760892",
+    "tokens": "инсайдер нхл фридман назвал причину конфликта между кучеровым и тренером «тампы» хоккей нхл тампа-бэй лайтнинг никита кучеров эллиотт фридман жюльен брисбуа"
+  },
+  {
+    "type": "news",
+    "id": "news-6760890",
+    "title": "Норвегия, заменившая Россию на МЧМ-2027, потерпела четвёртое поражение подряд на турнире",
+    "subtitle": "Завершился матч группового этапа молодёжного чемпионата мира по хоккею 2027 года...",
+    "url": "/news/?id=news-6760890",
+    "tokens": "норвегия, заменившая россию на мчм-2027, потерпела четвертое поражение подряд на турнире хоккей мчм по хоккею 2027 молодежная сборная латвии – хоккей молодежная сборная норвегии – хоккей"
+  },
+  {
+    "type": "news",
+    "id": "news-6760834",
+    "title": "«Тампа» разрешила Никите Кучерову вести переговоры с другими клубами",
+    "subtitle": "Агент Дэн Мильштейн, представляющий интересы нападающего «Тампа-Бэй Лайтнинг» Ни...",
+    "url": "/news/?id=news-6760834",
+    "tokens": "«тампа» разрешила никите кучерову вести переговоры с другими клубами хоккей нхл тампа-бэй лайтнинг никита кучеров дэн мильштейн"
+  },
+  {
+    "type": "news",
+    "id": "news-6760826",
+    "title": "«Тампа» отстранила Никиту Кучерова за неподобающее поведение, он больше не сыграет за клуб",
+    "subtitle": "Генеральный менеджер «Тампа-Бэй Лайтнинг» Жюльен БрисБуа заявил, что нападающий ...",
+    "url": "/news/?id=news-6760826",
+    "tokens": "«тампа» отстранила никиту кучерова за неподобающее поведение, он больше не сыграет за клуб хоккей нхл тампа-бэй лайтнинг никита кучеров жюльен брисбуа"
+  },
+  {
+    "type": "news",
+    "id": "news-6760788",
+    "title": "Результаты матчей КХЛ на 30 декабря 2026 года",
+    "subtitle": "Сегодня, 30 декабря, продолжился регулярный чемпионат Фонбет Континентальной хок...",
+    "url": "/news/?id=news-6760788",
+    "tokens": "результаты матчей кхл на 30 декабря 2026 года хоккей кхл ак барс металлург мг локомотив сибирь динамо минск торпедо автомобилист северсталь амур адмирал сочи лада"
+  },
+  {
+    "type": "news",
+    "id": "news-6760812",
+    "title": "Главный тренер «Торпедо» Исаков прокомментировал победу над «Северсталью»",
+    "subtitle": "Главный тренер «Торпедо» Алексей Исаков оценил домашнюю победу над «Северсталью»...",
+    "url": "/news/?id=news-6760812",
+    "tokens": "главный тренер «торпедо» исаков прокомментировал победу над «северсталью» хоккей кхл торпедо северсталь алексей исаков"
+  },
+  {
+    "type": "news",
+    "id": "news-6760796",
+    "title": "Андрей Козырев назвал причины поражения «Северстали» от «Торпедо»",
+    "subtitle": "Главный тренер ХК «Северсталь» Андрей Козырев прокомментировал поражение от «Тор...",
+    "url": "/news/?id=news-6760796",
+    "tokens": "андрей козырев назвал причины поражения «северстали» от «торпедо» хоккей кхл торпедо северсталь андрей козырев"
+  },
+  {
+    "type": "news",
+    "id": "news-6760782",
+    "title": "«Думаю, все будут употреблять майонезные салаты». Брылин — об отдыхе игроков «Динамо»",
+    "subtitle": "Главный тренер минского «Динамо» Сергей Брылин оценил домашнюю победу над «Ладой...",
+    "url": "/news/?id=news-6760782",
+    "tokens": "«думаю, все будут употреблять майонезные салаты». брылин — об отдыхе игроков «динамо» хоккей кхл динамо минск лада сергей брылин"
+  },
+  {
+    "type": "news",
+    "id": "news-6760758",
+    "title": "«Это дорогого стоит». Гончарук — о командной игре «Торпедо» во встрече с «Северсталью»",
+    "subtitle": "Нападающий «Торпедо» Сергей Гончарук оценил победную встречу с «Северсталью» (5:...",
+    "url": "/news/?id=news-6760758",
+    "tokens": "«это дорогого стоит». гончарук — о командной игре «торпедо» во встрече с «северсталью» хоккей кхл торпедо северсталь сергей гончарук"
+  },
+  {
+    "type": "news",
+    "id": "news-6760764",
+    "title": "«В последнее время «Локомотив» играл авантюрно». Квартальнов после поражения от «Ак Барса»",
+    "subtitle": "Главный тренер «Локомотива» Дмитрий Квартальнов прокомментировал поражение от «А...",
+    "url": "/news/?id=news-6760764",
+    "tokens": "«в последнее время «локомотив» играл авантюрно». квартальнов после поражения от «ак барса» хоккей кхл ак барс локомотив дмитрий квартальнов"
+  },
+  {
+    "type": "news",
+    "id": "news-6760726",
+    "title": "Двукратная чемпионка Европы Кавагути отметила качество льда на «Волга-Арене»",
+    "subtitle": "Двукратная чемпионка Европы по фигурному катанию в соревнованиях спортивных пар ...",
+    "url": "/news/?id=news-6760726",
+    "tokens": "двукратная чемпионка европы кавагути отметила качество льда на «волга-арене» фигурное катание прочие турниры хоккей кхл торпедо северсталь юко кавагути"
+  },
+  {
+    "type": "news",
+    "id": "news-6760710",
+    "title": "Главный тренер «Ак Барса» Гатиятулин высказался о шестой победе казанского клуба подряд",
+    "subtitle": "Главный тренер «Ак Барса» Анвар Гатиятулин прокомментировал победу над «Локомоти...",
+    "url": "/news/?id=news-6760710",
+    "tokens": "главный тренер «ак барса» гатиятулин высказался о шестой победе казанского клуба подряд хоккей кхл ак барс локомотив анвар гатиятулин"
+  },
+  {
+    "type": "news",
+    "id": "news-6760708",
+    "title": "Никита Щитов назвал главное открытие текущего сезона КХЛ",
+    "subtitle": "Бывший хоккеист клубов Континентальной хоккейной лиги Никита Щитов высказался об...",
+    "url": "/news/?id=news-6760708",
+    "tokens": "никита щитов назвал главное открытие текущего сезона кхл хоккей кхл салават юлаев никита щитов александр жаровский"
+  },
+  {
+    "type": "news",
+    "id": "news-6760672",
+    "title": "Минское «Динамо» дома было сильнее «Лады» и одержало седьмую победу кряду",
+    "subtitle": "Сегодня, 30 декабря, в Минске на стадионе «Минск-Арена» состоялся матч регулярно...",
+    "url": "/news/?id=news-6760672",
+    "tokens": "минское «динамо» дома было сильнее «лады» и одержало седьмую победу кряду хоккей кхл видео динамо минск лада"
+  },
+  {
+    "type": "news",
+    "id": "news-6760660",
+    "title": "«Ак Барс» одержал шестую победу подряд, одолев в гостях «Локомотив»",
+    "subtitle": "Сегодня, 30 декабря, в Ярославле на стадионе «Арена-2000-Локомотив» состоялся ма...",
+    "url": "/news/?id=news-6760660",
+    "tokens": "«ак барс» одержал шестую победу подряд, одолев в гостях «локомотив» хоккей кхл видео ак барс локомотив"
+  },
+  {
+    "type": "news",
+    "id": "news-6760664",
+    "title": "«Торпедо» обыграло дома «Северсталь», забросив пять шайб, Ткачёв оформил дубль",
+    "subtitle": "Сегодня, 30 декабря, в Нижнем Новгороде на стадионе «Волга-Арена» состоялся матч...",
+    "url": "/news/?id=news-6760664",
+    "tokens": "«торпедо» обыграло дома «северсталь», забросив пять шайб, ткачев оформил дубль хоккей кхл видео торпедо северсталь владимир ткачев-1993"
+  },
+  {
+    "type": "news",
+    "id": "news-6760658",
+    "title": "Сергачёв — о переходе в «Юту»: я был очень расстроен, думал, что проведу карьеру в «Тампе»",
+    "subtitle": "Защитник «Юты Маммот» Михаил Сергачёв рассказал о своих впечатлениях после обмен...",
+    "url": "/news/?id=news-6760658",
+    "tokens": "сергачев — о переходе в «юту»: я был очень расстроен, думал, что проведу карьеру в «тампе» хоккей нхл тампа-бэй лайтнинг михаил сергачев юта маммот"
+  },
+  {
+    "type": "news",
+    "id": "news-6760242",
+    "title": "«Айлендерс» — «Вашингтон»: онлайн-трансляция матча НХЛ начнётся в 00:00 мск",
+    "subtitle": "В ночь на 31 декабря продолжится регулярный чемпионат Национальной хоккейной лиг...",
+    "url": "/news/?id=news-6760242",
+    "tokens": "«айлендерс» — «вашингтон»: онлайн-трансляция матча нхл начнется в 00:00 мск хоккей нхл вашингтон кэпиталз нью-йорк айлендерс"
+  },
+  {
+    "type": "news",
+    "id": "news-6760644",
+    "title": "«Ак Барс» впервые в сезоне забросил шайбу в меньшинстве",
+    "subtitle": "Сегодня, 30 декабря, на льду «Арены-2000-Локомотив» в Ярославле проходит матч ре...",
+    "url": "/news/?id=news-6760644",
+    "tokens": "«ак барс» впервые в сезоне забросил шайбу в меньшинстве хоккей кхл видео ак барс локомотив илья сафонов"
+  },
+  {
+    "type": "news",
+    "id": "news-6760628",
+    "title": "Голкипер Илья Сорокин после травмы может сыграть в матче с «Вашингтоном»",
+    "subtitle": "Российский вратарь «Нью-Йорк Айлендерс» Илья Сорокин должен вернуться в состав к...",
+    "url": "/news/?id=news-6760628",
+    "tokens": "голкипер илья сорокин после травмы может сыграть в матче с «вашингтоном» хоккей нхл вашингтон кэпиталз нью-йорк айлендерс илья сорокин питер дебур"
   },
   {
     "type": "news",
@@ -717,165 +877,5 @@
     "subtitle": "Российский нападающий «Питтсбург Пингвинз» Евгений Малкин высказался о наставнич...",
     "url": "/news/?id=news-6760470",
     "tokens": "евгений малкин заявил, что старается быть примером для молодых хоккеистов «питтсбурга» хоккей нхл питтсбург пингвинз евгений малкин"
-  },
-  {
-    "type": "news",
-    "id": "news-6760446",
-    "title": "Экс-капитан «Сибири» Егор Аланов в результате обмена перешёл в СКА",
-    "subtitle": "Хоккейный клуб «Сибирь» совершил обмен на денежную компенсацию с хоккейным клубо...",
-    "url": "/news/?id=news-6760446",
-    "tokens": "экс-капитан «сибири» егор аланов в результате обмена перешел в ска хоккей кхл ска сибирь переходы — хоккей егор аланов"
-  },
-  {
-    "type": "news",
-    "id": "news-6760432",
-    "title": "«Адмирал» объявил об уходе Олега Браташа с поста главного тренера",
-    "subtitle": "Хоккейный клуб «Адмирал» и главный тренер Олег Браташ приняли решение прекратить...",
-    "url": "/news/?id=news-6760432",
-    "tokens": "«адмирал» объявил об уходе олега браташа с поста главного тренера хоккей кхл адмирал олег браташ виктор гордиюк"
-  },
-  {
-    "type": "news",
-    "id": "news-6760418",
-    "title": "Крикунов назвал условие, при котором московское «Динамо» поборется за Кубок Гагарина",
-    "subtitle": "Бывший главный тренер сборной России Владимир Крикунов высказался о шансах моско...",
-    "url": "/news/?id=news-6760418",
-    "tokens": "крикунов назвал условие, при котором московское «динамо» поборется за кубок гагарина хоккей кхл динамо москва владимир крикунов владислав подъяпольский"
-  },
-  {
-    "type": "news",
-    "id": "news-6760378",
-    "title": "Савиков: половина сезона получилась ужасной, для СКА непозволительно находиться так низко",
-    "subtitle": "Защитник СКА Егор Савиков высказался об игре армейского клуба в текущем регулярн...",
-    "url": "/news/?id=news-6760378",
-    "tokens": "савиков: половина сезона получилась ужасной, для ска непозволительно находиться так низко хоккей кхл ска егор савиков"
-  },
-  {
-    "type": "news",
-    "id": "news-6759568",
-    "title": "«Локомотив» — «Ак Барс»: онлайн-трансляция матча КХЛ начнётся в 19:30 мск",
-    "subtitle": "Сегодня, 30 декабря, на льду «Арены-2000-Локомотив» в Ярославле состоится матч р...",
-    "url": "/news/?id=news-6759568",
-    "tokens": "«локомотив» — «ак барс»: онлайн-трансляция матча кхл начнется в 19:30 мск хоккей кхл ак барс локомотив"
-  },
-  {
-    "type": "news",
-    "id": "news-6760350",
-    "title": "Главный тренер «Сибири» назвал ключевой момент в победной игре с «Адмиралом»",
-    "subtitle": "Главный тренер «Сибири» Ярослав Люзенков высказался о гостевой игре с «Адмиралом...",
-    "url": "/news/?id=news-6760350",
-    "tokens": "главный тренер «сибири» назвал ключевой момент в победной игре с «адмиралом» хоккей кхл сибирь адмирал ярослав люзенков"
-  },
-  {
-    "type": "news",
-    "id": "news-6760356",
-    "title": "Олег Браташ отправлен в отставку с поста главного тренера «Адмирала»",
-    "subtitle": "Как стало известно «Чемпионату», Олег Браташ отправлен в отставку с поста главно...",
-    "url": "/news/?id=news-6760356",
-    "tokens": "олег браташ отправлен в отставку с поста главного тренера «адмирала» хоккей кхл эксклюзив олег браташ"
-  },
-  {
-    "type": "news",
-    "id": "news-6759214",
-    "title": "«Это невероятно. Такое ощущение, что ему всё ещё 18 лет». Чинахов — об игре Малкина",
-    "subtitle": "Нападающий «Питтсбург Пингвинз» Егор Чинахов высказался об игре соотечественника...",
-    "url": "/news/?id=news-6759214",
-    "tokens": "«это невероятно. такое ощущение, что ему все еще 18 лет». чинахов — об игре малкина хоккей нхл питтсбург пингвинз евгений малкин егор чинахов"
-  },
-  {
-    "type": "news",
-    "id": "news-6760288",
-    "title": "В «Сан-Хосе» высказались о сроках возвращения травмированного Ярослава Аскарова",
-    "subtitle": "Главный тренер «Сан-Хосе Шаркс» Райан Варсофски заявил, что в клубе ожидают возв...",
-    "url": "/news/?id=news-6760288",
-    "tokens": "в «сан-хосе» высказались о сроках возвращения травмированного ярослава аскарова хоккей нхл сан-хосе шаркс травмы — хоккей ярослав аскаров райан варсофски"
-  },
-  {
-    "type": "news",
-    "id": "news-6760012",
-    "title": "Лэйн Хатсон установил рекорд «Монреаля» по очкам защитника за календарный год",
-    "subtitle": "Защитник «Монреаль Канадиенс» Лэйн Хатсон отметился заброшенной шайбой в матче с...",
-    "url": "/news/?id=news-6760012",
-    "tokens": "лэйн хатсон установил рекорд «монреаля» по очкам защитника за календарный год хоккей нхл монреаль канадиенс лэйн хатсон"
-  },
-  {
-    "type": "news",
-    "id": "news-6760024",
-    "title": "Федерация хоккея Финляндии резко осудила решение шести клубов о создании новой лиги",
-    "subtitle": "Президент Федерации хоккея Финляндии Хейкки Хиетанен резко осудил решение шести ...",
-    "url": "/news/?id=news-6760024",
-    "tokens": "федерация хоккея финляндии резко осудила решение шести клубов о создании новой лиги хоккей прочие турниры сборная финляндии — хоккей"
-  },
-  {
-    "type": "news",
-    "id": "news-6760246",
-    "title": "ХК СКА объявил об изменениях в тренерском штабе команды",
-    "subtitle": "В тренерский штаб СКА вошёл Евгений Полозов, сообщает пресс-служба клуба....",
-    "url": "/news/?id=news-6760246",
-    "tokens": "хк ска объявил об изменениях в тренерском штабе команды хоккей кхл ска"
-  },
-  {
-    "type": "news",
-    "id": "news-6760212",
-    "title": "«Сибирь» обыграла «Адмирал» и одержала четвёртую победу подряд",
-    "subtitle": "Сегодня, 30 декабря, во Владивостоке на стадионе «Фетисов-Арена» состоялся матч ...",
-    "url": "/news/?id=news-6760212",
-    "tokens": "«сибирь» обыграла «адмирал» и одержала четвертую победу подряд хоккей кхл сибирь адмирал"
-  },
-  {
-    "type": "news",
-    "id": "news-6760190",
-    "title": "«Амур» обыграл «Сочи», едва не упустив победу со счёта 4:0",
-    "subtitle": "Сегодня, 30 декабря, в Хабаровске на стадионе «Платинум-Арена» состоялся матч ре...",
-    "url": "/news/?id=news-6760190",
-    "tokens": "«амур» обыграл «сочи», едва не упустив победу со счета 4:0 хоккей кхл амур сочи"
-  },
-  {
-    "type": "news",
-    "id": "news-6759564",
-    "title": "«Автомобилист» — «Металлург»: онлайн-трансляция матча КХЛ начнётся в 17:00 мск",
-    "subtitle": "Сегодня, 30 декабря, в Екатеринбурге на стадионе «УГМК-Арена» состоится матч рег...",
-    "url": "/news/?id=news-6759564",
-    "tokens": "«автомобилист» — «металлург»: онлайн-трансляция матча кхл начнется в 17:00 мск хоккей кхл металлург мг автомобилист"
-  },
-  {
-    "type": "news",
-    "id": "news-6760000",
-    "title": "Жерар Галлан поделился эмоциями от победы «Торонто» в первом матче под его руководством",
-    "subtitle": "Исполняющий обязанности главного тренера «Торонто Мэйпл Лифс» Жерар Галлан оцени...",
-    "url": "/news/?id=news-6760000",
-    "tokens": "жерар галлан поделился эмоциями от победы «торонто» в первом матче под его руководством хоккей нхл торонто мэйпл лифс анахайм дакс жерар галлан"
-  },
-  {
-    "type": "news",
-    "id": "news-6759990",
-    "title": "Подколзин вступился за Макдэвида после жёсткого силового приёма Тома Уилсона",
-    "subtitle": "В первом периоде матча «Вашингтон Кэпиталз» — «Эдмонтон Ойлерз» состоялась потас...",
-    "url": "/news/?id=news-6759990",
-    "tokens": "подколзин вступился за макдэвида после жесткого силового приема тома уилсона хоккей нхл вашингтон кэпиталз эдмонтон ойлерз коннор макдэвид василий подколзин том уилсон"
-  },
-  {
-    "type": "news",
-    "id": "news-6759554",
-    "title": "«Выпью апельсинового сока, съем колбаски». Вратарь «Спартака» — о встрече Нового года",
-    "subtitle": "Вратарь «Спартака» Александр Георгиев рассказал, как планирует встретить Новый г...",
-    "url": "/news/?id=news-6759554",
-    "tokens": "«выпью апельсинового сока, съем колбаски». вратарь «спартака» — о встрече нового года хоккей кхл спартак александр георгиев"
-  },
-  {
-    "type": "news",
-    "id": "news-6759980",
-    "title": "«Пробовал салат с ветчиной и майонезом». Канадский защитник ЦСКА — о новогодних блюдах",
-    "subtitle": "Канадский защитник ЦСКА Роберт Хэмилтон рассказал, какие традиционные новогодние...",
-    "url": "/news/?id=news-6759980",
-    "tokens": "«пробовал салат с ветчиной и майонезом». канадский защитник цска — о новогодних блюдах хоккей кхл эксклюзив цска роб хэмилтон"
-  },
-  {
-    "type": "news",
-    "id": "news-6759920",
-    "title": "«Он чувствует себя всё увереннее». Главный тренер «Рейнджерс» оценил игру Дорофеева",
-    "subtitle": "Главный тренер «Нью-Йорк Рейнджерс» Майк Салливан оценил игру российского напада...",
-    "url": "/news/?id=news-6759920",
-    "tokens": "«он чувствует себя все увереннее». главный тренер «рейнджерс» оценил игру дорофеева хоккей нхл нью-йорк рейнджерс майк салливан павел дорофеев"
   }
 ]
