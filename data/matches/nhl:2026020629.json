@@ -6,31 +6,260 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-30T00:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "LIVE",
+  "period": 3,
+  "clock": "00:00",
   "finishedIn": null,
   "home": {
     "id": "nhl:nyr",
-    "score": null,
+    "score": 5,
     "periods": [],
-    "shots": null
+    "shots": 26
   },
   "away": {
     "id": "nhl:det",
-    "score": null,
+    "score": 4,
     "periods": [],
-    "shots": null
+    "shots": 26
   },
   "arena": "Madison Square Garden",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "01:27",
+      "team": "home",
+      "playerId": "nhl:p_8475765",
+      "playerName": "Vladimir Tarasenko",
+      "assists": [
+        "nhl:p_8482157",
+        "nhl:p_8480802"
+      ],
+      "score": "1-0",
+      "order": 32
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "04:39",
+      "team": "home",
+      "playerId": "nhl:p_8478882",
+      "playerName": "Vladislav Gavrikov",
+      "assists": [
+        "nhl:p_8475765",
+        "nhl:p_8480802"
+      ],
+      "score": "2-0",
+      "order": 70
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "05:28",
+      "team": "away",
+      "playerId": "nhl:p_8484794",
+      "playerName": "Michael Brandsegg-Nygård",
+      "minutes": 2,
+      "reason": "tripping",
+      "order": 83
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "09:37",
+      "team": "away",
+      "playerId": "nhl:p_8475279",
+      "playerName": "Ben Chiarot",
+      "assists": [
+        "nhl:p_8481523",
+        "nhl:p_8478434"
+      ],
+      "score": "2-1",
+      "order": 144
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "14:13",
+      "team": "away",
+      "playerId": "nhl:p_8477429",
+      "playerName": "Andrew Copp",
+      "minutes": 2,
+      "reason": "high-sticking",
+      "order": 202
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "16:03",
+      "team": "home",
+      "playerId": "nhl:p_8481604",
+      "playerName": "Pavel Dorofeyev",
+      "assists": [
+        "nhl:p_8480434",
+        "nhl:p_8482157"
+      ],
+      "score": "3-1",
+      "order": 226
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "05:06",
+      "team": "away",
+      "playerId": "nhl:p_8475279",
+      "playerName": "Ben Chiarot",
+      "minutes": 2,
+      "reason": "hooking",
+      "order": 348
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "06:13",
+      "team": "home",
+      "playerId": "nhl:p_8482109",
+      "playerName": "Alexis Lafrenière",
+      "assists": [
+        "nhl:p_8476468",
+        "nhl:p_8476459"
+      ],
+      "score": "4-1",
+      "order": 360
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "06:32",
+      "team": "away",
+      "playerId": "nhl:p_8484160",
+      "playerName": "Nate Danielson",
+      "score": "4-2",
+      "order": 366
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "07:21",
+      "team": "home",
+      "playerId": "nhl:p_8475765",
+      "playerName": "Vladimir Tarasenko",
+      "assists": [
+        "nhl:p_8480802",
+        "nhl:p_8482157"
+      ],
+      "score": "5-2",
+      "order": 377
+    },
+    {
+      "type": "GOAL",
+      "period": 2,
+      "time": "08:07",
+      "team": "away",
+      "playerId": "nhl:p_8479337",
+      "playerName": "Alex DeBrincat",
+      "assists": [
+        "nhl:p_8484794",
+        "nhl:p_8484471"
+      ],
+      "score": "5-3",
+      "order": 384
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "11:49",
+      "team": "home",
+      "playerId": "nhl:p_8482157",
+      "playerName": "Will Cuylle",
+      "minutes": 2,
+      "reason": "high-sticking",
+      "order": 414
+    },
+    {
+      "type": "PENALTY",
+      "period": 2,
+      "time": "15:42",
+      "team": "home",
+      "playerId": "nhl:p_8482157",
+      "playerName": "Will Cuylle",
+      "minutes": 2,
+      "reason": "tripping",
+      "order": 464
+    },
+    {
+      "type": "PENALTY",
+      "period": 3,
+      "time": "06:05",
+      "team": "away",
+      "playerId": "nhl:p_8481523",
+      "playerName": "Kirby Dach",
+      "minutes": 2,
+      "reason": "holding",
+      "order": 598
+    },
+    {
+      "type": "PENALTY",
+      "period": 3,
+      "time": "08:51",
+      "team": "home",
+      "playerId": "nhl:p_8483690",
+      "playerName": "Noah Laba",
+      "minutes": 2,
+      "reason": "roughing",
+      "order": 628
+    },
+    {
+      "type": "PENALTY",
+      "period": 3,
+      "time": "08:51",
+      "team": "away",
+      "playerId": "nhl:p_8475279",
+      "playerName": "Ben Chiarot",
+      "minutes": 2,
+      "reason": "roughing",
+      "order": 630
+    },
+    {
+      "type": "GOAL",
+      "period": 3,
+      "time": "17:46",
+      "team": "away",
+      "playerId": "nhl:p_8475753",
+      "playerName": "Justin Faulk",
+      "assists": [
+        "nhl:p_8481542",
+        "nhl:p_8482078"
+      ],
+      "score": "5-4",
+      "order": 754
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      26,
+      26
+    ],
+    "shotsOnGoal": [
+      26,
+      26
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020629/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020629/play-by-play"
+    ],
+    "fetchedAt": "2026-12-30T02:51:30.282132+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +267,6 @@
     "url": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/det-vs-nyr/2026/12/29/2026020629",
-    "verifiedAt": "2026-12-29T22:24:06.866867Z"
+    "verifiedAt": "2026-12-30T02:51:30.282225Z"
   }
 }
