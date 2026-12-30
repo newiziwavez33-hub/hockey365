@@ -51,7 +51,7 @@
       "stageId": 407,
       "eventId": 3001887,
       "matchId": "902432",
-      "fetchedAt": "2026-12-30T09:58:47.586807Z"
+      "fetchedAt": "2026-12-30T17:28:46.488630Z"
     }
   },
   {
@@ -106,7 +106,7 @@
       "stageId": 407,
       "eventId": 3001879,
       "matchId": "902430",
-      "fetchedAt": "2026-12-30T09:58:47.586807Z"
+      "fetchedAt": "2026-12-30T17:28:46.488630Z"
     }
   },
   {
@@ -161,7 +161,7 @@
       "stageId": 407,
       "eventId": 3001875,
       "matchId": "902429",
-      "fetchedAt": "2026-12-30T09:58:47.586807Z"
+      "fetchedAt": "2026-12-30T17:28:46.488630Z"
     }
   },
   {
@@ -216,7 +216,7 @@
       "stageId": 407,
       "eventId": 3001883,
       "matchId": "902431",
-      "fetchedAt": "2026-12-30T09:58:47.586807Z"
+      "fetchedAt": "2026-12-30T17:28:46.488630Z"
     }
   },
   {
@@ -271,7 +271,394 @@
       "stageId": 407,
       "eventId": 3001871,
       "matchId": "902428",
-      "fetchedAt": "2026-12-30T09:58:47.586807Z"
+      "fetchedAt": "2026-12-30T17:28:46.488630Z"
+    }
+  },
+  {
+    "id": "nhl:2026020681",
+    "compId": "NHL",
+    "season": "2026/27",
+    "stage": "regular",
+    "round": null,
+    "seriesGame": null,
+    "utcDate": "2027-01-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "period": null,
+    "clock": null,
+    "finishedIn": null,
+    "home": {
+      "id": "nhl:car",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "away": {
+      "id": "nhl:stl",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "arena": "Lenovo Center",
+    "officials": {
+      "referees": [],
+      "linesmen": []
+    },
+    "events": [],
+    "lineups": null,
+    "stats": null,
+    "h2h": [],
+    "broadcast": {
+      "type": "external",
+      "verified": true,
+      "provider": "NHL.com",
+      "url": "https://www.nhl.com/gamecenter/stl-vs-car/2027/01/05/2026020681",
+      "sourceName": "NHL.com Gamecenter",
+      "sourceUrl": "https://www.nhl.com/gamecenter/stl-vs-car/2027/01/05/2026020681",
+      "verifiedAt": "2026-12-30T17:28:44.517885Z"
+    }
+  },
+  {
+    "id": "nhl:2026020682",
+    "compId": "NHL",
+    "season": "2026/27",
+    "stage": "regular",
+    "round": null,
+    "seriesGame": null,
+    "utcDate": "2027-01-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "period": null,
+    "clock": null,
+    "finishedIn": null,
+    "home": {
+      "id": "nhl:cbj",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "away": {
+      "id": "nhl:nyr",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "arena": "Nationwide Arena",
+    "officials": {
+      "referees": [],
+      "linesmen": []
+    },
+    "events": [],
+    "lineups": null,
+    "stats": null,
+    "h2h": [],
+    "broadcast": {
+      "type": "external",
+      "verified": true,
+      "provider": "NHL.com",
+      "url": "https://www.nhl.com/gamecenter/nyr-vs-cbj/2027/01/05/2026020682",
+      "sourceName": "NHL.com Gamecenter",
+      "sourceUrl": "https://www.nhl.com/gamecenter/nyr-vs-cbj/2027/01/05/2026020682",
+      "verifiedAt": "2026-12-30T17:28:44.518004Z"
+    }
+  },
+  {
+    "id": "nhl:2026020683",
+    "compId": "NHL",
+    "season": "2026/27",
+    "stage": "regular",
+    "round": null,
+    "seriesGame": null,
+    "utcDate": "2027-01-06T00:30:00Z",
+    "status": "SCHEDULED",
+    "period": null,
+    "clock": null,
+    "finishedIn": null,
+    "home": {
+      "id": "nhl:bos",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "away": {
+      "id": "nhl:buf",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "arena": "TD Garden",
+    "officials": {
+      "referees": [],
+      "linesmen": []
+    },
+    "events": [],
+    "lineups": null,
+    "stats": null,
+    "h2h": [],
+    "broadcast": {
+      "type": "external",
+      "verified": true,
+      "provider": "NHL.com",
+      "url": "https://www.nhl.com/gamecenter/buf-vs-bos/2027/01/05/2026020683",
+      "sourceName": "NHL.com Gamecenter",
+      "sourceUrl": "https://www.nhl.com/gamecenter/buf-vs-bos/2027/01/05/2026020683",
+      "verifiedAt": "2026-12-30T17:28:44.518057Z"
+    }
+  },
+  {
+    "id": "nhl:2026020684",
+    "compId": "NHL",
+    "season": "2026/27",
+    "stage": "regular",
+    "round": null,
+    "seriesGame": null,
+    "utcDate": "2027-01-06T00:30:00Z",
+    "status": "SCHEDULED",
+    "period": null,
+    "clock": null,
+    "finishedIn": null,
+    "home": {
+      "id": "nhl:nsh",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "away": {
+      "id": "nhl:edm",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "arena": "Bridgestone Arena",
+    "officials": {
+      "referees": [],
+      "linesmen": []
+    },
+    "events": [],
+    "lineups": null,
+    "stats": null,
+    "h2h": [],
+    "broadcast": {
+      "type": "external",
+      "verified": true,
+      "provider": "NHL.com",
+      "url": "https://www.nhl.com/gamecenter/edm-vs-nsh/2027/01/05/2026020684",
+      "sourceName": "NHL.com Gamecenter",
+      "sourceUrl": "https://www.nhl.com/gamecenter/edm-vs-nsh/2027/01/05/2026020684",
+      "verifiedAt": "2026-12-30T17:28:44.518103Z"
+    }
+  },
+  {
+    "id": "nhl:2026020685",
+    "compId": "NHL",
+    "season": "2026/27",
+    "stage": "regular",
+    "round": null,
+    "seriesGame": null,
+    "utcDate": "2027-01-06T01:00:00Z",
+    "status": "SCHEDULED",
+    "period": null,
+    "clock": null,
+    "finishedIn": null,
+    "home": {
+      "id": "nhl:cgy",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "away": {
+      "id": "nhl:fla",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "arena": "Scotiabank Saddledome",
+    "officials": {
+      "referees": [],
+      "linesmen": []
+    },
+    "events": [],
+    "lineups": null,
+    "stats": null,
+    "h2h": [],
+    "broadcast": {
+      "type": "external",
+      "verified": true,
+      "provider": "NHL.com",
+      "url": "https://www.nhl.com/gamecenter/fla-vs-cgy/2027/01/05/2026020685",
+      "sourceName": "NHL.com Gamecenter",
+      "sourceUrl": "https://www.nhl.com/gamecenter/fla-vs-cgy/2027/01/05/2026020685",
+      "verifiedAt": "2026-12-30T17:28:44.518148Z"
+    }
+  },
+  {
+    "id": "nhl:2026020686",
+    "compId": "NHL",
+    "season": "2026/27",
+    "stage": "regular",
+    "round": null,
+    "seriesGame": null,
+    "utcDate": "2027-01-06T02:00:00Z",
+    "status": "SCHEDULED",
+    "period": null,
+    "clock": null,
+    "finishedIn": null,
+    "home": {
+      "id": "nhl:uta",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "away": {
+      "id": "nhl:ott",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "arena": "Delta Center",
+    "officials": {
+      "referees": [],
+      "linesmen": []
+    },
+    "events": [],
+    "lineups": null,
+    "stats": null,
+    "h2h": [],
+    "broadcast": {
+      "type": "external",
+      "verified": true,
+      "provider": "NHL.com",
+      "url": "https://www.nhl.com/gamecenter/ott-vs-uta/2027/01/05/2026020686",
+      "sourceName": "NHL.com Gamecenter",
+      "sourceUrl": "https://www.nhl.com/gamecenter/ott-vs-uta/2027/01/05/2026020686",
+      "verifiedAt": "2026-12-30T17:28:44.518194Z"
+    }
+  },
+  {
+    "id": "nhl:2026020687",
+    "compId": "NHL",
+    "season": "2026/27",
+    "stage": "regular",
+    "round": null,
+    "seriesGame": null,
+    "utcDate": "2027-01-06T02:00:00Z",
+    "status": "SCHEDULED",
+    "period": null,
+    "clock": null,
+    "finishedIn": null,
+    "home": {
+      "id": "nhl:van",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "away": {
+      "id": "nhl:nyi",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "arena": "Rogers Arena",
+    "officials": {
+      "referees": [],
+      "linesmen": []
+    },
+    "events": [],
+    "lineups": null,
+    "stats": null,
+    "h2h": [],
+    "broadcast": {
+      "type": "external",
+      "verified": true,
+      "provider": "NHL.com",
+      "url": "https://www.nhl.com/gamecenter/nyi-vs-van/2027/01/05/2026020687",
+      "sourceName": "NHL.com Gamecenter",
+      "sourceUrl": "https://www.nhl.com/gamecenter/nyi-vs-van/2027/01/05/2026020687",
+      "verifiedAt": "2026-12-30T17:28:44.518239Z"
+    }
+  },
+  {
+    "id": "nhl:2026020688",
+    "compId": "NHL",
+    "season": "2026/27",
+    "stage": "regular",
+    "round": null,
+    "seriesGame": null,
+    "utcDate": "2027-01-06T02:40:00Z",
+    "status": "SCHEDULED",
+    "period": null,
+    "clock": null,
+    "finishedIn": null,
+    "home": {
+      "id": "nhl:sea",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "away": {
+      "id": "nhl:tbl",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "arena": "Climate Pledge Arena",
+    "officials": {
+      "referees": [],
+      "linesmen": []
+    },
+    "events": [],
+    "lineups": null,
+    "stats": null,
+    "h2h": [],
+    "broadcast": {
+      "type": "external",
+      "verified": true,
+      "provider": "NHL.com",
+      "url": "https://www.nhl.com/gamecenter/tbl-vs-sea/2027/01/05/2026020688",
+      "sourceName": "NHL.com Gamecenter",
+      "sourceUrl": "https://www.nhl.com/gamecenter/tbl-vs-sea/2027/01/05/2026020688",
+      "verifiedAt": "2026-12-30T17:28:44.518287Z"
+    }
+  },
+  {
+    "id": "nhl:2026020689",
+    "compId": "NHL",
+    "season": "2026/27",
+    "stage": "regular",
+    "round": null,
+    "seriesGame": null,
+    "utcDate": "2027-01-06T03:00:00Z",
+    "status": "SCHEDULED",
+    "period": null,
+    "clock": null,
+    "finishedIn": null,
+    "home": {
+      "id": "nhl:ana",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "away": {
+      "id": "nhl:min",
+      "score": null,
+      "periods": [],
+      "shots": null
+    },
+    "arena": "Honda Center",
+    "officials": {
+      "referees": [],
+      "linesmen": []
+    },
+    "events": [],
+    "lineups": null,
+    "stats": null,
+    "h2h": [],
+    "broadcast": {
+      "type": "external",
+      "verified": true,
+      "provider": "NHL.com",
+      "url": "https://www.nhl.com/gamecenter/min-vs-ana/2027/01/05/2026020689",
+      "sourceName": "NHL.com Gamecenter",
+      "sourceUrl": "https://www.nhl.com/gamecenter/min-vs-ana/2027/01/05/2026020689",
+      "verifiedAt": "2026-12-30T17:28:44.518332Z"
     }
   }
 ]
