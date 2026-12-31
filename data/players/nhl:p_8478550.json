@@ -15,13 +15,13 @@
     {
       "season": "2026/27",
       "compId": "NHL",
-      "gp": 33,
+      "gp": 34,
       "g": 15,
-      "a": 30,
-      "pts": 45,
-      "plusMinus": -7,
+      "a": 31,
+      "pts": 46,
+      "plusMinus": -5,
       "pim": 14,
-      "shots": 91
+      "shots": 94
     }
   ],
   "career": [],
@@ -29,6 +29,6 @@
     "provider": "NHL Web API",
     "official": true,
     "endpoint": "https://api-web.nhle.com/v1/player/8478550/landing",
-    "fetchedAt": "2026-12-31T03:10:42.322220+00:00"
+    "fetchedAt": "2026-12-31T10:43:00.900827+00:00"
   }
 }

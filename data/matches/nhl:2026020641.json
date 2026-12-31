@@ -6,19 +6,19 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-31T03:00:00Z",
-  "status": "LIVE",
-  "period": 1,
-  "clock": "18:56",
-  "finishedIn": null,
+  "status": "FINISHED",
+  "period": 3,
+  "clock": null,
+  "finishedIn": "REG",
   "home": {
     "id": "nhl:lak",
-    "score": 0,
+    "score": 3,
     "periods": [],
     "shots": null
   },
   "away": {
     "id": "nhl:tor",
-    "score": 0,
+    "score": 2,
     "periods": [],
     "shots": null
   },
@@ -31,15 +31,6 @@
   "lineups": null,
   "stats": null,
   "h2h": [],
-  "source": {
-    "provider": "NHL Web API",
-    "official": true,
-    "endpoints": [
-      "https://api-web.nhle.com/v1/gamecenter/2026020641/boxscore",
-      "https://api-web.nhle.com/v1/gamecenter/2026020641/play-by-play"
-    ],
-    "fetchedAt": "2026-12-31T03:10:41.524417+00:00"
-  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -47,6 +38,6 @@
     "url": "https://www.nhl.com/gamecenter/tor-vs-lak/2026/12/30/2026020641",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/tor-vs-lak/2026/12/30/2026020641",
-    "verifiedAt": "2026-12-31T03:10:41.524464Z"
+    "verifiedAt": "2026-12-31T10:42:59.541544Z"
   }
 }
