@@ -6,19 +6,19 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-31T19:00:00Z",
-  "status": "SCHEDULED",
-  "period": null,
+  "status": "FINISHED",
+  "period": 3,
   "clock": null,
-  "finishedIn": null,
+  "finishedIn": "REG",
   "home": {
     "id": "nhl:tbl",
-    "score": null,
+    "score": 1,
     "periods": [],
     "shots": null
   },
   "away": {
     "id": "nhl:mtl",
-    "score": null,
+    "score": 4,
     "periods": [],
     "shots": null
   },
@@ -38,6 +38,6 @@
     "url": "https://www.nhl.com/gamecenter/mtl-vs-tbl/2026/12/31/2026020644",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/mtl-vs-tbl/2026/12/31/2026020644",
-    "verifiedAt": "2026-12-31T18:13:55.059786Z"
+    "verifiedAt": "2026-12-31T23:37:12.449575Z"
   }
 }
