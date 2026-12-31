@@ -6,31 +6,100 @@
   "round": null,
   "seriesGame": null,
   "utcDate": "2026-12-31T02:30:00Z",
-  "status": "SCHEDULED",
-  "period": null,
-  "clock": null,
+  "status": "LIVE",
+  "period": 1,
+  "clock": "01:48",
   "finishedIn": null,
   "home": {
     "id": "nhl:van",
-    "score": null,
+    "score": 2,
     "periods": [],
-    "shots": null
+    "shots": 9
   },
   "away": {
     "id": "nhl:sea",
-    "score": null,
+    "score": 0,
     "periods": [],
-    "shots": null
+    "shots": 6
   },
   "arena": "Rogers Arena",
   "officials": {
     "referees": [],
     "linesmen": []
   },
-  "events": [],
+  "events": [
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "00:08",
+      "team": "home",
+      "playerId": "nhl:p_8482055",
+      "playerName": "Drew O'Connor",
+      "assists": [
+        "nhl:p_8481024",
+        "nhl:p_8484406"
+      ],
+      "score": "1-0",
+      "order": 12
+    },
+    {
+      "type": "GOAL",
+      "period": 1,
+      "time": "06:17",
+      "team": "home",
+      "playerId": "nhl:p_8475848",
+      "playerName": "Brendan Gallagher",
+      "assists": [
+        "nhl:p_8483467",
+        "nhl:p_8481163"
+      ],
+      "score": "2-0",
+      "order": 100
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "09:39",
+      "team": "away",
+      "playerId": "nhl:p_8482713",
+      "playerName": "Mackie Samoskevich",
+      "minutes": 2,
+      "reason": "tripping",
+      "order": 141
+    },
+    {
+      "type": "PENALTY",
+      "period": 1,
+      "time": "12:31",
+      "team": "home",
+      "playerId": "nhl:p_8481032",
+      "playerName": "Paul Cotter",
+      "minutes": 2,
+      "reason": "cross-checking",
+      "order": 173
+    }
+  ],
   "lineups": null,
-  "stats": null,
+  "stats": {
+    "shots": [
+      9,
+      6
+    ],
+    "shotsOnGoal": [
+      9,
+      6
+    ]
+  },
   "h2h": [],
+  "source": {
+    "provider": "NHL Web API",
+    "official": true,
+    "endpoints": [
+      "https://api-web.nhle.com/v1/gamecenter/2026020640/boxscore",
+      "https://api-web.nhle.com/v1/gamecenter/2026020640/play-by-play"
+    ],
+    "fetchedAt": "2026-12-31T03:10:41.490402+00:00"
+  },
   "broadcast": {
     "type": "external",
     "verified": true,
@@ -38,6 +107,6 @@
     "url": "https://www.nhl.com/gamecenter/sea-vs-van/2026/12/30/2026020640",
     "sourceName": "NHL.com Gamecenter",
     "sourceUrl": "https://www.nhl.com/gamecenter/sea-vs-van/2026/12/30/2026020640",
-    "verifiedAt": "2026-12-30T22:52:41.806451Z"
+    "verifiedAt": "2026-12-31T03:10:41.490478Z"
   }
 }
