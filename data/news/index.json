@@ -1,12 +1,708 @@
 {
   "news": [
     {
+      "id": "news-6761632",
+      "slug": "maksim-rybin-nazval-glavnoe-hokkejnoe-sobytie-2026-goda",
+      "title": "Максим Рыбин назвал главное хоккейное событие 2026 года",
+      "summary": "Бывший нападающий ряда клубов КХЛ Максим Рыбин заявил, что считает главным хоккейным событием 2026 года вторую подряд победу «Локомотива» в финале Кубка Гагарина.",
+      "content": "Бывший нападающий ряда клубов КХЛ Максим Рыбин заявил, что считает главным хоккейным событием 2026 года вторую подряд победу «Локомотива» в финале Кубка Гагарина.",
+      "image": "https://img.championat.com/news/big/n/a/maksim-rybin-nazval-glavnoe-.jpg",
+      "publishedAt": "2026-12-31T18:10:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761632-maksim-rybin-nazval-glavnoe-hokkejnoe-sobytie-2026-goda.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Локомотив",
+        "Максим Рыбин"
+      ],
+      "relatedTeamIds": [
+        "khl:lokomotiv"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761526",
+      "slug": "trener-cska-sergej-andronov-rasskazal-o-svoej-roli-v-klube",
+      "title": "Тренер ЦСКА Сергей Андронов рассказал о своей роли в клубе",
+      "summary": "Олимпийский чемпион, двукратный обладатель Кубка Гагарина Сергей Андронов рассказал, что именно может привнести в ЦСКА как тренер.",
+      "content": "Олимпийский чемпион, двукратный обладатель Кубка Гагарина Сергей Андронов рассказал, что именно может привнести в ЦСКА как тренер.",
+      "image": "https://img.championat.com/news/big/e/b/trener-cska-sergej-andronov-.jpg",
+      "publishedAt": "2026-12-31T17:50:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761526-trener-cska-sergej-andronov-rasskazal-o-svoej-roli-v-klube.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "ЦСКА",
+        "Сергей Андронов"
+      ],
+      "relatedTeamIds": [
+        "khl:cska"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761594",
+      "slug": "podumali-eto-ili-shutka-ili-shifrovka-ryabykin-ob-igre-glotova-v-zaschite",
+      "title": "«Подумали, это или шутка, или шифровка». Рябыкин — об игре Глотова в защите",
+      "summary": "Тренер защитников «Шанхайских Драконов» Дмитрий Рябыкин высказался о переводе нападающего СКА Василия Глотова в линию обороны на игру с китайским клубом.",
+      "content": "Тренер защитников «Шанхайских Драконов» Дмитрий Рябыкин высказался о переводе нападающего СКА Василия Глотова в линию обороны на игру с китайским клубом.",
+      "image": "https://img.championat.com/news/big/w/j/podumali-eto-ili-shutka-ili-shifrovka-ryabykin-ob-igre-glotova-v-zaschite_1798720879656486541.jpg",
+      "publishedAt": "2026-12-31T17:20:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761594-podumali-eto-ili-shutka-ili-shifrovka-ryabykin-ob-igre-glotova-v-zaschite.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "СКА",
+        "Шанхайские Драконы (Куньлунь Ред Стар)",
+        "Дмитрий Рябыкин",
+        "Василий Глотов"
+      ],
+      "relatedTeamIds": [
+        "khl:kunlun",
+        "khl:ska"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761800",
+      "slug": "kucherov-mozhet-podat-zhalobu-iz-za-otstraneniya-u-nego-net-nepriyazni-s-kuperom-kaplan",
+      "title": "Кучеров может подать жалобу из-за отстранения, у него нет неприязни к Куперу — Каплан",
+      "summary": "Нападающий «Тампа-Бэй Лайтнинг» Никита Кучеров и его представители могут подать жалобу на клуб в связи с отстранением хоккеиста.",
+      "content": "Нападающий «Тампа-Бэй Лайтнинг» Никита Кучеров и его представители могут подать жалобу на клуб в связи с отстранением хоккеиста.",
+      "image": "https://img.championat.com/news/big/q/q/kucherov-mozhet-podat-zhalobu-iz-za-otstraneniya-u-nego-net-nepriyazni-k-kuperu-kaplan_17987365901051040052.jpg",
+      "publishedAt": "2026-12-31T16:48:17Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761800-kucherov-mozhet-podat-zhalobu-iz-za-otstraneniya-u-nego-net-nepriyazni-s-kuperom-kaplan.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Тампа-Бэй Лайтнинг",
+        "Никита Кучеров"
+      ],
+      "relatedTeamIds": [
+        "nhl:tbl"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8476453"
+      ]
+    },
+    {
+      "id": "news-6761798",
+      "slug": "kucherov-gotov-propustit-ostatok-sezona-on-snyal-lyod-dlya-trenirovok-kaplan",
+      "title": "Кучеров готов пропустить остаток сезона, он снял лёд для тренировок — Каплан",
+      "summary": "Нападающий «Тампа-Бэй Лайтнинг» Никита Кучеров, которого накануне отстранили от команды до совершения обмена, не исключает вариант с пропуском остатка сезона.",
+      "content": "Нападающий «Тампа-Бэй Лайтнинг» Никита Кучеров, которого накануне отстранили от команды до совершения обмена, не исключает вариант с пропуском остатка сезона.",
+      "image": "https://img.championat.com/news/big/c/u/kucherov-gotov-propustit-ostatok-sezona-on-snyal-lyod-dlya-trenirovok-kaplan_1798735343746574898.jpg",
+      "publishedAt": "2026-12-31T16:42:25Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761798-kucherov-gotov-propustit-ostatok-sezona-on-snyal-lyod-dlya-trenirovok-kaplan.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Тампа-Бэй Лайтнинг",
+        "Никита Кучеров"
+      ],
+      "relatedTeamIds": [
+        "nhl:tbl"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8476453"
+      ]
+    },
+    {
+      "id": "news-6761486",
+      "slug": "eto-bylo-svoego-roda-bolshoj-celyu-makkinnon-o-zhelanii-sygrat-v-zimnej-klassike",
+      "title": "«Это было своего рода большой целью». Маккиннон — о желании сыграть в «Зимней классике»",
+      "summary": "Нападающий «Колорадо Эвеланш» Натан Маккиннон высказался о своём восстановлении после тяжёлой травмы, из-за которой форвард пропустил полтора месяца.",
+      "content": "Нападающий «Колорадо Эвеланш» Натан Маккиннон высказался о своём восстановлении после тяжёлой травмы, из-за которой форвард пропустил полтора месяца.",
+      "image": "https://img.championat.com/news/big/l/j/eto-bylo-svoego-roda-bolshoj-celyu-makkinnon-o-zhelanii-sygrat-v-zimnej-klassike_1798717808636479381.jpg",
+      "publishedAt": "2026-12-31T16:40:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761486-eto-bylo-svoego-roda-bolshoj-celyu-makkinnon-o-zhelanii-sygrat-v-zimnej-klassike.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Колорадо Эвеланш",
+        "Натан Маккиннон"
+      ],
+      "relatedTeamIds": [
+        "nhl:col"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761248",
+      "slug": "kolambus-blyu-dzhekets-vashington-kepitalz-onlajn-translyaciya-matcha-nhl-sezona-2026-2027-nachnetsya-v-22-00-msk",
+      "title": "«Коламбус» — «Вашингтон»: онлайн-трансляция матча НХЛ начнётся в 22:00 мск",
+      "summary": "Вечером 31 декабря продолжится регулярный чемпионат Национальной хоккейной лиги.",
+      "content": "Вечером 31 декабря продолжится регулярный чемпионат Национальной хоккейной лиги.",
+      "image": "https://img.championat.com/news/big/x/a/kolambus-vashington-onlajn-translyaciya-matcha-nhl-nachnyotsya-v-22-00-msk_17987076101949413102.jpg",
+      "publishedAt": "2026-12-31T16:00:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761248-kolambus-blyu-dzhekets-vashington-kepitalz-onlajn-translyaciya-matcha-nhl-sezona-2026-2027-nachnetsya-v-22-00-msk.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Вашингтон Кэпиталз",
+        "Коламбус Блю Джекетс"
+      ],
+      "relatedTeamIds": [
+        "nhl:cbj",
+        "nhl:wsh"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761102",
+      "slug": "vajsfeld-ak-bars-opyat-chut-li-v-plej-off-popast-ne-mozhet-a-zakanchivaet-v-finale",
+      "title": "Вайсфельд: «Ак Барс» опять чуть ли в плей‑офф попасть не может, а заканчивает в финале",
+      "summary": "Известный хоккейный функционер и эксперт, в прошлом хоккейный арбитр Леонид Вайсфельд поделился мнением об игре и успехах «Ак Барса» в текущем Фонбет Чемпионате КХЛ.",
+      "content": "Известный хоккейный функционер и эксперт, в прошлом хоккейный арбитр Леонид Вайсфельд поделился мнением об игре и успехах «Ак Барса» в текущем Фонбет Чемпионате КХЛ.",
+      "image": "https://img.championat.com/news/big/u/y/vajsfeld-ak-bars-opyat-chut-.jpg",
+      "publishedAt": "2026-12-31T15:45:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761102-vajsfeld-ak-bars-opyat-chut-li-v-plej-off-popast-ne-mozhet-a-zakanchivaet-v-finale.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Ак Барс",
+        "Матч ТВ",
+        "Леонид Вайсфельд"
+      ],
+      "relatedTeamIds": [
+        "khl:ak-bars"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761784",
+      "slug": "spartak-prodlil-kontrakt-s-ruslanom-ishakovym",
+      "title": "«Спартак» продлил контракт с Русланом Исхаковым",
+      "summary": "Нападающий Руслан Исхаков и «Спартак» подписали новый контракт, рассчитанный до 2029 года.",
+      "content": "Нападающий Руслан Исхаков и «Спартак» подписали новый контракт, рассчитанный до 2029 года.",
+      "image": "assets/images/news_spartak_traktor.jpg",
+      "publishedAt": "2026-12-31T15:33:39Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761784-spartak-prodlil-kontrakt-s-ruslanom-ishakovym.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Спартак",
+        "Руслан Исхаков"
+      ],
+      "relatedTeamIds": [
+        "khl:spartak"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761180",
+      "slug": "forvard-kingz-o-1000-ochkah-panarina-nam-ochen-hotelos-oderzhat-pobedu-radi-nego",
+      "title": "Форвард «Кингз» — о 1000 очках Панарина: нам очень хотелось одержать победу ради него",
+      "summary": "Нападающий «Лос-Анджелес Кингз» Алекс Лаферрье прокомментировал достижение российского нападающего Артемия Панарина, добравшегося до отметки в 1000 очков в НХЛ в матче с «Торонто Мэйпл Лифс» (3:2).",
+      "content": "Нападающий «Лос-Анджелес Кингз» Алекс Лаферрье прокомментировал достижение российского нападающего Артемия Панарина, добравшегося до отметки в 1000 очков в НХЛ в матче с «Торонто Мэйпл Лифс» (3:2).",
+      "image": "https://img.championat.com/news/big/c/m/forvard-kingz-o-1000-ochkah-panarina-nam-ochen-hotelos-oderzhat-pobedu-radi-nego_17987049681443857037.jpg",
+      "publishedAt": "2026-12-31T15:25:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761180-forvard-kingz-o-1000-ochkah-panarina-nam-ochen-hotelos-oderzhat-pobedu-radi-nego.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Торонто Мэйпл Лифс",
+        "Артемий Панарин",
+        "Лос-Анджелес Кингз"
+      ],
+      "relatedTeamIds": [
+        "nhl:lak",
+        "nhl:nyr",
+        "nhl:tor"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8478550"
+      ]
+    },
+    {
+      "id": "news-6761370",
+      "slug": "na-stole-dolzhno-byt-vsyo-shampanskoe-samogon-viski-fetisov-o-prazdnovanii-novogo-goda",
+      "title": "«На столе должно быть всё: шампанское, самогон, виски». Фетисов о праздновании Нового года",
+      "summary": "Двукратный олимпийский чемпион по хоккею депутат Госдумы Вячеслав Фетисов рассказал, как следует отмечать Новый год.",
+      "content": "Двукратный олимпийский чемпион по хоккею депутат Госдумы Вячеслав Фетисов рассказал, как следует отмечать Новый год.",
+      "image": "https://img.championat.com/news/big/n/c/na-stole-dolzhno-byt-vsyo-sh.jpg",
+      "publishedAt": "2026-12-31T15:10:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761370-na-stole-dolzhno-byt-vsyo-shampanskoe-samogon-viski-fetisov-o-prazdnovanii-novogo-goda.html",
+      "tags": [
+        "Хоккей",
+        "Прочие турниры",
+        "Вячеслав Фетисов"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761158",
+      "slug": "kartina-ne-raduet-my-ne-tam-gde-hotim-byt-goldobin-o-vosmom-meste-ska-na-zapade",
+      "title": "«Картина не радует, мы не там, где хотим быть». Голдобин — о восьмом месте СКА на Западе",
+      "summary": "Нападающий СКА Николай Голдобин высказался о поражении от «Шанхайских Драконов» (1:3) и положении команды в таблице Западной конференции.",
+      "content": "Нападающий СКА Николай Голдобин высказался о поражении от «Шанхайских Драконов» (1:3) и положении команды в таблице Западной конференции.",
+      "image": "https://img.championat.com/news/big/v/z/kartina-ne-raduet-my-ne-tam-gde-hotim-byt-goldobin-o-vosmom-meste-ska-na-zapade_17987038052088235323.jpg",
+      "publishedAt": "2026-12-31T14:50:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761158-kartina-ne-raduet-my-ne-tam-gde-hotim-byt-goldobin-o-vosmom-meste-ska-na-zapade.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "СКА",
+        "Матч ТВ",
+        "Шанхайские Драконы (Куньлунь Ред Стар)",
+        "Николай Голдобин"
+      ],
+      "relatedTeamIds": [
+        "khl:kunlun",
+        "khl:ska"
+      ],
+      "relatedPlayerIds": [
+        "khl:p_goldobin"
+      ]
+    },
+    {
+      "id": "news-6761468",
+      "slug": "pered-igroj-vashingtona-na-arene-ajlenders-vklyuchili-novogodnyuyu-pesnyu-diskoteki-avarii",
+      "title": "Перед игрой «Вашингтона» на арене «Айлендерс» включили новогоднюю песню «Дискотеки Аварии»",
+      "summary": "Перед встречей регулярного чемпионата Национальной хоккейной лиги «Нью-Йорк Айлендерс» — «Вашингтон Кэпиталз» во время разминки на арене «островитян» включили новогоднюю песню «Дискотеки Аварии».",
+      "content": "Перед встречей регулярного чемпионата Национальной хоккейной лиги «Нью-Йорк Айлендерс» — «Вашингтон Кэпиталз» во время разминки на арене «островитян» включили новогоднюю песню «Дискотеки Аварии».",
+      "image": "https://img.championat.com/news/big/w/o/pered-igroj-vashingtona-na-arene-ajlenders-vklyuchili-novogodnyuyu-pesnyu-diskoteki-avarii_1798716950775695000.jpg",
+      "publishedAt": "2026-12-31T14:25:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761468-pered-igroj-vashingtona-na-arene-ajlenders-vklyuchili-novogodnyuyu-pesnyu-diskoteki-avarii.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Видео",
+        "Вашингтон Кэпиталз",
+        "Нью-Йорк Айлендерс"
+      ],
+      "relatedTeamIds": [
+        "nhl:nyi",
+        "nhl:wsh"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761114",
+      "slug": "podkolzin-ustanovil-novyj-lichnyj-rekord-po-golam-za-sezon-v-nhl",
+      "title": "Подколзин установил новый личный рекорд по голам за сезон в НХЛ",
+      "summary": "Нападающий «Эдмонтон Ойлерз» Василий Подколзин забил гол в ворота «Бостон Брюинз» (4:1) в матче регулярного чемпионата НХЛ и добрался до отметки в 20 заброшенных шайб в текущем сезоне.",
+      "content": "Нападающий «Эдмонтон Ойлерз» Василий Подколзин забил гол в ворота «Бостон Брюинз» (4:1) в матче регулярного чемпионата НХЛ и добрался до отметки в 20 заброшенных шайб в текущем сезоне.",
+      "image": "https://img.championat.com/news/big/x/f/podkolzin-ustanovil-novyj-lichnyj-rekord-po-golam-za-sezon-v-nhl_17987016622080132640.jpg",
+      "publishedAt": "2026-12-31T14:00:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761114-podkolzin-ustanovil-novyj-lichnyj-rekord-po-golam-za-sezon-v-nhl.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Эдмонтон Ойлерз",
+        "Бостон Брюинз",
+        "Василий Подколзин"
+      ],
+      "relatedTeamIds": [
+        "nhl:bos",
+        "nhl:edm"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761618",
+      "slug": "sbornaya-ncaa-zavoevala-kubok-shpenglera-obygrav-v-finalnom-matche-fryolundu",
+      "title": "Сборная NCAA завоевала Кубок Шпенглера, обыграв в финальном матче «Фрёлунду»",
+      "summary": "Сегодня, 31 декабря, в Давосе, Швейцария, на стадионе «ВАТ Арена» завершился финальный матч 98-го розыгрыша Кубка Шпенглера.",
+      "content": "Сегодня, 31 декабря, в Давосе, Швейцария, на стадионе «ВАТ Арена» завершился финальный матч 98-го розыгрыша Кубка Шпенглера.",
+      "image": "https://img.championat.com/news/big/x/j/sbornaya-ncaa-zavoevala-kubok-shpenglera-obygrav-v-finalnom-matche-fryolundu_1798724271152550340.jpg",
+      "publishedAt": "2026-12-31T13:38:19Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761618-sbornaya-ncaa-zavoevala-kubok-shpenglera-obygrav-v-finalnom-matche-fryolundu.html",
+      "tags": [
+        "Хоккей",
+        "Прочие турниры",
+        "Кубок Шпенглера"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761572",
+      "slug": "iihf-ne-dopustila-zhenskuyu-sbornuyu-belarusi-do-uchastiya-v-yuniorskom-chm-v-iii-divizione",
+      "title": "ИИХФ не допустила женскую сборную Беларуси до участия в юниорском ЧМ в III дивизионе",
+      "summary": "Совет Международной федерации хоккея (ИИХФ) не допустил женскую сборную Беларуси среди игроков до 18 лет до участия в чемпионате мира в III дивизионе.",
+      "content": "Совет Международной федерации хоккея (ИИХФ) не допустил женскую сборную Беларуси среди игроков до 18 лет до участия в чемпионате мира в III дивизионе.",
+      "image": "assets/images/hero_banner.jpg",
+      "publishedAt": "2026-12-31T13:25:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761572-iihf-ne-dopustila-zhenskuyu-sbornuyu-belarusi-do-uchastiya-v-yuniorskom-chm-v-iii-divizione.html",
+      "tags": [
+        "Хоккей",
+        "Прочие турниры",
+        "Сборная Беларуси — Хоккей"
+      ],
+      "relatedTeamIds": [],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761242",
+      "slug": "kolambus-blyu-dzhekets-vashington-kepitalz-vo-skolko-nachalo-matcha-nhl-sezona-2026-2027-gde-smotret-translyaciyu-31-dekabrya",
+      "title": "«Коламбус» — «Вашингтон»: во сколько начало матча НХЛ, где смотреть трансляцию",
+      "summary": "Вечером 31 декабря продолжится регулярный чемпионат Национальной хоккейной лиги.",
+      "content": "Вечером 31 декабря продолжится регулярный чемпионат Национальной хоккейной лиги.",
+      "image": "https://img.championat.com/news/big/j/d/kolambus-vashington-vo-skolko-nachalo-matcha-nhl-gde-smotret-translyaciyu_179870756816604181.jpg",
+      "publishedAt": "2026-12-31T13:00:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761242-kolambus-blyu-dzhekets-vashington-kepitalz-vo-skolko-nachalo-matcha-nhl-sezona-2026-2027-gde-smotret-translyaciyu-31-dekabrya.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Вашингтон Кэпиталз",
+        "Коламбус Блю Джекетс"
+      ],
+      "relatedTeamIds": [
+        "nhl:cbj",
+        "nhl:wsh"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761418",
+      "slug": "erik-o-dell-rasskazal-mog-li-vernutsya-v-ak-bars",
+      "title": "Эрик О'Делл рассказал, мог ли вернуться в «Ак Барс»",
+      "summary": "Нападающий «Шанхайских Драконов» Эрик О'Делл ответил на вопрос, мог ли вернуться в казанский «Ак Барс».",
+      "content": "Нападающий «Шанхайских Драконов» Эрик О'Делл ответил на вопрос, мог ли вернуться в казанский «Ак Барс».",
+      "image": "https://img.championat.com/news/big/l/u/erik-o-dell-rasskazal-mog-li.jpg",
+      "publishedAt": "2026-12-31T12:45:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761418-erik-o-dell-rasskazal-mog-li-vernutsya-v-ak-bars.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Эксклюзив",
+        "Ак Барс",
+        "Шанхайские Драконы (Куньлунь Ред Стар)",
+        "Эрик О'Делл"
+      ],
+      "relatedTeamIds": [
+        "khl:ak-bars",
+        "khl:kunlun"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761582",
+      "slug": "pokinuvshij-amur-pavel-desyatkov-stanet-novym-glavnym-trenerom-admirala",
+      "title": "Покинувший «Амур» Павел Десятков станет новым главным тренером «Адмирала»",
+      "summary": "Как стало известно «Чемпионату», покинувший ранее «Амур» Павел Десятков станет новым главным тренером «Адмирала».",
+      "content": "Как стало известно «Чемпионату», покинувший ранее «Амур» Павел Десятков станет новым главным тренером «Адмирала».",
+      "image": "https://img.championat.com/news/big/h/r/pokinuvshij-amur-pavel-desya.jpg",
+      "publishedAt": "2026-12-31T12:32:29Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761582-pokinuvshij-amur-pavel-desyatkov-stanet-novym-glavnym-trenerom-admirala.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Эксклюзив",
+        "Адмирал",
+        "Павел Десятков"
+      ],
+      "relatedTeamIds": [
+        "khl:admiral",
+        "khl:amur"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761382",
+      "slug": "agent-den-milshtejn-dopustil-vozmozhnyj-perehod-nikity-kucherova-v-monreal",
+      "title": "Агент Дэн Мильштейн допустил возможный переход Никиты Кучерова в «Монреаль»",
+      "summary": "Агент Дэн Мильштейн, представляющий интересы нападающего «Тампа-Бэй Лайтнинг» Никиты Кучерова, допустил возможный переход форварда в «Монреаль Канадиенс».",
+      "content": "Агент Дэн Мильштейн, представляющий интересы нападающего «Тампа-Бэй Лайтнинг» Никиты Кучерова, допустил возможный переход форварда в «Монреаль Канадиенс».",
+      "image": "https://img.championat.com/news/big/y/k/agent-den-milshtejn-dopustil-vozmozhnyj-perehod-nikity-kucherova-v-monreal_1798713249107945562.jpg",
+      "publishedAt": "2026-12-31T12:30:06Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761382-agent-den-milshtejn-dopustil-vozmozhnyj-perehod-nikity-kucherova-v-monreal.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Тампа-Бэй Лайтнинг",
+        "Монреаль Канадиенс",
+        "Никита Кучеров",
+        "Дэн Мильштейн"
+      ],
+      "relatedTeamIds": [
+        "nhl:mtl",
+        "nhl:tbl"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8476453"
+      ]
+    },
+    {
+      "id": "news-6761416",
+      "slug": "eto-vo-vseh-novostyah-o-dell-o-vozmozhnom-naznachenii-hartli-v-shanhaj",
+      "title": "«Это во всех новостях!» О'Делл — о возможном назначении Хартли в «Шанхай»",
+      "summary": "Нападающий «Шанхайских Драконов» Эрик О'Делл высказался о возможном назначении Боба Хартли на пост главного тренера китайского клуба.",
+      "content": "Нападающий «Шанхайских Драконов» Эрик О'Делл высказался о возможном назначении Боба Хартли на пост главного тренера китайского клуба.",
+      "image": "https://img.championat.com/news/big/i/m/eto-vo-vseh-novostyah-o-dell-o-vozmozhnom-naznachenii-hartli-v-shanhaj_17987198371863933411.jpg",
+      "publishedAt": "2026-12-31T12:15:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761416-eto-vo-vseh-novostyah-o-dell-o-vozmozhnom-naznachenii-hartli-v-shanhaj.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Эксклюзив",
+        "Шанхайские Драконы (Куньлунь Ред Стар)",
+        "Боб Хартли",
+        "Эрик О'Делл"
+      ],
+      "relatedTeamIds": [
+        "khl:kunlun"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761508",
+      "slug": "tampa-ubrala-kucherova-iz-sostava-na-sajte-kluba-posle-otstraneniya",
+      "title": "«Тампа» убрала Кучерова из состава на сайте клуба после отстранения",
+      "summary": "«Тампа-Бэй Лайтнинг» убрала российского нападающего Никиту Кучерова из состава на официальном сайте клуба.",
+      "content": "«Тампа-Бэй Лайтнинг» убрала российского нападающего Никиту Кучерова из состава на официальном сайте клуба.",
+      "image": "https://img.championat.com/news/big/z/c/tampa-ubrala-kucherova-iz-sostava-na-sajte-kluba-posle-otstraneniya_1798718487745347549.jpg",
+      "publishedAt": "2026-12-31T12:02:00Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761508-tampa-ubrala-kucherova-iz-sostava-na-sajte-kluba-posle-otstraneniya.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Фото",
+        "Тампа-Бэй Лайтнинг",
+        "Никита Кучеров"
+      ],
+      "relatedTeamIds": [
+        "nhl:tbl"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8476453"
+      ]
+    },
+    {
+      "id": "news-6761212",
+      "slug": "kirill-marchenko-vyskazalsya-o-svoej-shestimatchevoj-bezgolevoj-serii",
+      "title": "Кирилл Марченко высказался о своей шестиматчевой безголевой серии",
+      "summary": "Нападающий «Торонто Мэйпл Лифс» Кирилл Марченко признался, что его расстраивает неспособность реализовать свои голевые моменты.",
+      "content": "Нападающий «Торонто Мэйпл Лифс» Кирилл Марченко признался, что его расстраивает неспособность реализовать свои голевые моменты.",
+      "image": "https://img.championat.com/news/big/a/p/kirill-marchenko-vyskazalsya-o-svoej-shestimatchevoj-bezgolevoj-serii_179870639246585318.jpg",
+      "publishedAt": "2026-12-31T12:00:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761212-kirill-marchenko-vyskazalsya-o-svoej-shestimatchevoj-bezgolevoj-serii.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Торонто Мэйпл Лифс",
+        "Лос-Анджелес Кингз",
+        "Кирилл Марченко"
+      ],
+      "relatedTeamIds": [
+        "nhl:lak",
+        "nhl:tor"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761412",
+      "slug": "ne-idyot-na-polzu-nikomu-o-dell-o-nedopuske-sbornoj-rossii-po-hokkeyu",
+      "title": "«Не идёт на пользу никому». О'Делл — о недопуске сборной России по хоккею",
+      "summary": "Нападающий «Шанхайских Драконов» Эрик О'Делл высказался об отстранении сборной России от международных соревнований.",
+      "content": "Нападающий «Шанхайских Драконов» Эрик О'Делл высказался об отстранении сборной России от международных соревнований.",
+      "image": "https://img.championat.com/news/big/a/d/ne-idyot-na-polzu-nikomu-o-dell-o-nedopuske-sbornoj-rossii-po-hokkeyu_1798715030166254005.jpg",
+      "publishedAt": "2026-12-31T11:45:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761412-ne-idyot-na-polzu-nikomu-o-dell-o-nedopuske-sbornoj-rossii-po-hokkeyu.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Эксклюзив",
+        "Сборная России — Хоккей",
+        "Шанхайские Драконы (Куньлунь Ред Стар)",
+        "Отстранение России",
+        "Эрик О'Делл",
+        "Возвращение России в международный хоккей"
+      ],
+      "relatedTeamIds": [
+        "khl:kunlun"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761328",
+      "slug": "glavnyj-trener-los-andzhelesa-vyskazalsya-o-1000-m-ochke-artemiya-panarina-v-nhl",
+      "title": "Главный тренер «Лос-Анджелеса» высказался о 1000-м очке Артемия Панарина в НХЛ",
+      "summary": "Главный тренер «Лос-Анджелес Кингз» Питер Лавиолетт оценил достижение российского нападающего Артемия Панарина, набравшего 1000 очков в регулярных чемпионатах НХЛ.",
+      "content": "Главный тренер «Лос-Анджелес Кингз» Питер Лавиолетт оценил достижение российского нападающего Артемия Панарина, набравшего 1000 очков в регулярных чемпионатах НХЛ.",
+      "image": "https://img.championat.com/news/big/a/h/glavnyj-trener-los-andzhelesa-vyskazalsya-o-1000-m-ochke-artemiya-panarina-v-nhl_17987111761687446343.jpg",
+      "publishedAt": "2026-12-31T11:25:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761328-glavnyj-trener-los-andzhelesa-vyskazalsya-o-1000-m-ochke-artemiya-panarina-v-nhl.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Торонто Мэйпл Лифс",
+        "Артемий Панарин",
+        "Лос-Анджелес Кингз",
+        "Питер Лавиолетт"
+      ],
+      "relatedTeamIds": [
+        "nhl:lak",
+        "nhl:nyr",
+        "nhl:tor"
+      ],
+      "relatedPlayerIds": [
+        "nhl:p_8478550"
+      ]
+    },
+    {
+      "id": "news-6761402",
+      "slug": "byl-blizok-k-vozvrascheniyu-v-proshlom-sezone-o-dell-o-tom-pochemu-ne-igral-poltora-goda",
+      "title": "«Был близок к возвращению в прошлом сезоне». О'Делл — о том, почему не играл полтора года",
+      "summary": "Нападающий «Шанхайских Драконов» Эрик О'Делл рассказал, почему не играл полтора года.",
+      "content": "Нападающий «Шанхайских Драконов» Эрик О'Делл рассказал, почему не играл полтора года.",
+      "image": "https://img.championat.com/news/big/q/a/byl-blizok-k-vozvrascheniyu-v-proshlom-sezone-o-dell-o-tom-pochemu-ne-igral-poltora-goda_17987148131099194005.jpg",
+      "publishedAt": "2026-12-31T11:15:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761402-byl-blizok-k-vozvrascheniyu-v-proshlom-sezone-o-dell-o-tom-pochemu-ne-igral-poltora-goda.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "Эксклюзив",
+        "Шанхайские Драконы (Куньлунь Ред Стар)",
+        "Эрик О'Делл"
+      ],
+      "relatedTeamIds": [
+        "khl:kunlun"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761318",
+      "slug": "rejting-trenerov-khl-luchshe-brylina-tolko-gordon-gatiyatulin-sdelal-ryvok-v-top-3",
+      "title": "Рейтинг тренеров КХЛ: лучше Брылина — только Гордон, Гатиятулин сделал рывок в топ-3",
+      "summary": "Редакция «Чемпионата» составила рейтинг тренеров КХЛ сезона-2026/2027 на текущий момент.",
+      "content": "Редакция «Чемпионата» составила рейтинг тренеров КХЛ сезона-2026/2027 на текущий момент.",
+      "image": "https://img.championat.com/news/big/m/n/rejting-trenerov-khl-luchshe.jpg",
+      "publishedAt": "2026-12-31T11:00:05Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761318-rejting-trenerov-khl-luchshe-brylina-tolko-gordon-gatiyatulin-sdelal-ryvok-v-top-3.html",
+      "tags": [
+        "Хоккей",
+        "КХЛ",
+        "СКА",
+        "ЦСКА",
+        "Авангард",
+        "Динамо Москва",
+        "Ак Барс",
+        "Салават Юлаев",
+        "Металлург Мг",
+        "Локомотив",
+        "Спартак",
+        "Трактор",
+        "Сибирь",
+        "Динамо Минск",
+        "Торпедо",
+        "Автомобилист",
+        "Барыс",
+        "Северсталь",
+        "Нефтехимик",
+        "Амур",
+        "Сочи",
+        "Лада",
+        "Шанхайские Драконы (Куньлунь Ред Стар)",
+        "Дмитрий Квартальнов",
+        "Андрей Разин",
+        "Алексей Кудашов",
+        "Игорь Никитин",
+        "Анвар Гатиятулин",
+        "Алексей Жамнов",
+        "Виктор Козлов",
+        "Михаил Кравец",
+        "Ги Буше",
+        "Николай Заварухин",
+        "Александр Андриевский",
+        "Вячеслав Козлов",
+        "Андрей Козырев",
+        "Игорь Гришин",
+        "Олег Ореховский",
+        "Ярослав Люзенков",
+        "Сергей Брылин",
+        "Алексей Исаков",
+        "Скотт Гордон",
+        "Игорь Горбенко",
+        "Андрей Миронов — тренер"
+      ],
+      "relatedTeamIds": [
+        "khl:ak-bars",
+        "khl:amur",
+        "khl:avangard",
+        "khl:avtomobilist",
+        "khl:barys",
+        "khl:cska",
+        "khl:dynamo-mns",
+        "khl:dynamo-msk",
+        "khl:kunlun",
+        "khl:lada",
+        "khl:lokomotiv",
+        "khl:metallurg-mg",
+        "khl:neftekhimik",
+        "khl:salavat-yulaev",
+        "khl:severstal",
+        "khl:sibir",
+        "khl:ska",
+        "khl:sochi",
+        "khl:spartak",
+        "khl:torpedo",
+        "khl:traktor"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
+      "id": "news-6761198",
+      "slug": "gol-vyglyadel-ne-luchshim-obrazom-gallan-o-pobednoj-shajbe-kingz-v-vorota-bobrovskogo",
+      "title": "«Гол выглядел не лучшим образом». Галлан — о победной шайбе «Кингз» в ворота Бобровского",
+      "summary": "Главный тренер «Торонто Мэйпл Лифс» Жерар Галлан оценил третью пропущенную шайбу Сергеем Бобровским, которая стала победной для соперника в матче с «Лос-Анджелес Кингз» (2:3).",
+      "content": "Главный тренер «Торонто Мэйпл Лифс» Жерар Галлан оценил третью пропущенную шайбу Сергеем Бобровским, которая стала победной для соперника в матче с «Лос-Анджелес Кингз» (2:3).",
+      "image": "https://img.championat.com/news/big/u/l/gol-vyglyadel-ne-luchshim-obrazom-gallan-o-pobednoj-shajbe-kingz-v-vorota-bobrovskogo_17987057701663266983.jpg",
+      "publishedAt": "2026-12-31T10:45:04Z",
+      "source": "Чемпионат • Хоккей",
+      "url": "https://www.championat.com/hockey/news-6761198-gol-vyglyadel-ne-luchshim-obrazom-gallan-o-pobednoj-shajbe-kingz-v-vorota-bobrovskogo.html",
+      "tags": [
+        "Хоккей",
+        "НХЛ",
+        "Видео",
+        "Торонто Мэйпл Лифс",
+        "Лос-Анджелес Кингз",
+        "Сергей Бобровский",
+        "Жерар Галлан"
+      ],
+      "relatedTeamIds": [
+        "nhl:fla",
+        "nhl:lak",
+        "nhl:tor"
+      ],
+      "relatedPlayerIds": []
+    },
+    {
       "id": "news-6761344",
       "slug": "spartak-podpisal-novyj-kontrakt-s-napadayuschim-lukasom-lokhartom",
-      "title": "«Спартак» подписал новый контракт с нападающим Лукасом Локхартом",
-      "summary": "Хоккейный клуб «Спартак» подписал новый однолетний контракт с нападающим Лукасом Локхартом, до 2028 года.",
-      "content": "Хоккейный клуб «Спартак» подписал новый однолетний контракт с нападающим Лукасом Локхартом, до 2028 года.",
-      "image": "https://img.championat.com/news/big/f/s/spartak-podpisal-novyj-kontr.jpg",
+      "title": "«Спартак» подписал новый контракт с нападающим Локхартом",
+      "summary": "Хоккейный клуб «Спартак» подписал новый однолетний контракт с нападающим Люком Локхартом, до 2028 года.",
+      "content": "Хоккейный клуб «Спартак» подписал новый однолетний контракт с нападающим Люком Локхартом, до 2028 года.",
+      "image": "https://img.championat.com/news/big/h/c/spartak-podpisal-novyj-kontrakt-s-napadayuschim-lokhartom_1798724528607561637.jpg",
       "publishedAt": "2026-12-31T10:30:05Z",
       "source": "Чемпионат • Хоккей",
       "url": "https://www.championat.com/hockey/news-6761344-spartak-podpisal-novyj-kontrakt-s-napadayuschim-lukasom-lokhartom.html",
@@ -64,763 +760,6 @@
         "nhl:fla",
         "nhl:lak",
         "nhl:tor"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761234",
-      "slug": "ak-bars-rastorg-kontrakt-s-napadayuschim-alekseem-byvalcevym",
-      "title": "«Ак Барс» расторг контракт с нападающим Алексеем Бывальцевым",
-      "summary": "«Ак Барс» расторг контракт с нападающим Алексеем Бывальцевым.",
-      "content": "«Ак Барс» расторг контракт с нападающим Алексеем Бывальцевым.",
-      "image": "https://img.championat.com/news/big/k/p/ak-bars-rastorg-kontrakt-s-n.jpg",
-      "publishedAt": "2026-12-31T09:45:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761234-ak-bars-rastorg-kontrakt-s-napadayuschim-alekseem-byvalcevym.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Ак Барс",
-        "Алексей Бывальцев"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761172",
-      "slug": "panarin-o-1000-ochkah-v-nhl-dlya-menya-eto-bezuslovno-nechto-osobennoe",
-      "title": "Панарин — о 1000 очках в НХЛ: для меня это, безусловно, нечто особенное",
-      "summary": "Форвард «Лос-Анджелеса» Артемий Панарин отдал результативную передачу в матче регулярного чемпионата НХЛ с «Торонто Мэйпл Лифс» (3:2) и добрался до отметки в 1000 набранных очков.",
-      "content": "Форвард «Лос-Анджелеса» Артемий Панарин отдал результативную передачу в матче регулярного чемпионата НХЛ с «Торонто Мэйпл Лифс» (3:2) и добрался до отметки в 1000 набранных очков.",
-      "image": "https://img.championat.com/news/big/o/r/panarin-o-1000-ochkah-v-nhl-dlya-menya-eto-bezuslovno-nechto-osobennoe_179870426081444383.jpg",
-      "publishedAt": "2026-12-31T09:25:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761172-panarin-o-1000-ochkah-v-nhl-dlya-menya-eto-bezuslovno-nechto-osobennoe.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Торонто Мэйпл Лифс",
-        "Артемий Панарин",
-        "Лос-Анджелес Кингз"
-      ],
-      "relatedTeamIds": [
-        "nhl:lak",
-        "nhl:nyr",
-        "nhl:tor"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8478550"
-      ]
-    },
-    {
-      "id": "news-6761268",
-      "slug": "lyubov-k-rossii-i-sportu-nas-obedinyaet-degtyaryov-pozdravil-s-nastupayuschim-novym-godom",
-      "title": "«Любовь к России и спорту нас объединяет!» Дегтярёв поздравил с наступающим Новым годом",
-      "summary": "Министр спорта России и глава Олимпийского комитета России Михаил Дегтярёв опубликовал пост в честь наступающего нового, 2027 года.",
-      "content": "Министр спорта России и глава Олимпийского комитета России Михаил Дегтярёв опубликовал пост в честь наступающего нового, 2027 года.",
-      "image": "https://img.championat.com/news/big/i/r/lyubov-k-rossii-i-sportu-nas-obedinyaet-degtyaryov-pozdravil-s-nastupayuschim-novym-godom_1798708986414641533.jpg",
-      "publishedAt": "2026-12-31T09:23:13Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/other/news-6761268-lyubov-k-rossii-i-sportu-nas-obedinyaet-degtyaryov-pozdravil-s-nastupayuschim-novym-godom.html",
-      "tags": [
-        "Другие",
-        "Футбол",
-        "Хоккей",
-        "Теннис",
-        "Баскетбол",
-        "Бокс/ММА",
-        "Авто",
-        "Олимпиада 2028",
-        "Волейбол",
-        "Биатлон",
-        "Фигурное катание",
-        "Лыжи",
-        "Михаил Дегтярёв"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761218",
-      "slug": "vyacheslav-fetisov-khl-razvivaetsya-v-pravilnom-napravlenii-plotnost-v-tablice-raduet",
-      "title": "Вячеслав Фетисов: КХЛ развивается в правильном направлении — плотность в таблице радует",
-      "summary": "Двукратный олимпийский чемпион, трёхкратный обладатель Кубка Стэнли Вячеслав Фетисов высказался о развитии Континентальной хоккейной лиги.",
-      "content": "Двукратный олимпийский чемпион, трёхкратный обладатель Кубка Стэнли Вячеслав Фетисов высказался о развитии Континентальной хоккейной лиги.",
-      "image": "https://img.championat.com/news/big/p/f/vyacheslav-fetisov-khl-razvi.jpg",
-      "publishedAt": "2026-12-31T09:10:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761218-vyacheslav-fetisov-khl-razvivaetsya-v-pravilnom-napravlenii-plotnost-v-tablice-raduet.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Эксклюзив",
-        "Вячеслав Фетисов"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6760364",
-      "slug": "raspisanie-matchej-nhl-v-noch-na-1-yanvarya-2026-goda",
-      "title": "Расписание матчей НХЛ в ночь на 1 января 2026 года",
-      "summary": "В ночь на 1 января пройдут очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
-      "content": "В ночь на 1 января пройдут очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
-      "image": "https://img.championat.com/news/big/f/u/raspisanie-matchej-nhl-v-noch-na-1-yanvarya-2026-goda_17986365211496064895.jpg",
-      "publishedAt": "2026-12-31T09:00:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6760364-raspisanie-matchej-nhl-v-noch-na-1-yanvarya-2026-goda.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Вашингтон Кэпиталз",
-        "Тампа-Бэй Лайтнинг",
-        "Питтсбург Пингвинз",
-        "Нью-Йорк Рейнджерс",
-        "Колорадо Эвеланш",
-        "Каролина Харрикейнз",
-        "Монреаль Канадиенс",
-        "Коламбус Блю Джекетс",
-        "Сент-Луис Блюз",
-        "Даллас Старз",
-        "Вегас Голден Найтс",
-        "Детройт Ред Уингз",
-        "Оттава Сенаторз",
-        "Виннипег Джетс",
-        "Калгари Флэймз",
-        "Юта Маммот"
-      ],
-      "relatedTeamIds": [
-        "nhl:car",
-        "nhl:cbj",
-        "nhl:cgy",
-        "nhl:col",
-        "nhl:dal",
-        "nhl:det",
-        "nhl:mtl",
-        "nhl:nyr",
-        "nhl:ott",
-        "nhl:pit",
-        "nhl:stl",
-        "nhl:tbl",
-        "nhl:uta",
-        "nhl:vgk",
-        "nhl:wpg",
-        "nhl:wsh"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761206",
-      "slug": "hk-spartak-podpisal-novyj-kontrakt-s-napadayuschim-aleksandrom-belyaevym",
-      "title": "ХК «Спартак» подписал новый контракт с нападающим Александром Беляевым",
-      "summary": "«Спартак» подписал новый контракт с нападающим Александром Беляевым.",
-      "content": "«Спартак» подписал новый контракт с нападающим Александром Беляевым.",
-      "image": "https://img.championat.com/news/big/u/x/hk-spartak-podpisal-novyj-ko.jpg",
-      "publishedAt": "2026-12-31T08:50:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761206-hk-spartak-podpisal-novyj-kontrakt-s-napadayuschim-aleksandrom-belyaevym.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Спартак",
-        "Александр Беляев"
-      ],
-      "relatedTeamIds": [
-        "khl:spartak"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761088",
-      "slug": "pavel-desyatkov-pokinul-trenerskij-shtab-amura",
-      "title": "Павел Десятков покинул тренерский штаб «Амура»",
-      "summary": "51-летний Павел Десятков покинул тренерский штаб «Амура», в котором он был одним из помощников Александра Андриевского.",
-      "content": "51-летний Павел Десятков покинул тренерский штаб «Амура», в котором он был одним из помощников Александра Андриевского.",
-      "image": "https://img.championat.com/news/big/t/h/pavel-desyatkov-pokinul-tren.jpg",
-      "publishedAt": "2026-12-31T08:40:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761088-pavel-desyatkov-pokinul-trenerskij-shtab-amura.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Амур",
-        "Павел Десятков"
-      ],
-      "relatedTeamIds": [
-        "khl:amur"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761070",
-      "slug": "panarin-stal-sedmym-rossijskim-hokkeistom-kotoryj-dostig-otmetki-v-1000-ochkov-v-nhl",
-      "title": "Панарин стал седьмым российским хоккеистом, который достиг отметки в 1000 очков в НХЛ",
-      "summary": "Форвард «Лос-Анджелеса» Артемий Панарин отдал результативную передачу в матче регулярного чемпионата НХЛ с «Торонто Мэйпл Лифс» (3:2) и добрался до отметки в 1000 набранных очков.",
-      "content": "Форвард «Лос-Анджелеса» Артемий Панарин отдал результативную передачу в матче регулярного чемпионата НХЛ с «Торонто Мэйпл Лифс» (3:2) и добрался до отметки в 1000 набранных очков.",
-      "image": "https://img.championat.com/news/big/v/k/panarin-stal-sedmym-rossijsk.jpg",
-      "publishedAt": "2026-12-31T08:25:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761070-panarin-stal-sedmym-rossijskim-hokkeistom-kotoryj-dostig-otmetki-v-1000-ochkov-v-nhl.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Александр Овечкин",
-        "Евгений Малкин",
-        "Никита Кучеров",
-        "Артемий Панарин",
-        "Лос-Анджелес Кингз",
-        "Сергей Фёдоров — хоккей",
-        "Алексей Ковалёв",
-        "Александр Могильный"
-      ],
-      "relatedTeamIds": [
-        "nhl:lak",
-        "nhl:nyr",
-        "nhl:pit",
-        "nhl:tbl",
-        "nhl:tor",
-        "nhl:wsh"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8471214",
-        "nhl:p_8476453",
-        "nhl:p_8478550"
-      ]
-    },
-    {
-      "id": "news-6761092",
-      "slug": "sergej-bobrovskij-proigral-13-j-match-podryad-i-obnovil-antirekord-toronto",
-      "title": "Сергей Бобровский проиграл 13-й матч подряд и обновил антирекорд «Торонто»",
-      "summary": "«Торонто Мэйпл Лифс» проиграл «Лос-Анджелес Кингз» (2:3) на выезде в матче регулярного чемпионата НХЛ.",
-      "content": "«Торонто Мэйпл Лифс» проиграл «Лос-Анджелес Кингз» (2:3) на выезде в матче регулярного чемпионата НХЛ.",
-      "image": "https://img.championat.com/news/big/a/c/sergej-bobrovskij-proigral-13-j-match-podryad-i-obnovil-antirekord-toronto_17987007241537629494.jpg",
-      "publishedAt": "2026-12-31T08:00:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761092-sergej-bobrovskij-proigral-13-j-match-podryad-i-obnovil-antirekord-toronto.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Торонто Мэйпл Лифс",
-        "Лос-Анджелес Кингз",
-        "Сергей Бобровский"
-      ],
-      "relatedTeamIds": [
-        "nhl:fla",
-        "nhl:lak",
-        "nhl:tor"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761068",
-      "slug": "finlyandiya-u20-slovakiya-u20-vo-skolko-nachalo-matcha-mchm-po-hokkeyu-2027-gde-smotret-translyaciyu",
-      "title": "Финляндия — Словакия: во сколько начало матча МЧМ по хоккею — 2027, где смотреть",
-      "summary": "С 26 декабря 2026 года по 5 января 2027-го в Канаде проходит молодёжный чемпионат мира по хоккею.",
-      "content": "С 26 декабря 2026 года по 5 января 2027-го в Канаде проходит молодёжный чемпионат мира по хоккею.",
-      "image": "assets/images/hero_banner.jpg",
-      "publishedAt": "2026-12-31T07:40:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761068-finlyandiya-u20-slovakiya-u20-vo-skolko-nachalo-matcha-mchm-po-hokkeyu-2027-gde-smotret-translyaciyu.html",
-      "tags": [
-        "Хоккей",
-        "МЧМ по хоккею 2027",
-        "Молодёжная сборная Финляндии — Хоккей",
-        "Молодёжная сборная Словакии — Хоккей",
-        "МЧМ-2027"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761128",
-      "slug": "tretyak-nazval-vosstanovlenie-statusa-okr-glavnym-sobytiem-2026-goda",
-      "title": "Третьяк назвал восстановление статуса ОКР главным событием 2026 года",
-      "summary": "Президент Федерации хоккея России Владислав Третьяк заявил, что считает восстановление статуса Олимпийского комитета России (ОКР) главным событием 2026 года в российском спорте, а также отметил, что деятельность прези...",
-      "content": "Президент Федерации хоккея России Владислав Третьяк заявил, что считает восстановление статуса Олимпийского комитета России (ОКР) главным событием 2026 года в российском спорте, а также отметил, что деятельность президента Международного олимпийского комитета (МОК) Кирсти Ковентри внушает ему оптимизм.",
-      "image": "https://img.championat.com/news/big/a/s/tretyak-nazval-vosstanovlenie-statusa-okr-glavnym-sobytiem-2026-goda_17987021921296434035.jpg",
-      "publishedAt": "2026-12-31T07:29:55Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761128-tretyak-nazval-vosstanovlenie-statusa-okr-glavnym-sobytiem-2026-goda.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "МОК",
-        "Владислав Третьяк",
-        "ФХР",
-        "Кирсти Ковентри"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761066",
-      "slug": "ssha-u20-shveciya-u20-vo-skolko-nachalo-matcha-mchm-po-hokkeyu-2027-gde-smotret-translyaciyu",
-      "title": "США — Швеция: во сколько начало матча МЧМ по хоккею — 2027, где смотреть трансляцию",
-      "summary": "С 26 декабря 2026 года по 5 января 2027-го в Канаде проходит молодёжный чемпионат мира по хоккею.",
-      "content": "С 26 декабря 2026 года по 5 января 2027-го в Канаде проходит молодёжный чемпионат мира по хоккею.",
-      "image": "assets/images/hero_banner.jpg",
-      "publishedAt": "2026-12-31T07:20:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761066-ssha-u20-shveciya-u20-vo-skolko-nachalo-matcha-mchm-po-hokkeyu-2027-gde-smotret-translyaciyu.html",
-      "tags": [
-        "Хоккей",
-        "МЧМ по хоккею 2027",
-        "Молодёжная сборная США — Хоккей",
-        "Молодёжная сборная Швеции — Хоккей",
-        "МЧМ-2027"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761056",
-      "slug": "chehiya-u20-kanada-u20-vo-skolko-nachalo-matcha-mchm-po-hokkeyu-2027-gde-smotret-translyaciyu",
-      "title": "Чехия — Канада: во сколько начало матча МЧМ по хоккею — 2027, где смотреть трансляцию",
-      "summary": "С 26 декабря 2026 года по 5 января 2027-го в Канаде проходит молодёжный чемпионат мира по хоккею.",
-      "content": "С 26 декабря 2026 года по 5 января 2027-го в Канаде проходит молодёжный чемпионат мира по хоккею.",
-      "image": "assets/images/hero_banner.jpg",
-      "publishedAt": "2026-12-31T07:00:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761056-chehiya-u20-kanada-u20-vo-skolko-nachalo-matcha-mchm-po-hokkeyu-2027-gde-smotret-translyaciyu.html",
-      "tags": [
-        "Хоккей",
-        "МЧМ по хоккею 2027",
-        "Молодёжная сборная Канады — Хоккей",
-        "Молодёжная сборная Чехии — Хоккей",
-        "МЧМ-2027"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6760908",
-      "slug": "ded-moroz-i-snegurochka-boleli-za-lokomotiv-misyul-daril-igrushki-foto-pobedy-ak-barsa",
-      "title": "Дед Мороз и Снегурочка болели за «Локомотив», Мисюль дарил игрушки. Фото победы «Ак Барса»",
-      "summary": "30 декабря в Ярославле на стадионе «Арена-2000» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором «Локомотив» принимал «Ак Барс».",
-      "content": "30 декабря в Ярославле на стадионе «Арена-2000» состоялся матч регулярного чемпионата Фонбет Континентальной хоккейной лиги сезона-2026/2027, в котором «Локомотив» принимал «Ак Барс».",
-      "image": "https://img.championat.com/news/big/m/e/ded-moroz-i-snegurochka-boleli-za-lokomotiv-misyul-daril-igrushki-foto-pobedy-ak-barsa_17986792041402343039.jpg",
-      "publishedAt": "2026-12-31T06:45:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6760908-ded-moroz-i-snegurochka-boleli-za-lokomotiv-misyul-daril-igrushki-foto-pobedy-ak-barsa.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Фото",
-        "Ак Барс",
-        "Локомотив",
-        "Фоторепортаж",
-        "Кирилл Семёнов",
-        "Илья Сафонов",
-        "Егор Сурин",
-        "Митчелл Миллер",
-        "Даниил Мисюль"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars",
-        "khl:lokomotiv"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761046",
-      "slug": "artemij-panarin-posvyatil-1000-ochkov-v-nhl-svoim-nedavno-umershim-dedushke-i-babushke",
-      "title": "Артемий Панарин посвятил 1000 очков в НХЛ своим недавно умершим дедушке и бабушке",
-      "summary": "Форвард «Лос-Анджелеса» Артемий Панарин отдал результативную передачу в матче регулярного чемпионата НХЛ с «Торонто Мэйпл Лифс» (3:2) и добрался до отметки в 1000 набранных очков.",
-      "content": "Форвард «Лос-Анджелеса» Артемий Панарин отдал результативную передачу в матче регулярного чемпионата НХЛ с «Торонто Мэйпл Лифс» (3:2) и добрался до отметки в 1000 набранных очков.",
-      "image": "https://img.championat.com/news/big/r/l/artemij-panarin-posvyatil-1000-ochkov-v-nhl-svoim-nedavno-umershim-dedushke-i-babushke_17986986751650741893.jpg",
-      "publishedAt": "2026-12-31T06:40:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761046-artemij-panarin-posvyatil-1000-ochkov-v-nhl-svoim-nedavno-umershim-dedushke-i-babushke.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Торонто Мэйпл Лифс",
-        "Артемий Панарин",
-        "Лос-Анджелес Кингз"
-      ],
-      "relatedTeamIds": [
-        "nhl:lak",
-        "nhl:nyr",
-        "nhl:tor"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8478550"
-      ]
-    },
-    {
-      "id": "news-6761028",
-      "slug": "artemij-panarin-stal-vosmym-igrokom-ne-vybrannym-na-drafte-s-1000-ochkami-v-nhl",
-      "title": "Артемий Панарин стал восьмым игроком, не выбранным на драфте с 1000 очками в НХЛ",
-      "summary": "Форвард «Лос-Анджелеса» Артемий Панарин отдал результативную передачу в матче регулярного чемпионата НХЛ с «Торонто Мэйпл Лифс» (3:2) и добрался до отметки в 1000 набранных очков.",
-      "content": "Форвард «Лос-Анджелеса» Артемий Панарин отдал результативную передачу в матче регулярного чемпионата НХЛ с «Торонто Мэйпл Лифс» (3:2) и добрался до отметки в 1000 набранных очков.",
-      "image": "https://img.championat.com/news/big/l/n/artemij-panarin-stal-vosmym-igrokom-ne-vybrannym-na-drafte-s-1000-ochkami-v-nhl_1798697161213157340.jpg",
-      "publishedAt": "2026-12-31T06:20:05Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761028-artemij-panarin-stal-vosmym-igrokom-ne-vybrannym-na-drafte-s-1000-ochkami-v-nhl.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Артемий Панарин",
-        "Лос-Анджелес Кингз",
-        "Уэйн Гретцки",
-        "Фил Эспозито",
-        "Мартен Сан-Луи",
-        "Адам Оутс"
-      ],
-      "relatedTeamIds": [
-        "nhl:lak",
-        "nhl:nyr",
-        "nhl:tor"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8478550"
-      ]
-    },
-    {
-      "id": "news-6761008",
-      "slug": "raspisanie-matchej-mchm-po-hokkeyu-2027-na-31-dekabrya-2026-goda",
-      "title": "Расписание матчей МЧМ по хоккею — 2027 на 31 декабря 2026 года",
-      "summary": "С 26 декабря 2026 года по 5 января 2027-го в Канаде проходит молодёжный чемпионат мира по хоккею.",
-      "content": "С 26 декабря 2026 года по 5 января 2027-го в Канаде проходит молодёжный чемпионат мира по хоккею.",
-      "image": "assets/images/hero_banner.jpg",
-      "publishedAt": "2026-12-31T06:00:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761008-raspisanie-matchej-mchm-po-hokkeyu-2027-na-31-dekabrya-2026-goda.html",
-      "tags": [
-        "Хоккей",
-        "МЧМ по хоккею 2027",
-        "Молодёжная сборная Канады — Хоккей",
-        "Молодёжная сборная США — Хоккей",
-        "Молодёжная сборная Швеции — Хоккей",
-        "Молодёжная сборная Чехии — Хоккей",
-        "Молодёжная сборная Финляндии — Хоккей",
-        "Молодёжная сборная Швейцарии — Хоккей",
-        "Молодёжная сборная Словакии — Хоккей",
-        "МЧМ-2027",
-        "Молодёжная сборная Латвии – Хоккей"
-      ],
-      "relatedTeamIds": [],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761020",
-      "slug": "rezultaty-matchej-nhl-na-31-dekabrya-2026-goda",
-      "title": "Результаты матчей НХЛ на 31 декабря 2026 года",
-      "summary": "В ночь на 31 декабря пройдут очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
-      "content": "В ночь на 31 декабря пройдут очередные матчи регулярного сезона-2026/2027 Национальной хоккейной лиги.",
-      "image": "https://img.championat.com/news/big/v/n/rezultaty-matchej-nhl-na-31-dekabrya-2026-goda_1798695233457839110.jpg",
-      "publishedAt": "2026-12-31T05:45:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761020-rezultaty-matchej-nhl-na-31-dekabrya-2026-goda.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Вашингтон Кэпиталз",
-        "Эдмонтон Ойлерз",
-        "Флорида Пантерз",
-        "Торонто Мэйпл Лифс",
-        "Бостон Брюинз",
-        "Нью-Йорк Айлендерс",
-        "Ванкувер Кэнакс",
-        "Лос-Анджелес Кингз",
-        "Баффало Сэйбрз",
-        "Сиэтл Кракен"
-      ],
-      "relatedTeamIds": [
-        "nhl:bos",
-        "nhl:buf",
-        "nhl:edm",
-        "nhl:fla",
-        "nhl:lak",
-        "nhl:nyi",
-        "nhl:sea",
-        "nhl:tor",
-        "nhl:van",
-        "nhl:wsh"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6761014",
-      "slug": "los-andzheles-kingz-toronto-mejpl-lifs-rezultat-matcha-31-dekabrya-2026-goda-schet-3-2-regulyarnyj-chempionat-nhl-2026-2027",
-      "title": "«Лос-Анджелес» одержал волевую победу над «Торонто», Панарин набрал 1000 очков в НХЛ",
-      "summary": "В ночь на 27 декабря в Лос-Анджелесе, США, на стадионе «Крипто.ком-Арены» состоялся матч регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027, в котором «Лос-Анджелес Кингз» принимал «Торонто Мэйпл Лифс».",
-      "content": "В ночь на 27 декабря в Лос-Анджелесе, США, на стадионе «Крипто.ком-Арены» состоялся матч регулярного чемпионата Национальной хоккейной лиги сезона-2026/2027, в котором «Лос-Анджелес Кингз» принимал «Торонто Мэйпл Лифс».",
-      "image": "https://img.championat.com/news/big/v/i/los-andzheles-oderzhal-volevuyu-pobedu-nad-toronto-panarin-nabral-1000-ochkov-v-nhl_179869492855170734.jpg",
-      "publishedAt": "2026-12-31T05:39:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761014-los-andzheles-kingz-toronto-mejpl-lifs-rezultat-matcha-31-dekabrya-2026-goda-schet-3-2-regulyarnyj-chempionat-nhl-2026-2027.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Торонто Мэйпл Лифс",
-        "Артемий Панарин",
-        "Лос-Анджелес Кингз"
-      ],
-      "relatedTeamIds": [
-        "nhl:lak",
-        "nhl:nyr",
-        "nhl:tor"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8478550"
-      ]
-    },
-    {
-      "id": "news-6760984",
-      "slug": "31-dekabrya-glavnye-novosti-sporta-futbol-apl-hokkej-nhl-basketbol-nba-rezultaty",
-      "title": "«Тампа» отстранила Кучерова, «Ливерпуль» забил пять «Астон Вилле» Эмери. Главное к утру",
-      "summary": "«Тампа-Бэй Лайтнинг» отстранила российского нападающего команды Никиту Кучерова за неподобающее поведение, он больше не сыграет за клуб; «Ливерпуль» в большинстве одержал волевую победу над «Астон Виллой» в результати...",
-      "content": "«Тампа-Бэй Лайтнинг» отстранила российского нападающего команды Никиту Кучерова за неподобающее поведение, он больше не сыграет за клуб; «Ливерпуль» в большинстве одержал волевую победу над «Астон Виллой» в результативном матче АПЛ; форвард «Лос-Анджелеса» Артемий Панарин набрал 1000 очков в НХЛ.",
-      "image": "https://img.championat.com/news/big/b/v/tampa-otstranila-kucherova-liverpul-zabil-pyat-aston-ville-emeri-glavnoe-k-utru_17986935341104492099.jpg",
-      "publishedAt": "2026-12-31T05:30:14Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6760984-31-dekabrya-glavnye-novosti-sporta-futbol-apl-hokkej-nhl-basketbol-nba-rezultaty.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Футбол",
-        "Англия",
-        "Баскетбол",
-        "НБА",
-        "Ливерпуль",
-        "Вашингтон Кэпиталз",
-        "Сборная России — Хоккей",
-        "Александр Овечкин",
-        "Тампа-Бэй Лайтнинг",
-        "Бостон Селтикс",
-        "Эдмонтон Ойлерз",
-        "Бостон Брюинз",
-        "Чикаго Буллз",
-        "Астон Вилла",
-        "Никита Кучеров",
-        "Артемий Панарин",
-        "Коннор Макдэвид",
-        "Унаи Эмери",
-        "Сборная Словакии — Хоккей",
-        "Сборная Латвии — Хоккей",
-        "Сборная Германии — Хоккей",
-        "Джейсон Тейтум",
-        "Сборная Норвегии — Хоккей",
-        "Василий Подколзин",
-        "Эллиотт Фридман",
-        "Алексей Протас",
-        "МЧМ-2027",
-        "Илья Протас"
-      ],
-      "relatedTeamIds": [
-        "nhl:bos",
-        "nhl:chi",
-        "nhl:edm",
-        "nhl:nyr",
-        "nhl:tbl",
-        "nhl:wsh"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8471214",
-        "nhl:p_8476453",
-        "nhl:p_8478402",
-        "nhl:p_8478550"
-      ]
-    },
-    {
-      "id": "news-6761002",
-      "slug": "brisbua-soobschil-podrobnosti-pochemu-tampa-ne-smogla-zaklyuchit-novyj-kontrakt-s-kucherovym",
-      "title": "БрисБуа раскрыл подробности, почему «Тампа» не смогла заключить новый контракт с Кучеровым",
-      "summary": "Генеральный менеджер «Тампы» Жюльен БрисБуа рассказал, почему клубу не удалось договориться о новом контракте с Никитой Кучеровым.",
-      "content": "Генеральный менеджер «Тампы» Жюльен БрисБуа рассказал, почему клубу не удалось договориться о новом контракте с Никитой Кучеровым.",
-      "image": "https://img.championat.com/news/big/z/j/brisbua-raskryl-podrobnosti-pochemu-tampa-ne-smogla-zaklyuchit-novyj-kontrakt-s-kucherovym_1798695050203630980.jpg",
-      "publishedAt": "2026-12-31T05:16:29Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6761002-brisbua-soobschil-podrobnosti-pochemu-tampa-ne-smogla-zaklyuchit-novyj-kontrakt-s-kucherovym.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Тампа-Бэй Лайтнинг",
-        "Никита Кучеров",
-        "Жюльен БрисБуа"
-      ],
-      "relatedTeamIds": [
-        "nhl:tbl"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8476453"
-      ]
-    },
-    {
-      "id": "news-6760976",
-      "slug": "safonov-zayavil-chto-dekabrskaya-pauza-v-khl-poshla-ak-barsu-na-polzu",
-      "title": "Сафонов заявил, что декабрьская пауза в КХЛ пошла «Ак Барсу» на пользу",
-      "summary": "Нападающий казанского «Ак Барса» Илья Сафонов заявил, что декабрьская пауза в Фонбет Чемпионате КХЛ пошла на пользу команде.",
-      "content": "Нападающий казанского «Ак Барса» Илья Сафонов заявил, что декабрьская пауза в Фонбет Чемпионате КХЛ пошла на пользу команде.",
-      "image": "https://img.championat.com/news/big/w/i/safonov-zayavil-chto-dekabrskaya-pauza-v-khl-poshla-ak-barsu-na-polzu_1798691033159644542.jpg",
-      "publishedAt": "2026-12-31T04:58:04Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6760976-safonov-zayavil-chto-dekabrskaya-pauza-v-khl-poshla-ak-barsu-na-polzu.html",
-      "tags": [
-        "Хоккей",
-        "КХЛ",
-        "Ак Барс",
-        "Матч ТВ",
-        "Илья Сафонов"
-      ],
-      "relatedTeamIds": [
-        "khl:ak-bars"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6760988",
-      "slug": "panarin-nabral-1000-e-ochko-v-nhl",
-      "title": "Артемий Панарин набрал 1000 очков в НХЛ",
-      "summary": "Форвард «Лос-Анджелеса» Артемий Панарин отдал результативную передачу в матче регулярного чемпионата НХЛ с «Торонто Мэйпл Лифс».",
-      "content": "Форвард «Лос-Анджелеса» Артемий Панарин отдал результативную передачу в матче регулярного чемпионата НХЛ с «Торонто Мэйпл Лифс».",
-      "image": "https://img.championat.com/news/big/n/t/artemij-panarin-nabral-1000-ochkov-v-nhl_17986927061234166403.jpg",
-      "publishedAt": "2026-12-31T04:39:16Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6760988-panarin-nabral-1000-e-ochko-v-nhl.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Статистика",
-        "Торонто Мэйпл Лифс",
-        "Артемий Панарин",
-        "Лос-Анджелес Кингз"
-      ],
-      "relatedTeamIds": [
-        "nhl:lak",
-        "nhl:nyr",
-        "nhl:tor"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8478550"
-      ]
-    },
-    {
-      "id": "news-6760968",
-      "slug": "makdevid-povtoril-dostizhenie-nhl-kotoroe-pokoryalos-tolko-odnomu-igroku-v-istorii",
-      "title": "Макдэвид повторил достижение НХЛ, которое покорялось только одному игроку в истории",
-      "summary": "Нападающий «Эдмонтона» Коннор Макдэвид стал второй звездой матча регулярного чемпионата НХЛ с «Бостоном» (4:1), сумев установить в этой игре историческое достижение.",
-      "content": "Нападающий «Эдмонтона» Коннор Макдэвид стал второй звездой матча регулярного чемпионата НХЛ с «Бостоном» (4:1), сумев установить в этой игре историческое достижение.",
-      "image": "https://img.championat.com/news/big/u/t/makdevid-povtoril-dostizhenie-nhl-kotoroe-pokoryalos-tolko-odnomu-igroku-v-istorii_17986903012069220361.jpg",
-      "publishedAt": "2026-12-31T04:11:49Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6760968-makdevid-povtoril-dostizhenie-nhl-kotoroe-pokoryalos-tolko-odnomu-igroku-v-istorii.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Эдмонтон Ойлерз",
-        "Бостон Брюинз",
-        "Коннор Макдэвид",
-        "Леон Драйзайтль"
-      ],
-      "relatedTeamIds": [
-        "nhl:bos",
-        "nhl:edm"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8478402"
-      ]
-    },
-    {
-      "id": "news-6760964",
-      "slug": "pered-otstraneniem-kucherova-tampa-prokonsultirovalas-s-nhl-liga-odobrila-reshenie",
-      "title": "Перед отстранением Кучерова «Тампа» проконсультировалась с НХЛ. Лига одобрила решение",
-      "summary": "Стало известно, что перед отстранением российского нападающего «Тампа-Бэй Лайтнинг» Никиты Кучерова клуб проконсультировался с НХЛ насчёт данной ситуации, об этом сообщает репортёр Пьер ЛеБрюн в социальной сети Х.",
-      "content": "Стало известно, что перед отстранением российского нападающего «Тампа-Бэй Лайтнинг» Никиты Кучерова клуб проконсультировался с НХЛ насчёт данной ситуации, об этом сообщает репортёр Пьер ЛеБрюн в социальной сети Х.",
-      "image": "https://img.championat.com/news/big/c/j/pered-otstraneniem-kucherova-tampa-prokonsultirovalas-s-nhl-liga-odobrila-reshenie_17986892611397103982.jpg",
-      "publishedAt": "2026-12-31T03:54:23Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6760964-pered-otstraneniem-kucherova-tampa-prokonsultirovalas-s-nhl-liga-odobrila-reshenie.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Тампа-Бэй Лайтнинг",
-        "Никита Кучеров",
-        "Пьер Лебрюн"
-      ],
-      "relatedTeamIds": [
-        "nhl:tbl"
-      ],
-      "relatedPlayerIds": [
-        "nhl:p_8476453"
-      ]
-    },
-    {
-      "id": "news-6760932",
-      "slug": "boston-bryuinz-edmonton-ojlerz-rezultat-matcha-31-dekabrya-2026-schyot-1-4-regulyarnyj-chempionat-nhl-2026-2027",
-      "title": "Гол Подколзина и два паса Макдэвида помогли «Эдмонтону» переиграть «Бостон» в НХЛ",
-      "summary": "В ночь с 30 на 31 декабря на льду арены «Ти-Ди Гарден» в Бостоне прошёл матч регулярного чемпионата НХЛ, в котором местный «Бостон Брюинз» принимал «Эдмонтон Ойлерз».",
-      "content": "В ночь с 30 на 31 декабря на льду арены «Ти-Ди Гарден» в Бостоне прошёл матч регулярного чемпионата НХЛ, в котором местный «Бостон Брюинз» принимал «Эдмонтон Ойлерз».",
-      "image": "https://img.championat.com/news/big/q/t/gol-podkolzina-i-dva-pasa-makdevida-pomogli-edmontonu-pereigrat-boston-v-nhl_17986877001173531093.jpg",
-      "publishedAt": "2026-12-31T03:28:22Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6760932-boston-bryuinz-edmonton-ojlerz-rezultat-matcha-31-dekabrya-2026-schyot-1-4-regulyarnyj-chempionat-nhl-2026-2027.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Бостон Селтикс",
-        "Эдмонтон Ойлерз",
-        "Никита Задоров",
-        "Василий Подколзин",
-        "Марат Хуснутдинов",
-        "Шакир Мухамадуллин",
-        "Райан Ньюджент-Хопкинс",
-        "Эван Бушар",
-        "Таннер Жанно",
-        "Джастин Бразо"
-      ],
-      "relatedTeamIds": [
-        "nhl:bos",
-        "nhl:edm"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6760948",
-      "slug": "florida-panterz-baffalo-sejbrz-rezultat-matcha-31-dekabrya-2026-schet-4-3-regulyarnyj-chempionat-nhl-2026-2027",
-      "title": "«Флорида» обыграла «Баффало» в серии буллитов",
-      "summary": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором в котором «Флорида Пантерз» принимала «Баффало Сэйбрз».",
-      "content": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором в котором «Флорида Пантерз» принимала «Баффало Сэйбрз».",
-      "image": "https://img.championat.com/news/big/v/w/florida-obygrala-baffalo-v-serii-bullitov_1798686451164020026.jpg",
-      "publishedAt": "2026-12-31T03:07:34Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6760948-florida-panterz-baffalo-sejbrz-rezultat-matcha-31-dekabrya-2026-schet-4-3-regulyarnyj-chempionat-nhl-2026-2027.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Флорида Пантерз",
-        "Баффало Сэйбрз"
-      ],
-      "relatedTeamIds": [
-        "nhl:buf",
-        "nhl:fla"
-      ],
-      "relatedPlayerIds": []
-    },
-    {
-      "id": "news-6760944",
-      "slug": "nyu-dzhersi-soobschil-podrobnosti-po-silaevu",
-      "title": "«Нью-Джерси» сообщил подробности по Силаеву",
-      "summary": "«Нью-Джерси Дэвилз» в своём аккаунте в социальной сети Х официально сообщил, что защитник клуба Антон Силаев помещён в список травмированных игроков.",
-      "content": "«Нью-Джерси Дэвилз» в своём аккаунте в социальной сети Х официально сообщил, что защитник клуба Антон Силаев помещён в список травмированных игроков.",
-      "image": "https://img.championat.com/news/big/c/f/nyu-dzhersi-soobschil-podrobnosti-po-silaevu_1798686296704103086.jpg",
-      "publishedAt": "2026-12-31T03:04:58Z",
-      "source": "Чемпионат • Хоккей",
-      "url": "https://www.championat.com/hockey/news-6760944-nyu-dzhersi-soobschil-podrobnosti-po-silaevu.html",
-      "tags": [
-        "Хоккей",
-        "НХЛ",
-        "Нью-Джерси Дэвилз",
-        "Травмы — хоккей",
-        "Юта Маммот",
-        "Антон Силаев"
-      ],
-      "relatedTeamIds": [
-        "nhl:njd",
-        "nhl:uta"
       ],
       "relatedPlayerIds": []
     }
